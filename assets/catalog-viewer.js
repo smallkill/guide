@@ -41,12 +41,16 @@
     // 先編碼再跳脫:也用在 url('...') 與屬性裡
     const IMG = p => esc(`${imgBase}${encodeURI(p)}${S.build ? ('?v=' + encodeURIComponent(S.build)) : ''}`);
     const nameOf = cfg.name || (c => c.name_zh || c.name_en || c.name_ja || c.id);
-    const photoList = cfg.photos || (c => {
+    // 原照(raw/)已移到私人 repo,不再公開:一律濾掉(2026-11-29)
+    const notRaw = p => p && !String(p).startsWith('raw/');
+    const photoList0 = cfg.photos || (c => {
       let ps = (c.photos && c.photos.length) ? c.photos.slice() : [];
       if (!ps.length && c.main_image) ps = [c.main_image];
       return ps;
     });
-    const mainImage = cfg.mainImage || (c => c.main_image);
+    const photoList = c => (photoList0(c) || []).filter(notRaw);
+    const mainImage0 = cfg.mainImage || (c => c.main_image);
+    const mainImage = c => { const m = mainImage0(c); return notRaw(m) ? m : (photoList(c)[0] || ''); };
     const plabel = cfg.photoLabel || (() => ['', '', '']);
     const T = cfg.thumb || {}, P = cfg.photo || {};
 
