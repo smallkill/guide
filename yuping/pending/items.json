@@ -1,7 +1,7 @@
 {
  "count": 55,
  "updated": "2026-12-05",
- "build": "20261205185745",
+ "build": "20261205191635",
  "items": [
   {
    "id": "chiikawa_hachiware_halloween_gamaguchi_pouch_2026",
@@ -1086,16 +1086,16 @@
    "code": "N165"
   },
   {
-   "id": "chiikawa_usagi_white_tee_mascot_unidentified",
-   "name_ja": "ちいかわ マスコット(白い服・要確認)",
+   "id": "chiikawa_takoika_kuji_d_mascot",
+   "name_ja": "たこイカマスコット(ちいかわ)",
    "name_en": "Chiikawa mascot in white garment (unidentified)",
-   "name_zh": "吉伊卡哇 穿白色衣物的吊飾玩偶(款式未確認)",
+   "name_zh": "吉伊卡哇 章魚魷魚抽獎 D賞 魷魚吊飾(吉伊卡哇)",
    "ip": "吉伊卡哇(ちいかわ)",
    "character": "(未確認,疑為うさぎ)",
-   "maker": "",
-   "line": "",
+   "maker": "ちいかわマーケット",
+   "line": "ちいかわ たこイカくじ",
    "type": "plush",
-   "year": "",
+   "year": "2024",
    "category": [
     "吉伊卡哇",
     "絨毛娃娃",
@@ -1105,14 +1105,17 @@
     "ちいかわ",
     "マスコット"
    ],
-   "source_images": [],
-   "box_image": "",
-   "main_image": "raw/P_20261205_160433_6.jpg",
+   "source_images": [
+    "https://game.watch.impress.co.jp/docs/news/1566678.html"
+   ],
+   "box_image": "chiikawa_takoika_kuji_d_mascot.jpg",
+   "main_image": "box/chiikawa_takoika_kuji_d_mascot.jpg",
    "photos": [
+    "box/chiikawa_takoika_kuji_d_mascot.jpg",
     "raw/P_20261205_160433_6.jpg"
    ],
-   "confidence": "low",
-   "notes": "米黃臉、穿白色T恤狀外衣、銀珠鍊;黃色吊牌圖為穿灰色T恤的角色,吊牌下方文字讀不清。檢索未找到對應官方商品。 吉伊卡哇市集(真人開門法)也查無:小桃(うさぎ)穿灰T恤吊飾,Market 多次搜尋(Tシャツ/パジャマ/ぶかぶか/うさぎ)未找到",
+   "confidence": "high",
+   "notes": "Derek 指認;非「一番くじ」而是ちいかわマーケット「たこイカくじ」。D賞=たこイカマスコット(附球鍊吊牌的小型吊飾,全6種);N166有球鍊與吊牌,吊牌圖為魷魚造型,與官方sub04上排魷魚款一致。官方圖來自Game Watch報導。group.jpg為原合照。 來源:https://game.watch.impress.co.jp/docs/news/1566678.html",
    "code": "N166"
   },
   {
@@ -1350,16 +1353,16 @@
    "code": "N173"
   },
   {
-   "id": "chiikawa_usagi_white_hood_plush_unknown",
-   "name_ja": "ちいかわ うさぎ?(白いフード姿)ぬいぐるみ",
+   "id": "chiikawa_takoika_kuji_c_plush_s",
+   "name_ja": "ふわふわたこイカぬいぐるみS(ちいかわ)",
    "name_en": "Chiikawa Usagi? in white fluffy hood plush (unidentified)",
-   "name_zh": "吉伊卡哇 兔兔(?)白色連帽毛絨造型玩偶(待確認)",
+   "name_zh": "吉伊卡哇 章魚魷魚抽獎 C賞 毛茸茸魷魚娃娃 S(吉伊卡哇)",
    "ip": "吉伊卡哇(ちいかわ)",
    "character": "兔兔(うさぎ,推測)",
-   "maker": "待確認(ちいかわ周邊)",
-   "line": "待確認",
+   "maker": "ちいかわマーケット",
+   "line": "ちいかわ たこイカくじ",
    "type": "plush",
-   "year": 2026,
+   "year": "2024",
    "category": [
     "玩偶"
    ],
@@ -1369,14 +1372,17 @@
     "白いフード",
     "もこもこ"
    ],
-   "source_images": [],
-   "box_image": "",
-   "main_image": "raw/P_20261205_164146_1.jpg",
+   "source_images": [
+    "https://game.watch.impress.co.jp/docs/news/1566678.html"
+   ],
+   "box_image": "chiikawa_takoika_kuji_c_plush_s.jpg",
+   "main_image": "box/chiikawa_takoika_kuji_c_plush_s.jpg",
    "photos": [
+    "box/chiikawa_takoika_kuji_c_plush_s.jpg",
     "raw/P_20261205_164146_1.jpg"
    ],
-   "confidence": "low",
-   "notes": "袋裝無吊牌。膚色臉+粗眉弧線推測是兔兔,全身白色長毛連帽套裝。曾對照 ちいかわマーケット/Parade 冬季款(白羊風、ふわふわ冬仕様)都不吻合,未找到官方圖。 吉伊卡哇市集(真人開門法)也查無:小桃穿白色毛絨連帽裝袋裝,Market 未找到(非 ぬくぬくの装い/フッサフッサ 系列)",
+   "confidence": "high",
+   "notes": "Derek 指認;非「一番くじ」(BANDAI)而是ちいかわマーケット的「たこイカくじ」(2024-02-13開賣,1回1100円,6月中旬出貨)。C/D判斷:C賞=ふわふわたこイカぬいぐるみS(無球鍊的中型玩偶,袋裝無吊牌),照片N174為較大無鍊白色毛絨連帽款,與官方sub03右下魷魚款一致(眉線、黃臉)。官方圖來自Game Watch報導(官方站只有OGP圖)。group.jpg為原合照。 來源:https://game.watch.impress.co.jp/docs/news/1566678.html",
    "code": "N174"
   },
   {
@@ -1574,16 +1580,16 @@
    "code": "N180"
   },
   {
-   "id": "chiikawa_sanrio_usagi_pompompurin_plush_2026",
-   "name_ja": "ちいかわ×サンリオキャラクターズ うさぎ×ポムポムプリン ぬいぐるみ",
+   "id": "chiikawa_sanrio_usagi_pompompurin_plush_s",
+   "name_ja": "ちいかわ×サンリオキャラクターズ ぬいぐるみS(うさぎ×ポムポムプリン)",
    "name_en": "Chiikawa x Sanrio Characters Usagi x Pompompurin Plush (prize)",
-   "name_zh": "吉伊卡哇×三麗鷗 兔兔×布丁狗 造型大玩偶(Parade 景品)",
+   "name_zh": "吉伊卡哇×三麗鷗 娃娃 S(兔兔×布丁狗)",
    "ip": "吉伊卡哇(ちいかわ)",
    "character": "兔兔(うさぎ)×布丁狗(ポムポムプリン)",
-   "maker": "Parade(パレード)",
-   "line": "ちいかわ×サンリオキャラクターズ",
+   "maker": "ちいかわマーケット(ナガノ/ちいかわ製品,サンリオ許諾;非景品,一般商品)",
+   "line": "ちいかわ×サンリオキャラクターズ ぬいぐるみS(全3種:ちいかわ×マイメロ/ハチワレ×キティ/うさぎ×ポムポムプリン)",
    "type": "plush",
-   "year": 2026,
+   "year": "2022",
    "category": [
     "景品"
    ],
@@ -1596,14 +1602,17 @@
     "プライズ",
     "ぬいぐるみ"
    ],
-   "source_images": [],
-   "box_image": "",
-   "main_image": "raw/P_20261205_165559_2.jpg",
+   "source_images": [
+    "https://x.com/chiikawa_market/status/1556592859717173248"
+   ],
+   "box_image": "chiikawa_sanrio_usagi_pompompurin_plush_s.jpg",
+   "main_image": "box/chiikawa_sanrio_usagi_pompompurin_plush_s.jpg",
    "photos": [
+    "box/chiikawa_sanrio_usagi_pompompurin_plush_s.jpg",
     "raw/P_20261205_165559_2.jpg"
    ],
-   "confidence": "low",
-   "notes": "實拍為黃色兔兔戴布丁狗咖啡色貝雷帽、坐姿(有小尾巴、嘴張開露粉紅舌)的大型玩偶。疑似 Parade『ちいかわ×サンリオキャラクターズ うさぎ×ポムポムプリン BIGぬいぐるみ』(sanrio.co.jp/news/goods/mx-chiikawa-202506/),但官方圖是站姿造型、嘴閉,細節不吻合,故不採用官方圖。 吉伊卡哇市集(真人開門法)也查無:黃色兔耳+布丁狗帽,疑為ちいかわ×サンリオ聯名,Market 搜尋 ポムポムプリン/サンリオ 無對應毛絨",
+   "confidence": "high",
+   "notes": "Derek 指認;2022-08-10 11時 ちいかわマーケット初発売,各1,870円;2025-12-12 ちいかわらんど/ちいかわマーケットで再販(https://chiikawa-goods.hateblo.jp/entry/sanrio-colab)。官方圖來源 group.jpg=https://cdn-ak.f.st-hatena.com/images/fotolife/a/ateliermog/20 來源:https://x.com/chiikawa_market/status/1556592859717173248",
    "code": "N181"
   },
   {
@@ -1631,7 +1640,7 @@
     "raw/P_20261205_165559_3.jpg"
    ],
    "confidence": "low",
-   "notes": "白臉+咖啡色頭殼/背部+頭頂小蒂,圓形吊牌是趴睡吉伊卡哇圖案(通用款吊牌)。栗/橡實系、Parade ぽてぽて系都比對過不吻合,角色與商品名無法確定。 吉伊卡哇市集(真人開門法)也查無:棕白甲蟲造型(疑ちいかわパーク カブトムシ系),吊飾尺寸版 Market 未找到;只有抱枕/髮箍",
+   "notes": "白臉+咖啡色頭殼/背部+頭頂小蒂,圓形吊牌是趴睡吉伊卡哇圖案(通用款吊牌)。栗/橡實系、Parade ぽてぽて系都比對過不吻合,角色與商品名無法確定。 吉伊卡哇市集(真人開門法)也查無:棕白甲蟲造型(疑ちいかわパーク カブトムシ系),吊飾尺寸版 Market 未找到;只有抱枕/髮箍 Derek 指認是寵物款、應為景品;景品廠商官網查無(排除 FuRyu どんぐり帽子マスコット等),待吊牌背面/購買處。",
    "code": "N182"
   },
   {
