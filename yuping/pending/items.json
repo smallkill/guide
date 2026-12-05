@@ -1,7 +1,7 @@
 {
  "count": 55,
  "updated": "2026-12-05",
- "build": "20261205191635",
+ "build": "20261205192249",
  "items": [
   {
    "id": "chiikawa_hachiware_halloween_gamaguchi_pouch_2026",
@@ -1616,16 +1616,16 @@
    "code": "N181"
   },
   {
-   "id": "chiikawa_brown_white_mascot_unknown",
-   "name_ja": "ちいかわ(茶×白)マスコット",
+   "id": "chiikawa_nesoberi_mascot_kabutomushi_parade_2025",
+   "name_ja": "ちいかわ ねそべりマスコット(カブトムシ)",
    "name_en": "Chiikawa brown/white mascot (unidentified)",
-   "name_zh": "吉伊卡哇 棕白造型小吊飾(待確認)",
+   "name_zh": "吉伊卡哇 趴趴吊飾(小甲蟲 ちいかぶ)",
    "ip": "吉伊卡哇(ちいかわ)",
-   "character": "待確認",
-   "maker": "待確認(ちいかわ周邊)",
-   "line": "待確認",
+   "character": "ちいかわ(カブトムシ/ちいかぶ)",
+   "maker": "パレード(Parade)",
+   "line": "ちいかわ ねそべりマスコット(全6種)",
    "type": "plush",
-   "year": null,
+   "year": "2025",
    "category": [
     "吊飾"
    ],
@@ -1633,14 +1633,17 @@
     "ちいかわ",
     "マスコット"
    ],
-   "source_images": [],
-   "box_image": "",
-   "main_image": "raw/P_20261205_165559_3.jpg",
+   "source_images": [
+    "https://www.parade-inc.net/products/pe250702"
+   ],
+   "box_image": "chiikawa_nesoberi_mascot_kabutomushi_parade_2025.jpg",
+   "main_image": "box/chiikawa_nesoberi_mascot_kabutomushi_parade_2025.jpg",
    "photos": [
+    "box/chiikawa_nesoberi_mascot_kabutomushi_parade_2025.jpg",
     "raw/P_20261205_165559_3.jpg"
    ],
-   "confidence": "low",
-   "notes": "白臉+咖啡色頭殼/背部+頭頂小蒂,圓形吊牌是趴睡吉伊卡哇圖案(通用款吊牌)。栗/橡實系、Parade ぽてぽて系都比對過不吻合,角色與商品名無法確定。 吉伊卡哇市集(真人開門法)也查無:棕白甲蟲造型(疑ちいかわパーク カブトムシ系),吊飾尺寸版 Market 未找到;只有抱枕/髮箍 Derek 指認是寵物款、應為景品;景品廠商官網查無(排除 FuRyu どんぐり帽子マスコット等),待吊牌背面/購買處。",
+   "confidence": "high",
+   "notes": "Derek 指認寵物「小甲蟲(ちいかぶ)」;Parade 景品 ねそべりマスコット 全6種之一,2025/7 中旬起機台展開,W約8.5cm、頭部繩。來源 parade-inc.net/products/pe250702。",
    "code": "N182"
   },
   {
