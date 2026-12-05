@@ -2769,7 +2769,7 @@
    "name_zh": "ポケピース 木木梟 毛絨小徽章",
    "ip": "寶可夢(ポケットモンスター)",
    "character": "モクロー(木木梟)",
-   "maker": "株式会社ポケモン",
+   "maker": "タカラトミーアーツ",
    "line": "ポケピース",
    "type": "plush",
    "year": "2023",
@@ -2796,7 +2796,7 @@
     "raw/P_20261026_134634_6.jpg"
    ],
    "confidence": "high",
-   "notes": "寶可夢中心線上商店官方頁確認:ポケピース／ぬいぐるみバッジ／モクロー(JAN 4904790758089),包裝(8才以上、¥990)與實拍一致。 官方頁:發售 2023年12月28日(https://www.pokemoncenter-online.com/4904790758089.html);頁面無廠商欄。",
+   "notes": "寶可夢中心線上商店官方頁確認:ポケピース／ぬいぐるみバッジ／モクロー(JAN 4904790758089),包裝(8才以上、¥990)與實拍一致。 官方頁:發售 2023年12月28日(https://www.pokemoncenter-online.com/4904790758089.html);頁面無廠商欄。 官方商品頁:タカラトミーアーツ、2023/12(https://www.takaratomy-arts.co.jp/items/item.html?n=Y758089)。",
    "code": "N75"
   },
   {
@@ -4073,7 +4073,7 @@
   },
   {
    "id": "gintama_various_chokorin-collection-box",
-   "name_ja": "銀魂 Chokorin Collection",
+   "name_ja": "銀魂 ちょこりんコレクション 3年Z組銀八先生 vol.1",
    "name_en": "Gintama Chokorin Collection (blind box)",
    "name_zh": "銀魂 迷你公仔盒玩",
    "ip": "銀魂",
@@ -4081,7 +4081,7 @@
    "maker": "MegaHouse",
    "line": "Chokorin Collection",
    "type": "figure",
-   "year": "",
+   "year": "2026",
    "category": [
     "公仔",
     "盒玩",
@@ -4104,7 +4104,7 @@
     "raw/P_20260919_170059.jpg"
    ],
    "confidence": "high",
-   "notes": "圖片由 Derek 指定(shimamura 商品圖,2026-09-20)",
+   "notes": "圖片由 Derek 指定(shimamura 商品圖,2026-09-20) 2026/03下旬發售(https://www.1999.co.jp/eng/11264712)。原照中淺藍粉紅盒為此款。",
    "code": "N112"
   },
   {
