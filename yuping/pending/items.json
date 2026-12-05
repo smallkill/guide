@@ -1,7 +1,7 @@
 {
  "count": 55,
  "updated": "2026-12-05",
- "build": "20261205180856",
+ "build": "20261205181246",
  "items": [
   {
    "id": "chiikawa_hachiware_halloween_gamaguchi_pouch_2026",
@@ -1231,7 +1231,9 @@
    "line": "映画ちいかわ 人魚の島のひみつ(2026) マスコット",
    "type": "plush",
    "year": 2026,
-   "category": "吊飾",
+   "category": [
+    "吊飾"
+   ],
    "keywords": [
     "ちいかわ",
     "ハチワレ",
@@ -1262,7 +1264,9 @@
    "line": "映画ちいかわ 人魚の島のひみつ(2026) マスコット",
    "type": "plush",
    "year": 2026,
-   "category": "吊飾",
+   "category": [
+    "吊飾"
+   ],
    "keywords": [
     "ちいかわ",
     "フラダンス",
@@ -1292,7 +1296,9 @@
    "line": "映画ちいかわ 人魚の島のひみつ(2026) マスコット",
    "type": "plush",
    "year": 2026,
-   "category": "吊飾",
+   "category": [
+    "吊飾"
+   ],
    "keywords": [
     "ちいかわ",
     "うさぎ",
@@ -1323,7 +1329,9 @@
    "line": "待確認",
    "type": "plush",
    "year": 2026,
-   "category": "玩偶",
+   "category": [
+    "玩偶"
+   ],
    "keywords": [
     "ちいかわ",
     "うさぎ",
@@ -1351,7 +1359,9 @@
    "line": "Chiikawa Baby",
    "type": "plush",
    "year": 2025,
-   "category": "吊飾",
+   "category": [
+    "吊飾"
+   ],
    "keywords": [
     "ちいかわ",
     "ちいかわベビー",
@@ -1382,7 +1392,9 @@
    "line": "Chiikawa Baby",
    "type": "plush",
    "year": 2026,
-   "category": "吊飾",
+   "category": [
+    "吊飾"
+   ],
    "keywords": [
     "ちいかわ",
     "ちいかわベビー",
@@ -1412,7 +1424,9 @@
    "line": "待確認",
    "type": "plush",
    "year": null,
-   "category": "玩偶",
+   "category": [
+    "玩偶"
+   ],
    "keywords": [
     "ちいかわ",
     "うさぎ",
@@ -1439,7 +1453,9 @@
    "line": "待確認",
    "type": "plush",
    "year": null,
-   "category": "玩偶",
+   "category": [
+    "玩偶"
+   ],
    "keywords": [
     "ちいかわ",
     "おすわり",
@@ -1466,7 +1482,9 @@
    "line": "マスコット",
    "type": "plush",
    "year": 2023,
-   "category": "吊飾",
+   "category": [
+    "吊飾"
+   ],
    "keywords": [
     "ちいかわ",
     "あのこ",
@@ -1495,7 +1513,9 @@
    "line": "ぬいぱれっと さくらいろ",
    "type": "plush",
    "year": 2026,
-   "category": "景品",
+   "category": [
+    "景品"
+   ],
    "keywords": [
     "ちいかわ",
     "うさぎ",
@@ -1527,7 +1547,9 @@
    "line": "ちいかわ×サンリオキャラクターズ",
    "type": "plush",
    "year": 2026,
-   "category": "景品",
+   "category": [
+    "景品"
+   ],
    "keywords": [
     "ちいかわ",
     "サンリオ",
@@ -1558,7 +1580,9 @@
    "line": "待確認",
    "type": "plush",
    "year": null,
-   "category": "吊飾",
+   "category": [
+    "吊飾"
+   ],
    "keywords": [
     "ちいかわ",
     "マスコット"
@@ -1584,7 +1608,9 @@
    "line": "星・流れ星シリーズ",
    "type": "plush",
    "year": null,
-   "category": "玩偶",
+   "category": [
+    "玩偶"
+   ],
    "keywords": [
     "ちいかわ",
     "星",
@@ -1614,7 +1640,9 @@
    "line": "星・流れ星シリーズ",
    "type": "plush",
    "year": null,
-   "category": "玩偶",
+   "category": [
+    "玩偶"
+   ],
    "keywords": [
     "ちいかわ",
     "黒い星",
@@ -1643,7 +1671,9 @@
    "line": "待確認",
    "type": "plush",
    "year": null,
-   "category": "吊飾",
+   "category": [
+    "吊飾"
+   ],
    "keywords": [
     "ちいかわ",
     "ヒーロー",
@@ -1671,7 +1701,9 @@
    "line": "待確認(疑似『弾き語りハチワレ』『ひとりごつ』圖案)",
    "type": "plush",
    "year": null,
-   "category": "吊飾",
+   "category": [
+    "吊飾"
+   ],
    "keywords": [
     "ちいかわ",
     "ハチワレ",
@@ -1700,7 +1732,9 @@
    "line": "マスコット",
    "type": "plush",
    "year": 2022,
-   "category": "吊飾",
+   "category": [
+    "吊飾"
+   ],
    "keywords": [
     "ちいかわ",
     "黒い星",
@@ -1730,7 +1764,9 @@
    "line": "おいもなぬいぐるみ(川越店)",
    "type": "plush",
    "year": 2026,
-   "category": "玩偶",
+   "category": [
+    "玩偶"
+   ],
    "keywords": [
     "ちいかわ",
     "おいも",
@@ -1762,7 +1798,9 @@
    "line": "待確認",
    "type": "plush",
    "year": null,
-   "category": "玩偶",
+   "category": [
+    "玩偶"
+   ],
    "keywords": [
     "ちいかわ",
     "ハチワレ",
