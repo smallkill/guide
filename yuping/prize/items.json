@@ -5037,7 +5037,7 @@
    "maker": "MegaHouse(BANDAI NAMCO 盒標)",
    "line": "るかっぷ",
    "type": "figure",
-   "year": "2024",
+   "year": "2025",
    "category": [
     "銀魂",
     "公仔",
@@ -5058,7 +5058,7 @@
     "raw/P_20261205_134234_1.jpg"
    ],
    "confidence": "high",
-   "notes": "盒面「るかっぷ 坂田銀時」。官方圖取自メガホビ(銀時【再販】頁,全高約110mm;再販2025/10,2026/8下旬又有再販,初版年份未確認,year 暫填2025)。官方圖下緣版權字已裁掉。",
+   "notes": "盒面「るかっぷ 坂田銀時」。Derek 確認為「再販」版本。官方圖取自メガホビ(銀時【再販】頁,全高約110mm,再販 2025/10,來源 https://en.megahobby.jp/products/lookup-gintama-gintoki-sakata-repeat ;另有 2026/8 下旬再販,初版年份未確認),year 填再販年 2025。官方圖下緣版權字已裁掉。",
    "code": "N139"
   },
   {
@@ -6493,15 +6493,15 @@
   },
   {
    "id": "chiikawa_yellow_star_plush_2026",
-   "name_ja": "ちいかわ 流れ星(黄色い星)ぬいぐるみ",
+   "name_ja": "ちいかわ 流れ星なぬいぐるみ(バッジ)3個セット 黄色い流れ星",
    "name_en": "Chiikawa Yellow Star Plush",
-   "name_zh": "吉伊卡哇 黃色流星(星星)小玩偶",
+   "name_zh": "吉伊卡哇 流れ星なぬいぐるみ(黃色流星)",
    "ip": "吉伊卡哇(ちいかわ)",
    "character": "星星(流れ星)",
    "maker": "ちいかわマーケット(ナガノ)",
-   "line": "星・流れ星シリーズ",
+   "line": "流れ星シリーズ",
    "type": "plush",
-   "year": null,
+   "year": "2024",
    "category": [
     "玩偶"
    ],
@@ -6512,7 +6512,9 @@
     "黄色い星",
     "ぬいぐるみ"
    ],
-   "source_images": [],
+   "source_images": [
+    "https://game.watch.impress.co.jp/docs/news/1569981.html"
+   ],
    "box_image": "chiikawa_yellow_star_plush_2026.jpg",
    "main_image": "box/chiikawa_yellow_star_plush_2026.jpg",
    "photos": [
@@ -6520,20 +6522,20 @@
     "raw/P_20261205_165559_4.jpg"
    ],
    "confidence": "medium",
-   "notes": "黃色星星、黑點眼+小『ᴗ』嘴與官方圖(正規品店家商品圖,標籤已去除)一致;確切商品名與發售年未能確認。與 N184(黑星)疑似同系列。 交叉查證:搜不到此官方品名,品名為暫擬。",
+   "notes": "黃色星星、黑點眼+小『ᴗ』嘴與官方圖一致。Derek 確認為「流れ星」系列(黑色那顆=黒い流れ星)。官方商品「流れ星なぬいぐるみ(バッジ)3個セット」2024/2/19~26 受注、1,980 円、6 月起發送(來源 https://game.watch.impress.co.jp/docs/news/1569981.html)。",
    "code": "N183"
   },
   {
    "id": "chiikawa_black_star_plush_2026",
-   "name_ja": "ちいかわ 黒い星 ぬいぐるみ",
+   "name_ja": "ちいかわ 流れ星なぬいぐるみ(バッジ)3個セット 黒い流れ星",
    "name_en": "Chiikawa Black Star Plush",
-   "name_zh": "吉伊卡哇 黑色流星(星星)小玩偶",
+   "name_zh": "吉伊卡哇 流れ星なぬいぐるみ(黑色流星)",
    "ip": "吉伊卡哇(ちいかわ)",
    "character": "黑色星星(黒い星)",
    "maker": "ちいかわマーケット(ナガノ)",
-   "line": "星・流れ星シリーズ",
+   "line": "流れ星シリーズ",
    "type": "plush",
-   "year": null,
+   "year": "2024",
    "category": [
     "玩偶"
    ],
@@ -6543,7 +6545,9 @@
     "星",
     "ぬいぐるみ"
    ],
-   "source_images": [],
+   "source_images": [
+    "https://game.watch.impress.co.jp/docs/news/1569981.html"
+   ],
    "box_image": "chiikawa_black_star_plush_2026.jpg",
    "main_image": "box/chiikawa_black_star_plush_2026.jpg",
    "photos": [
@@ -6551,7 +6555,7 @@
     "raw/P_20261205_165559_5.jpg"
    ],
    "confidence": "medium",
-   "notes": "深灰星星、小黑點眼、無吊飾球鍊與 N183 同款樣式,對照店家商品圖一致(標籤已去除);與 N187『黒い星のマスコット(ヤホー)』不同款(N187 有球鍊+粉紅『ヤホー』氈片)。 交叉查證:搜不到此官方品名,品名為暫擬。",
+   "notes": "深灰星星、小黑點眼、無吊飾球鍊,與 N183 同款樣式,對照店家商品圖一致;與 N187『黒い星のマスコット(ヤホー)』不同款(N187 有球鍊+粉紅『ヤホー』氈片)。Derek 確認為「流れ星」系列(黑色那顆=黒い流れ星)。官方商品「流れ星なぬいぐるみ(バッジ)3個セット」2024/2/19~26 受注、1,980 円、6 月起發送(來源 https://game.watch.impress.co.jp/docs/news/1569981.html)。",
    "code": "N184"
   },
   {
