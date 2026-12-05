@@ -1,7 +1,7 @@
 {
  "count": 55,
  "updated": "2026-12-05",
- "build": "20261205184228",
+ "build": "20261205185745",
  "items": [
   {
    "id": "chiikawa_hachiware_halloween_gamaguchi_pouch_2026",
@@ -1112,7 +1112,7 @@
     "raw/P_20261205_160433_6.jpg"
    ],
    "confidence": "low",
-   "notes": "米黃臉、穿白色T恤狀外衣、銀珠鍊;黃色吊牌圖為穿灰色T恤的角色,吊牌下方文字讀不清。檢索未找到對應官方商品。",
+   "notes": "米黃臉、穿白色T恤狀外衣、銀珠鍊;黃色吊牌圖為穿灰色T恤的角色,吊牌下方文字讀不清。檢索未找到對應官方商品。 吉伊卡哇市集(真人開門法)也查無:小桃(うさぎ)穿灰T恤吊飾,Market 多次搜尋(Tシャツ/パジャマ/ぶかぶか/うさぎ)未找到",
    "code": "N166"
   },
   {
@@ -1376,7 +1376,7 @@
     "raw/P_20261205_164146_1.jpg"
    ],
    "confidence": "low",
-   "notes": "袋裝無吊牌。膚色臉+粗眉弧線推測是兔兔,全身白色長毛連帽套裝。曾對照 ちいかわマーケット/Parade 冬季款(白羊風、ふわふわ冬仕様)都不吻合,未找到官方圖。",
+   "notes": "袋裝無吊牌。膚色臉+粗眉弧線推測是兔兔,全身白色長毛連帽套裝。曾對照 ちいかわマーケット/Parade 冬季款(白羊風、ふわふわ冬仕様)都不吻合,未找到官方圖。 吉伊卡哇市集(真人開門法)也查無:小桃穿白色毛絨連帽裝袋裝,Market 未找到(非 ぬくぬくの装い/フッサフッサ 系列)",
    "code": "N174"
   },
   {
@@ -1445,13 +1445,13 @@
    "code": "N176"
   },
   {
-   "id": "chiikawa_usagi_sitting_plush_unknown",
-   "name_ja": "ちいかわ うさぎ?(おすわり)ぬいぐるみ",
+   "id": "chiikawa_n177_4571609371304",
+   "name_ja": "ちいかわ おしりなぬいぐるみ（うさぎ）",
    "name_en": "Chiikawa Usagi? sitting plush (unidentified)",
-   "name_zh": "吉伊卡哇 兔兔(?)坐姿小玩偶(待確認)",
+   "name_zh": "吉伊卡哇 屁屁娃娃(兔兔)",
    "ip": "吉伊卡哇(ちいかわ)",
    "character": "兔兔(推測)",
-   "maker": "待確認(ちいかわ周邊)",
+   "maker": "ちいかわマーケット",
    "line": "待確認",
    "type": "plush",
    "year": null,
@@ -1463,24 +1463,27 @@
     "うさぎ",
     "おすわり"
    ],
-   "source_images": [],
-   "box_image": "",
-   "main_image": "raw/P_20261205_164146_4.jpg",
+   "source_images": [
+    "https://chiikawamarket.jp/products/4571609371304"
+   ],
+   "box_image": "chiikawa_n177_4571609371304.jpg",
+   "main_image": "box/chiikawa_n177_4571609371304.jpg",
    "photos": [
+    "box/chiikawa_n177_4571609371304.jpg",
     "raw/P_20261205_164146_4.jpg"
    ],
-   "confidence": "low",
-   "notes": "橘黃膚色圓臉+頭頂白色絨毛(像一隻垂下的耳朵)、雙手前置。吊牌是黏貼條碼的規格標。Parade『おすわりぬいぐるみ②』的兔兔外型不吻合(耳朵站立),未找到官方圖。",
+   "confidence": "medium",
+   "notes": "真人開門法查吉伊卡哇市集:JAN 4571609371304,https://chiikawamarket.jp/products/4571609371304。",
    "code": "N177"
   },
   {
-   "id": "chiikawa_chiikawa_sitting_mini_plush_unknown",
-   "name_ja": "ちいかわ(おすわり)ぬいぐるみ",
+   "id": "chiikawa_n178_4571609371281",
+   "name_ja": "ちいかわ おしりなぬいぐるみ（ちいかわ）",
    "name_en": "Chiikawa sitting mini plush (unidentified)",
-   "name_zh": "吉伊卡哇 坐姿小玩偶(待確認)",
+   "name_zh": "吉伊卡哇 屁屁娃娃(吉伊卡哇)",
    "ip": "吉伊卡哇(ちいかわ)",
    "character": "吉伊卡哇(ちいかわ)",
-   "maker": "待確認(ちいかわ周邊)",
+   "maker": "ちいかわマーケット",
    "line": "待確認",
    "type": "plush",
    "year": null,
@@ -1492,14 +1495,17 @@
     "おすわり",
     "ぬいぐるみ"
    ],
-   "source_images": [],
-   "box_image": "",
-   "main_image": "raw/P_20261205_164146_5.jpg",
+   "source_images": [
+    "https://chiikawamarket.jp/products/4571609371281"
+   ],
+   "box_image": "chiikawa_n178_4571609371281.jpg",
+   "main_image": "box/chiikawa_n178_4571609371281.jpg",
    "photos": [
+    "box/chiikawa_n178_4571609371281.jpg",
     "raw/P_20261205_164146_5.jpg"
    ],
-   "confidence": "low",
-   "notes": "白色圓身、頭頂小圓點、底部粉紅,黏貼式規格標。曾比對 Parade『ちいかわ おすわりぬいぐるみ①』(c260501),耳朵形狀與配色不吻合,未採用。",
+   "confidence": "medium",
+   "notes": "真人開門法查吉伊卡哇市集:JAN 4571609371281,https://chiikawamarket.jp/products/4571609371281。",
    "code": "N178"
   },
   {
@@ -1597,7 +1603,7 @@
     "raw/P_20261205_165559_2.jpg"
    ],
    "confidence": "low",
-   "notes": "實拍為黃色兔兔戴布丁狗咖啡色貝雷帽、坐姿(有小尾巴、嘴張開露粉紅舌)的大型玩偶。疑似 Parade『ちいかわ×サンリオキャラクターズ うさぎ×ポムポムプリン BIGぬいぐるみ』(sanrio.co.jp/news/goods/mx-chiikawa-202506/),但官方圖是站姿造型、嘴閉,細節不吻合,故不採用官方圖。",
+   "notes": "實拍為黃色兔兔戴布丁狗咖啡色貝雷帽、坐姿(有小尾巴、嘴張開露粉紅舌)的大型玩偶。疑似 Parade『ちいかわ×サンリオキャラクターズ うさぎ×ポムポムプリン BIGぬいぐるみ』(sanrio.co.jp/news/goods/mx-chiikawa-202506/),但官方圖是站姿造型、嘴閉,細節不吻合,故不採用官方圖。 吉伊卡哇市集(真人開門法)也查無:黃色兔耳+布丁狗帽,疑為ちいかわ×サンリオ聯名,Market 搜尋 ポムポムプリン/サンリオ 無對應毛絨",
    "code": "N181"
   },
   {
@@ -1625,7 +1631,7 @@
     "raw/P_20261205_165559_3.jpg"
    ],
    "confidence": "low",
-   "notes": "白臉+咖啡色頭殼/背部+頭頂小蒂,圓形吊牌是趴睡吉伊卡哇圖案(通用款吊牌)。栗/橡實系、Parade ぽてぽて系都比對過不吻合,角色與商品名無法確定。",
+   "notes": "白臉+咖啡色頭殼/背部+頭頂小蒂,圓形吊牌是趴睡吉伊卡哇圖案(通用款吊牌)。栗/橡實系、Parade ぽてぽて系都比對過不吻合,角色與商品名無法確定。 吉伊卡哇市集(真人開門法)也查無:棕白甲蟲造型(疑ちいかわパーク カブトムシ系),吊飾尺寸版 Market 未找到;只有抱枕/髮箍",
    "code": "N182"
   },
   {
@@ -1692,13 +1698,13 @@
    "code": "N184"
   },
   {
-   "id": "chiikawa_hero_mascot_unknown",
-   "name_ja": "ちいかわ ヒーロー系マスコット(?)",
+   "id": "chiikawa_n185_4571609371182",
+   "name_ja": "ちいかわ デスクトップから見守るひっかけぬいぐるみ（むちゃうマンとちいかわ）",
    "name_en": "Chiikawa hero-style mascot (unidentified)",
-   "name_zh": "吉伊卡哇 英雄造型合體吊飾(待確認)",
+   "name_zh": "吉伊卡哇 桌面守護掛勾娃娃(暴走英雄與吉伊卡哇)",
    "ip": "吉伊卡哇(ちいかわ)",
    "character": "待確認",
-   "maker": "待確認(ちいかわ周邊)",
+   "maker": "ちいかわマーケット",
    "line": "待確認",
    "type": "plush",
    "year": null,
@@ -1711,24 +1717,27 @@
     "マント",
     "マスコット"
    ],
-   "source_images": [],
-   "box_image": "",
-   "main_image": "raw/P_20261205_165559_6.jpg",
+   "source_images": [
+    "https://chiikawamarket.jp/products/4571609371182"
+   ],
+   "box_image": "chiikawa_n185_4571609371182.jpg",
+   "main_image": "box/chiikawa_n185_4571609371182.jpg",
    "photos": [
+    "box/chiikawa_n185_4571609371182.jpg",
     "raw/P_20261205_165559_6.jpg"
    ],
-   "confidence": "low",
-   "notes": "白色熊耳+豬鼻臉的角色,前方連著穿水藍披風/手套、瓶罐形頭、胸前『M』的英雄角色;粉紅吊牌上有同一組圖案。ちいかわマーケット 有『M』英雄鑰匙圈(carabiner)但非此款,未找到對應官方圖。",
+   "confidence": "high",
+   "notes": "真人開門法查吉伊卡哇市集:JAN 4571609371182,https://chiikawamarket.jp/products/4571609371182。",
    "code": "N185"
   },
   {
-   "id": "chiikawa_hachiware_ukulele_mascot_unknown",
-   "name_ja": "ちいかわ ハチワレ ウクレレ マスコット",
+   "id": "chiikawa_n186_4571609371199",
+   "name_ja": "ちいかわ デスクトップから見守るひっかけぬいぐるみ（ギター持ちハチワレ）",
    "name_en": "Chiikawa Hachiware Ukulele Mascot (unidentified)",
-   "name_zh": "吉伊卡哇 小八貓 彈烏克麗麗 小吊飾(待確認)",
+   "name_zh": "吉伊卡哇 桌面守護掛勾娃娃(彈吉他小八貓)",
    "ip": "吉伊卡哇(ちいかわ)",
    "character": "小八貓(ハチワレ)",
-   "maker": "待確認(ちいかわ周邊)",
+   "maker": "ちいかわマーケット",
    "line": "待確認(疑似『弾き語りハチワレ』『ひとりごつ』圖案)",
    "type": "plush",
    "year": null,
@@ -1742,14 +1751,17 @@
     "弾き語り",
     "マスコット"
    ],
-   "source_images": [],
-   "box_image": "",
-   "main_image": "raw/P_20261205_165559_7.jpg",
+   "source_images": [
+    "https://chiikawamarket.jp/products/4571609371199"
+   ],
+   "box_image": "chiikawa_n186_4571609371199.jpg",
+   "main_image": "box/chiikawa_n186_4571609371199.jpg",
    "photos": [
+    "box/chiikawa_n186_4571609371199.jpg",
     "raw/P_20261205_165559_7.jpg"
    ],
-   "confidence": "low",
-   "notes": "吊牌圖案(小八貓坐樹墩彈烏克麗麗)與 JOYPALETTE『弾き語りハチワレ』的官方插圖相同,但那是會搖晃的坐姿玩偶,本件是小吊飾尺寸;エニマイくじ版(綠帽)也不吻合。未找到對應官方圖。",
+   "confidence": "high",
+   "notes": "真人開門法查吉伊卡哇市集:JAN 4571609371199,https://chiikawamarket.jp/products/4571609371199。",
    "code": "N186"
   },
   {
@@ -1819,13 +1831,13 @@
    "code": "N188"
   },
   {
-   "id": "chiikawa_hachiware_big_plush_unknown",
-   "name_ja": "ちいかわ ハチワレ?BIGぬいぐるみ",
+   "id": "chiikawa_n189_4582662917248",
+   "name_ja": "ちいかわ ぬいぐるみキーカバー（ハチワレ）",
    "name_en": "Chiikawa Hachiware? large plush (unidentified)",
-   "name_zh": "吉伊卡哇 小八貓(?)大玩偶(待確認)",
+   "name_zh": "吉伊卡哇 娃娃鑰匙套(小八貓)",
    "ip": "吉伊卡哇(ちいかわ)",
    "character": "小八貓(ハチワレ,推測)",
-   "maker": "待確認(ちいかわ周邊)",
+   "maker": "ちいかわマーケット",
    "line": "待確認",
    "type": "plush",
    "year": null,
@@ -1837,14 +1849,17 @@
     "ハチワレ",
     "BIGぬいぐるみ"
    ],
-   "source_images": [],
-   "box_image": "",
-   "main_image": "raw/P_20261205_165859.jpg",
+   "source_images": [
+    "https://chiikawamarket.jp/products/4582662917248"
+   ],
+   "box_image": "chiikawa_n189_4582662917248.jpg",
+   "main_image": "box/chiikawa_n189_4582662917248.jpg",
    "photos": [
+    "box/chiikawa_n189_4582662917248.jpg",
     "raw/P_20261205_165859.jpg"
    ],
    "confidence": "low",
-   "notes": "白色大型圓身玩偶,頭頂藍色(小八貓配色),貓嘴;擺在展示櫃內。Parade/ちいかわマーケット 的 BIG・おすわり系已比對,表情與嘴型不一致,商品名與廠商無法確定。",
+   "notes": "真人開門法查吉伊卡哇市集:JAN 4582662917248,https://chiikawamarket.jp/products/4582662917248。 外型只部分吻合(白身藍頂),實拍未見扣環,待確認。",
    "code": "N189"
   }
  ]
