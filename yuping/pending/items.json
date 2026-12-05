@@ -1,7 +1,7 @@
 {
  "count": 55,
  "updated": "2026-12-05",
- "build": "20261205192249",
+ "build": "20261205192512",
  "items": [
   {
    "id": "chiikawa_hachiware_halloween_gamaguchi_pouch_2026",
@@ -1843,16 +1843,16 @@
    "code": "N188"
   },
   {
-   "id": "chiikawa_n189_4582662917248",
-   "name_ja": "ちいかわ ぬいぐるみキーカバー（ハチワレ）",
+   "id": "chiikawa_obake_sheet_big_plush_hachiware_furyu_2022",
+   "name_ja": "ちいかわ おばけシーツBIGぬいぐるみ(ハチワレ)",
    "name_en": "Chiikawa Hachiware? large plush (unidentified)",
-   "name_zh": "吉伊卡哇 娃娃鑰匙套(小八貓)",
+   "name_zh": "吉伊卡哇 幽靈床單 BIG 娃娃(小八貓)",
    "ip": "吉伊卡哇(ちいかわ)",
-   "character": "小八貓(ハチワレ,推測)",
-   "maker": "ちいかわマーケット",
-   "line": "待確認",
+   "character": "ハチワレ(小八貓)",
+   "maker": "FuRyu(フリュー)",
+   "line": "ちいかわ おばけシーツBIGぬいぐるみ(全2種)",
    "type": "plush",
-   "year": null,
+   "year": "2022",
    "category": [
     "玩偶"
    ],
@@ -1862,16 +1862,16 @@
     "BIGぬいぐるみ"
    ],
    "source_images": [
-    "https://chiikawamarket.jp/products/4582662917248"
+    "https://dengekionline.com/articles/148306/"
    ],
-   "box_image": "chiikawa_n189_4582662917248.jpg",
-   "main_image": "box/chiikawa_n189_4582662917248.jpg",
+   "box_image": "chiikawa_obake_sheet_big_plush_hachiware_furyu_2022.jpg",
+   "main_image": "box/chiikawa_obake_sheet_big_plush_hachiware_furyu_2022.jpg",
    "photos": [
-    "box/chiikawa_n189_4582662917248.jpg",
+    "box/chiikawa_obake_sheet_big_plush_hachiware_furyu_2022.jpg",
     "raw/P_20261205_165859.jpg"
    ],
-   "confidence": "low",
-   "notes": "真人開門法查吉伊卡哇市集:JAN 4582662917248,https://chiikawamarket.jp/products/4582662917248。 外型只部分吻合(白身藍頂),實拍未見扣環,待確認。",
+   "confidence": "high",
+   "notes": "Derek 指認萬聖節景品;FuRyu おばけシーツBIGぬいぐるみ,2022/9 登場,全2種(ちいかわ/ハチワレ)約28cm。來源 dengekionline.com/articles/148306/。先前誤配的キーカバー已撤。",
    "code": "N189"
   }
  ]
