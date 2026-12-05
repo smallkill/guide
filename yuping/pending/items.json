@@ -1,7 +1,7 @@
 {
  "count": 55,
  "updated": "2026-12-05",
- "build": "20261205183400",
+ "build": "20261205184228",
  "items": [
   {
    "id": "chiikawa_hachiware_halloween_gamaguchi_pouch_2026",
@@ -562,10 +562,10 @@
    "code": "N150"
   },
   {
-   "id": "pokemon_raichu_yurutto_nesoberi_small",
-   "name_ja": "ぬいぐるみ Pokémon Yurutto ライチュウ",
+   "id": "pokemon_raichu_yurutto_mascot",
+   "name_ja": "マスコット Pokémon Yurutto 寝そべりライチュウ",
    "name_en": "Pokémon Yurutto Raichu lying plush",
-   "name_zh": "寶可夢 Yurutto 雷丘 趴姿毛絨娃娃(小)(Kanahei 聯名)",
+   "name_zh": "寶可夢 Yurutto 趴姿雷丘 掛飾(Kanahei 聯名)",
    "ip": "寶可夢(ポケットモンスター)",
    "character": "ライチュウ(雷丘)",
    "maker": "ポケモンセンター(株式会社ポケモン)",
@@ -585,22 +585,24 @@
     "カナヘイ",
     "ねそべり"
    ],
-   "source_images": [],
-   "box_image": "pokemon_raichu_yurutto_nesoberi.jpg",
-   "main_image": "box/pokemon_raichu_yurutto_nesoberi.jpg",
+   "source_images": [
+    "https://www.japanzon.com/en/pokemon/7916-pokemon-center-original-mascot-pokemon-yurutto-sleeping-raichu-4521329320694.html"
+   ],
+   "box_image": "pokemon_raichu_yurutto_mascot.jpg",
+   "main_image": "box/pokemon_raichu_yurutto_mascot.jpg",
    "photos": [
-    "box/pokemon_raichu_yurutto_nesoberi.jpg",
+    "box/pokemon_raichu_yurutto_mascot.jpg",
     "raw/P_20261205_141139_1.jpg"
    ],
    "confidence": "medium",
-   "notes": "Derek 2026-12-05 指認:與 N154 同系列(Pokémon Yurutto),只是尺寸較小。官方圖沿用 N154 的大隻版圖(同設計),小尺寸正式品名/尺寸未查。",
+   "notes": "Derek 指認與 N154~N156 同系列小隻 → マスコット版(球鍊,¥1,100,2020-12-19),JAN 4521329320694。官方名稱/價格:pokemon.jp/info/pokecen/detail/20158.html;圖為零售商 japanzon 商品圖。",
    "code": "N151"
   },
   {
-   "id": "pokemon_pichu_yurutto_nesoberi_small",
-   "name_ja": "ぬいぐるみ Pokémon Yurutto ピチュー",
+   "id": "pokemon_pichu_yurutto_mascot",
+   "name_ja": "マスコット Pokémon Yurutto 寝そべりピチュー",
    "name_en": "Pokémon Yurutto Pichu lying plush",
-   "name_zh": "寶可夢 Yurutto 皮丘 趴姿毛絨娃娃(小)(Kanahei 聯名)",
+   "name_zh": "寶可夢 Yurutto 趴姿皮丘 掛飾(Kanahei 聯名)",
    "ip": "寶可夢(ポケットモンスター)",
    "character": "ピチュー(皮丘)",
    "maker": "ポケモンセンター(株式会社ポケモン)",
@@ -620,22 +622,24 @@
     "カナヘイ",
     "ねそべり"
    ],
-   "source_images": [],
-   "box_image": "pokemon_pichu_yurutto_nesoberi.jpg",
-   "main_image": "box/pokemon_pichu_yurutto_nesoberi.jpg",
+   "source_images": [
+    "https://www.japanzon.com/en/pokemon/7915-pokemon-center-original-mascot-pokemon-yurutto-sleeping-pichu-4521329320670.html"
+   ],
+   "box_image": "pokemon_pichu_yurutto_mascot.jpg",
+   "main_image": "box/pokemon_pichu_yurutto_mascot.jpg",
    "photos": [
-    "box/pokemon_pichu_yurutto_nesoberi.jpg",
+    "box/pokemon_pichu_yurutto_mascot.jpg",
     "raw/P_20261205_141139_2.jpg"
    ],
    "confidence": "medium",
-   "notes": "Derek 2026-12-05 指認:與 N156 同系列(Pokémon Yurutto),只是尺寸較小。官方圖沿用 N156 的大隻版圖(同設計),小尺寸正式品名/尺寸未查。",
+   "notes": "Derek 指認與 N154~N156 同系列小隻 → マスコット版(球鍊,¥1,100,2020-12-19),JAN 4521329320670。官方名稱/價格:pokemon.jp/info/pokecen/detail/20158.html;圖為零售商 japanzon 商品圖。",
    "code": "N152"
   },
   {
-   "id": "pokemon_pikachu_yurutto_nesoberi_small",
-   "name_ja": "ぬいぐるみ Pokémon Yurutto ピカチュウ",
+   "id": "pokemon_pikachu_yurutto_mascot",
+   "name_ja": "マスコット Pokémon Yurutto 寝そべりピカチュウ",
    "name_en": "Pokémon Yurutto Pikachu lying plush",
-   "name_zh": "寶可夢 Yurutto 皮卡丘 趴姿毛絨娃娃(小)(Kanahei 聯名)",
+   "name_zh": "寶可夢 Yurutto 趴姿皮卡丘 掛飾(Kanahei 聯名)",
    "ip": "寶可夢(ポケットモンスター)",
    "character": "ピカチュウ(皮卡丘)",
    "maker": "ポケモンセンター(株式会社ポケモン)",
@@ -655,15 +659,17 @@
     "カナヘイ",
     "ねそべり"
    ],
-   "source_images": [],
-   "box_image": "pokemon_pikachu_yurutto_nesoberi.jpg",
-   "main_image": "box/pokemon_pikachu_yurutto_nesoberi.jpg",
+   "source_images": [
+    "https://www.japanzon.com/en/pokemon/7914-pokemon-center-original-mascot-pokemon-yurutto-sleeping-pikachu-4521329320687.html"
+   ],
+   "box_image": "pokemon_pikachu_yurutto_mascot.jpg",
+   "main_image": "box/pokemon_pikachu_yurutto_mascot.jpg",
    "photos": [
-    "box/pokemon_pikachu_yurutto_nesoberi.jpg",
+    "box/pokemon_pikachu_yurutto_mascot.jpg",
     "raw/P_20261205_141139_3.jpg"
    ],
    "confidence": "medium",
-   "notes": "Derek 2026-12-05 指認:與 N155 同系列(Pokémon Yurutto),只是尺寸較小。官方圖沿用 N155 的大隻版圖(同設計),小尺寸正式品名/尺寸未查。",
+   "notes": "Derek 指認與 N154~N156 同系列小隻 → マスコット版(球鍊,¥1,100,2020-12-19),JAN 4521329320687。官方名稱/價格:pokemon.jp/info/pokecen/detail/20158.html;圖為零售商 japanzon 商品圖。",
    "code": "N153"
   },
   {
@@ -840,16 +846,16 @@
    "code": "N158"
   },
   {
-   "id": "pokemon_green_unidentified_141709_6",
-   "name_ja": "ポケモン ぬいぐるみ(要確認)",
+   "id": "pokemon_whimsicott_migawari_plush",
+   "name_ja": "エルフーンのみがわりぬいぐるみ",
    "name_en": "Green Pokémon plush (unidentified)",
-   "name_zh": "替身娃娃(みがわり)絨毛娃娃",
+   "name_zh": "寶可夢 風妖精的替身 絨毛娃娃(エルフーンのみがわり)",
    "ip": "寶可夢(ポケットモンスター)",
-   "character": "みがわり(替身)",
-   "maker": "",
-   "line": "",
+   "character": "エルフーン(風妖精)の みがわり",
+   "maker": "ポケモンセンター",
+   "line": "みがわりぬいぐるみ",
    "type": "plush",
-   "year": "",
+   "year": "2023",
    "category": [
     "寶可夢",
     "絨毛娃娃"
@@ -857,16 +863,20 @@
    "keywords": [
     "みがわり",
     "替身",
-    "身代わり人形"
+    "エルフーン",
+    "風妖精"
    ],
-   "source_images": [],
-   "box_image": "",
-   "main_image": "raw/P_20261205_141709_6.jpg",
+   "source_images": [
+    "https://www.pokemoncenter-online.com/4521329453880.html"
+   ],
+   "box_image": "pokemon_whimsicott_migawari_plush.jpg",
+   "main_image": "box/pokemon_whimsicott_migawari_plush.jpg",
    "photos": [
+    "box/pokemon_whimsicott_migawari_plush.jpg",
     "raw/P_20261205_141709_6.jpg"
    ],
    "confidence": "medium",
-   "notes": "綠色蛙形身體、白圓肚、橫線瞇眼、臉頰白色刺繡圓點;吊牌有 Pokémon 標誌與藍條,但照片解析度低(595px)讀不出字。多方檢索未找到對應官方商品。待吊牌清晰照。 Derek 2026-12-05 指認:替身娃娃。官方圖與正式品名待查。",
+   "notes": "Derek 指認替身娃娃;官方 Pokémon Center 頁 JAN 4521329453880,2023-08-23,¥1,760。另有 12 吋版與夾子掛飾版,照片無夾子且小隻,判為標準版。",
    "code": "N159"
   },
   {
