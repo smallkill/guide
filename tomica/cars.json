@@ -940,7 +940,7 @@
       "name_en": "Dream Tomica No.151 Pokemon to Dokoiku!? Dokoikkocar (Pikachu)",
       "name_ja": "ドリームトミカ No.151 ポケモンとどこいく!? どこいこっカー",
       "name_zh": "夢幻多美 151號 要跟寶可夢去哪裡!? 去哪裡車(皮卡丘)",
-      "year": 2025,
+      "year": 2024,
       "series": "Dream Tomica",
       "category": [
         "character car",
@@ -1093,7 +1093,7 @@
       "name_en": "Dream Tomica Doraemon Wrapping Bus",
       "name_ja": "ドリームトミカ ドラえもん ラッピングバス",
       "name_zh": "夢幻多美卡 哆啦A夢 彩繪巴士",
-      "year": "2021",
+      "year": "2020",
       "series": "Dream Tomica",
       "category": [
         "角色車",
@@ -1113,7 +1113,7 @@
       "main_image": "box/t158_c.jpg",
       "has_image": true,
       "confidence": "high",
-      "notes": "2021年9月18日發售,為第4代No.158車款,車身周圍印有哆啦A夢圖案",
+      "notes": "2020年9月19日發售,為第4代No.158車款,車身周圍印有哆啦A夢圖案",
       "photos": [
         "box/t158_c.jpg",
         "raw/IMG_3108.jpg"
@@ -1783,7 +1783,7 @@
       "name_en": "Komatsu Excavator PC200-10",
       "name_ja": "コマツ 油圧ショベル PC200-10型",
       "name_zh": "小松 油壓挖土機 PC200-10",
-      "year": "",
+      "year": "2012",
       "series": "Tomica Regular",
       "category": [
         "工程車",
@@ -1862,7 +1862,7 @@
       "name_en": "Disney Motors Tsum Tsum Nemo",
       "name_ja": "ディズニーモータース ツムツム ニモ",
       "name_zh": "多美 迪士尼小汽車 疊疊樂 尼莫",
-      "year": "",
+      "year": "2016",
       "series": "Disney Motors Tsum Tsum",
       "category": [
         "Disney Motors",
@@ -2105,7 +2105,7 @@
       "name_en": "Avante Jr.",
       "name_ja": "アバンテJr.",
       "name_zh": "Avante Jr.",
-      "year": "2023",
+      "year": "2024",
       "series": "Tomica Premium unlimited x Tamiya (Mini 4WD)",
       "category": [
         "迷你四驅車",
@@ -2128,7 +2128,7 @@
       "main_image": "loose/tNA_avante-jr_o.jpg",
       "has_image": true,
       "confidence": "high",
-      "notes": "2023年底發售,象徵1980年代末迷你四驅熱潮的經典機型,還原滾輪轉動機構。無官方番號,圖為官方商品照(非包裝盒)。 官方圖改用 Takara Tomy 官網「トミカ×タミヤ」頁的藍色 アバンテJr. 宣傳圖(原本誤用黑色款)。",
+      "notes": "2024年1月中旬發售,象徵1980年代末迷你四驅熱潮的經典機型,還原滾輪轉動機構。無官方番號,圖為官方商品照(非包裝盒)。 官方圖改用 Takara Tomy 官網「トミカ×タミヤ」頁的藍色 アバンテJr. 宣傳圖(原本誤用黑色款)。",
       "photos": [
         "loose/tNA_avante-jr_o.jpg",
         "raw/IMG_3151.jpg"
@@ -2646,7 +2646,7 @@
       "id": "tNA_disney_motors_cubot_nemo",
       "number": "",
       "name_en": "Disney Motors Cubot Nemo",
-      "name_ja": "ディズニーモータース キューボット ニモ",
+      "name_ja": "ディズニーモータース キュビット ニモ",
       "name_zh": "迪士尼小汽車 方塊車 尼莫",
       "year": "",
       "series": "Disney Motors Cubot",
@@ -2880,7 +2880,7 @@
       "name_en": "Flying Ford Anglia (Harry Potter, USJ limited)",
       "name_ja": "飛ぶフォード・アングリア(ハリー・ポッター、USJ限定)",
       "name_zh": "飛天福特安格里亞(哈利波特,USJ環球影城限定)",
-      "year": "2014",
+      "year": "2015",
       "series": "Tomica Harry Potter (USJ限定)",
       "category": [
         "USJ限定",
@@ -3081,7 +3081,7 @@
       "name_en": "Minion Car Bob",
       "name_ja": "ミニオンカー ボブ",
       "name_zh": "小小兵車 鮑伯(抱著泰迪熊Tim)",
-      "year": "",
+      "year": "2018",
       "series": "Minion Car (USJ限定)",
       "category": [
         "USJ限定",
@@ -4090,7 +4090,7 @@
       "name_en": "Dream Tomica Ghibli Collection 05 Ponyo - Sosuke's Pon-Pon Boat",
       "name_ja": "ドリームトミカ ジブリがいっぱい 05 崖の上のポニョ 宗介のポンポン船",
       "name_zh": "夢幻多美 吉卜力大集合 05 崖上的波妞 宗介的噗噗船",
-      "year": 2022,
+      "year": 2023,
       "series": "ドリームトミカ ジブリがいっぱい",
       "category": [
         "造型車(船)",
