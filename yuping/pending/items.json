@@ -1,7 +1,7 @@
 {
- "count": 55,
+ "count": 54,
  "updated": "2026-12-05",
- "build": "20261205193006",
+ "build": "20261205193347",
  "items": [
   {
    "id": "chiikawa_hachiware_halloween_gamaguchi_pouch_2026",
@@ -422,41 +422,6 @@
    "confidence": "medium",
    "notes": "造型(白色圍兜+紅色醬汁漬、手持草莓愛心餅乾、藍耳尖、藍色扣環)與寶可夢中心 JAN 4521329423784「マスコット PIKACHU DINER ハンバーガー」官方圖一致;品名「ハンバーガー」與手持愛心不完全對應,故 medium。",
    "code": "N146"
-  },
-  {
-   "id": "pokemon_alolan_raichu_magic_hour_mascot",
-   "name_ja": "マスコット Pokémon Magic Hour Illusion! アローラライチュウ",
-   "name_en": "Pokémon Center Mascot Magic Hour Illusion! Alolan Raichu",
-   "name_zh": "寶可夢 阿羅拉雷丘 掛飾玩偶(Magic Hour Illusion! 萬聖節)",
-   "ip": "寶可夢(ポケットモンスター)",
-   "character": "アローラライチュウ(阿羅拉雷丘)",
-   "maker": "ポケモンセンター(株式会社ポケモン)",
-   "line": "Pokémon Magic Hour Illusion!(2026 ハロウィン)",
-   "type": "plush",
-   "year": "2026",
-   "category": [
-    "寶可夢",
-    "絨毛娃娃",
-    "吊飾",
-    "萬聖節"
-   ],
-   "keywords": [
-    "アローラライチュウ",
-    "雷丘",
-    "Raichu",
-    "Magic Hour Illusion",
-    "マスコット"
-   ],
-   "source_images": [],
-   "box_image": "pokemon_alolan_raichu_magic_hour_mascot.jpg",
-   "main_image": "box/pokemon_alolan_raichu_magic_hour_mascot.jpg",
-   "photos": [
-    "box/pokemon_alolan_raichu_magic_hour_mascot.jpg",
-    "raw/P_20261205_140958_3.jpg"
-   ],
-   "confidence": "medium",
-   "notes": "疑似與 N71 同款(同為 Magic Hour Illusion! アローラライチュウ マスコット;依鐵則仍獨立建檔)。官方圖取自 pokemon.co.jp 公告頁的商品群照(單品從群照右下裁出,解析度較低);PCO 單品頁未取得。實拍為袋裝,外型(棕身、黃耳、蝴蝶結、兔耳南瓜吊飾、鬆餅)吻合。",
-   "code": "N147"
   },
   {
    "id": "pokemon_poko_a_pokemon_pikachu_usuiro_mascot",
