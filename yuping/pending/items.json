@@ -1,7 +1,7 @@
 {
  "count": 55,
  "updated": "2026-12-05",
- "build": "20261205183231",
+ "build": "20261205183400",
  "items": [
   {
    "id": "chiikawa_hachiware_halloween_gamaguchi_pouch_2026",
@@ -493,35 +493,38 @@
    "code": "N148"
   },
   {
-   "id": "pokemon_pikachu_pink_fluffy_hat_unknown",
+   "id": "pokemon_pikachu_pokexciting_taipei_2026",
    "name_ja": "",
-   "name_en": "",
-   "name_zh": "寶可夢 皮卡丘 粉紅毛絨帽・黑色音浪T恤 絨毛娃娃(品名待確認)",
+   "name_en": "PokéXciting! Pikachu mascot (Taipei, pink)",
+   "name_zh": "PokéXciting! 台北粉紅皮卡丘吉祥物(爆炸頭)",
    "ip": "寶可夢(ポケットモンスター)",
-   "character": "ピカチュウ",
-   "maker": "ポケモンセンター(推測)",
-   "line": "",
+   "character": "ピカチュウ(皮卡丘)",
+   "maker": "ポケモンセンター TAIPEI",
+   "line": "PokéXciting!(寶可夢 30 週年巡迴)",
    "type": "plush",
-   "year": "",
+   "year": "2026",
    "category": [
     "寶可夢",
-    "絨毛娃娃"
+    "絨毛娃娃",
+    "寶可夢中心",
+    "地區限定"
    ],
    "keywords": [
-    "ピカチュウ",
-    "ピンク",
-    "帽子",
-    "Tシャツ",
-    "皮卡丘"
+    "PokéXciting",
+    "台北限定",
+    "皮卡丘",
+    "吉祥物",
+    "爆炸頭"
    ],
    "source_images": [],
-   "box_image": "",
-   "main_image": "raw/P_20261205_140958_5.jpg",
+   "box_image": "pokemon_pikachu_pokexciting_taipei_2026.jpg",
+   "main_image": "box/pokemon_pikachu_pokexciting_taipei_2026.jpg",
    "photos": [
+    "box/pokemon_pikachu_pokexciting_taipei_2026.jpg",
     "raw/P_20261205_140958_5.jpg"
    ],
-   "confidence": "low",
-   "notes": "穿黑T恤(彩色音量條圖案)、戴粉紅亮絲毛絨大帽(有黑耳)的皮卡丘。多次搜尋(PCO站內、WebSearch)均未找到;系列與官方圖皆未確認。請 Yuping 看吊牌或提供購買處。",
+   "confidence": "high",
+   "notes": "Derek 2026-12-05 指認:爆炸頭台北限定款(Derek 自己也有一隻)。官方圖沿用寶可夢中心娃娃圖鑑 16 號(2026/10/10 開賣,NT$450,附扣環)。",
    "code": "N149"
   },
   {
@@ -840,9 +843,9 @@
    "id": "pokemon_green_unidentified_141709_6",
    "name_ja": "ポケモン ぬいぐるみ(要確認)",
    "name_en": "Green Pokémon plush (unidentified)",
-   "name_zh": "寶可夢 綠色毛絨玩偶(角色未確認)",
+   "name_zh": "替身娃娃(みがわり)絨毛娃娃",
    "ip": "寶可夢(ポケットモンスター)",
-   "character": "(未確認,疑為百變怪變身或蛙系寶可夢)",
+   "character": "みがわり(替身)",
    "maker": "",
    "line": "",
    "type": "plush",
@@ -852,8 +855,9 @@
     "絨毛娃娃"
    ],
    "keywords": [
-    "ポケモン",
-    "緑"
+    "みがわり",
+    "替身",
+    "身代わり人形"
    ],
    "source_images": [],
    "box_image": "",
@@ -861,8 +865,8 @@
    "photos": [
     "raw/P_20261205_141709_6.jpg"
    ],
-   "confidence": "low",
-   "notes": "綠色蛙形身體、白圓肚、橫線瞇眼、臉頰白色刺繡圓點;吊牌有 Pokémon 標誌與藍條,但照片解析度低(595px)讀不出字。多方檢索未找到對應官方商品。待吊牌清晰照。",
+   "confidence": "medium",
+   "notes": "綠色蛙形身體、白圓肚、橫線瞇眼、臉頰白色刺繡圓點;吊牌有 Pokémon 標誌與藍條,但照片解析度低(595px)讀不出字。多方檢索未找到對應官方商品。待吊牌清晰照。 Derek 2026-12-05 指認:替身娃娃。官方圖與正式品名待查。",
    "code": "N159"
   },
   {
