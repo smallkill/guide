@@ -249,7 +249,7 @@
       "name_en": "No.101 Isuzu Giga Dump Truck",
       "name_ja": "トミカ No.101 いすゞ ギガ ダンプカー",
       "name_zh": "多美卡 No.101 五十鈴 Giga 傾卸車",
-      "year": "",
+      "year": "2016",
       "series": "トミカ 標準車(No.1-120)",
       "category": [
         "工程/作業車"
@@ -270,7 +270,7 @@
       "main_image": "loose/t101_isuzu_giga_dump_o.jpg",
       "has_image": true,
       "confidence": "high",
-      "notes": "JAN 4904810859864(サック箱版);確切發售年份未查得;僅找到清楚裸車產品照",
+      "notes": "JAN 4904810859864(サック箱版);確切發售年份未查得;僅找到清楚裸車產品照 發售年 2016(https://www.amiami.jp/top/detail/detail?gcode=TOY-SCL2-57605)",
       "photos": [
         "loose/t101_isuzu_giga_dump_o.jpg",
         "raw/IMG_3101.jpg"
@@ -285,7 +285,7 @@
       "name_en": "Hitachi Construction Machinery Rigid Dump Truck EH3500ACII",
       "name_ja": "日立建機 リジッドダンプトラック EH3500ACII",
       "name_zh": "日立建機 剛性自卸卡車 EH3500ACII",
-      "year": "",
+      "year": "2009",
       "series": "Tomica Regular",
       "category": [
         "工程車",
@@ -308,7 +308,7 @@
       "main_image": "loose/t102_c.jpg",
       "has_image": true,
       "confidence": "high",
-      "notes": "Visible text 'HITACHI, EH3500ACII' is an exact match to Tomica No.102. Product photo sourced via kakaku.com listing (rakuten cabinet image), visually confirmed as identical model/livery.",
+      "notes": "Visible text 'HITACHI, EH3500ACII' is an exact match to Tomica No.102. Product photo sourced via kakaku.com listing (rakuten cabinet image), visually confirmed as identical model/livery. No.102-3 發売 2009.09(https://tomicadas.on.coocan.jp/c_102-03.htm)",
       "photos": [
         "loose/t102_c.jpg",
         "raw/IMG_3167.jpg"
@@ -2648,7 +2648,7 @@
       "name_en": "Disney Motors Cubot Nemo",
       "name_ja": "ディズニーモータース キュビット ニモ",
       "name_zh": "迪士尼小汽車 方塊車 尼莫",
-      "year": "",
+      "year": "2016",
       "series": "Disney Motors Cubot",
       "category": [
         "Disney",
@@ -2671,7 +2671,7 @@
       "main_image": "loose/tNA_disney_motors_cubot_nemo.jpg",
       "has_image": true,
       "confidence": "low",
-      "notes": "從 fril.jp 商品頁 og:image 抓得清楚裸車照(https://img.fril.jp/img/778122985/l/2638905113.jpg),Read 自檢確認為橘白 Nemo 造型方塊車,與原描述相符。未找到盒裝照;番號與年份查無資料,未額外耗用 WebSearch。",
+      "notes": "從 fril.jp 商品頁 og:image 抓得清楚裸車照(https://img.fril.jp/img/778122985/l/2638905113.jpg),Read 自檢確認為橘白 Nemo 造型方塊車,與原描述相符。未找到盒裝照;番號與年份查無資料,未額外耗用 WebSearch。 發売 2016.06(https://tomicadas.on.coocan.jp/c_disney_motors.htm)",
       "photos": [
         "loose/tNA_disney_motors_cubot_nemo.jpg",
         "raw/IMG_3190.jpg"
@@ -3476,7 +3476,7 @@
       "name_en": "Mario Kart Bowser (USJ limited)",
       "name_ja": "マリオカート クッパ",
       "name_zh": "瑪利歐賽車 庫巴",
-      "year": "2020",
+      "year": "2021",
       "series": "Tomica Mario Kart (USJ限定)",
       "category": [
         "USJ限定",
@@ -3500,7 +3500,7 @@
       "main_image": "box/tNA_usj_mariokart_bowser.jpg",
       "has_image": true,
       "confidence": "high",
-      "notes": "從fril.jp商品頁og:image抓得清楚盒裝正面照(トミカ MARIOKART),Read自檢確認角色為Bowser、與其餘同系列包裝設計一致。USJ園區限定，無官方型錄番號；注意另有Bowser Jr.不同款。",
+      "notes": "從fril.jp商品頁og:image抓得清楚盒裝正面照(トミカ MARIOKART),Read自檢確認角色為Bowser、與其餘同系列包裝設計一致。USJ園區限定，無官方型錄番號；注意另有Bowser Jr.不同款。 商品頁 Release Date: March 2021(https://www.dreamtoys.com.hk/products/tomica-universal-studios-japan-mario-kart-yoshi-usj),配合 USJ 任天堂世界 2021/3/18 開幕;同系列推定同年",
       "photos": [
         "box/tNA_usj_mariokart_bowser.jpg",
         "raw/IMG_3187.jpg"
@@ -3515,7 +3515,7 @@
       "name_en": "Mario Kart Luigi (USJ limited)",
       "name_ja": "マリオカート ルイージ",
       "name_zh": "瑪利歐賽車 路易吉",
-      "year": "2020",
+      "year": "2021",
       "series": "Tomica Mario Kart (USJ限定)",
       "category": [
         "USJ限定",
@@ -3539,7 +3539,7 @@
       "main_image": "box/tNA_usj_mariokart_luigi.jpg",
       "has_image": true,
       "confidence": "high",
-      "notes": "既有盒裝照已Read自檢確認清楚可見綠色Luigi與MARIOKART系列包裝設計,與其餘同系列一致(一般版而非黑色SPECIAL EDITION)。USJ園區限定，無官方型錄番號。",
+      "notes": "既有盒裝照已Read自檢確認清楚可見綠色Luigi與MARIOKART系列包裝設計,與其餘同系列一致(一般版而非黑色SPECIAL EDITION)。USJ園區限定，無官方型錄番號。 商品頁 Release Date: March 2021(https://www.dreamtoys.com.hk/products/tomica-universal-studios-japan-mario-kart-yoshi-usj),配合 USJ 任天堂世界 2021/3/18 開幕;同系列推定同年",
       "photos": [
         "box/tNA_usj_mariokart_luigi.jpg",
         "raw/IMG_3185.jpg"
@@ -3554,7 +3554,7 @@
       "name_en": "Mario Kart Mario (USJ limited)",
       "name_ja": "マリオカート マリオ",
       "name_zh": "瑪利歐賽車 瑪利歐",
-      "year": "2020",
+      "year": "2021",
       "series": "Tomica Mario Kart (USJ限定)",
       "category": [
         "USJ限定",
@@ -3578,7 +3578,7 @@
       "main_image": "box/tNA_usj_mariokart_mario.jpg",
       "has_image": true,
       "confidence": "high",
-      "notes": "從fril.jp商品頁og:image抓得清楚盒裝正面照,Read自檢確認角色與MARIOKART系列設計相符。USJ園區限定，無官方型錄番號。",
+      "notes": "從fril.jp商品頁og:image抓得清楚盒裝正面照,Read自檢確認角色與MARIOKART系列設計相符。USJ園區限定，無官方型錄番號。 商品頁 Release Date: March 2021(https://www.dreamtoys.com.hk/products/tomica-universal-studios-japan-mario-kart-yoshi-usj),配合 USJ 任天堂世界 2021/3/18 開幕;同系列推定同年",
       "photos": [
         "box/tNA_usj_mariokart_mario.jpg",
         "raw/IMG_3186.jpg"
@@ -3593,7 +3593,7 @@
       "name_en": "Mario Kart Peach (USJ limited)",
       "name_ja": "マリオカート ピーチ",
       "name_zh": "瑪利歐賽車 碧姬公主",
-      "year": "2020",
+      "year": "2021",
       "series": "Tomica Mario Kart (USJ限定)",
       "category": [
         "USJ限定",
@@ -3617,7 +3617,7 @@
       "main_image": "box/tNA_usj_mariokart_peach.jpg",
       "has_image": true,
       "confidence": "high",
-      "notes": "從fril.jp商品頁og:image抓得清楚盒裝正面照,Read自檢確認角色為Peach與MARIOKART系列設計相符。USJ環球影城超級任天堂世界園區限定商品(約¥1,600)，無官方型錄番號；系列約2020年12月上市。",
+      "notes": "從fril.jp商品頁og:image抓得清楚盒裝正面照,Read自檢確認角色為Peach與MARIOKART系列設計相符。USJ環球影城超級任天堂世界園區限定商品(約¥1,600)，無官方型錄番號；系列約2020年12月上市。 商品頁 Release Date: March 2021(https://www.dreamtoys.com.hk/products/tomica-universal-studios-japan-mario-kart-yoshi-usj),配合 USJ 任天堂世界 2021/3/18 開幕;同系列推定同年",
       "photos": [
         "box/tNA_usj_mariokart_peach.jpg",
         "raw/IMG_3182.jpg"
@@ -3632,7 +3632,7 @@
       "name_en": "Mario Kart Toad (USJ limited)",
       "name_ja": "マリオカート キノピオ",
       "name_zh": "瑪利歐賽車 奇諾比奧(蘑菇仔)",
-      "year": "2020",
+      "year": "2021",
       "series": "Tomica Mario Kart (USJ限定)",
       "category": [
         "USJ限定",
@@ -3656,7 +3656,7 @@
       "main_image": "box/tNA_usj_mariokart_toad.jpg",
       "has_image": true,
       "confidence": "high",
-      "notes": "從fril.jp商品頁og:image抓得清楚盒裝正面照,Read自檢確認角色為Toad與MARIOKART系列設計相符。USJ園區限定，無官方型錄番號。",
+      "notes": "從fril.jp商品頁og:image抓得清楚盒裝正面照,Read自檢確認角色為Toad與MARIOKART系列設計相符。USJ園區限定，無官方型錄番號。 商品頁 Release Date: March 2021(https://www.dreamtoys.com.hk/products/tomica-universal-studios-japan-mario-kart-yoshi-usj),配合 USJ 任天堂世界 2021/3/18 開幕;同系列推定同年",
       "photos": [
         "box/tNA_usj_mariokart_toad.jpg",
         "raw/IMG_3184.jpg"
@@ -3671,7 +3671,7 @@
       "name_en": "Mario Kart Yoshi (USJ limited)",
       "name_ja": "マリオカート ヨッシー",
       "name_zh": "瑪利歐賽車 耀西",
-      "year": "2020",
+      "year": "2021",
       "series": "Tomica Mario Kart (USJ限定)",
       "category": [
         "USJ限定",
@@ -3695,7 +3695,7 @@
       "main_image": "box/tNA_usj_mariokart_yoshi.jpg",
       "has_image": true,
       "confidence": "high",
-      "notes": "既有盒裝照已Read自檢確認清楚可見綠色Yoshi與MARIOKART系列包裝設計,與其餘同系列一致。原fril.jp頁面重新抓取時商品已下架(og:image改回站方預設圖),沿用既有已驗證圖檔,未額外耗用WebSearch。USJ園區限定，無官方型錄番號。",
+      "notes": "既有盒裝照已Read自檢確認清楚可見綠色Yoshi與MARIOKART系列包裝設計,與其餘同系列一致。原fril.jp頁面重新抓取時商品已下架(og:image改回站方預設圖),沿用既有已驗證圖檔,未額外耗用WebSearch。USJ園區限定，無官方型錄番號。 商品頁 Release Date: March 2021(https://www.dreamtoys.com.hk/products/tomica-universal-studios-japan-mario-kart-yoshi-usj),配合 USJ 任天堂世界 2021/3/18 開幕;同系列推定同年",
       "photos": [
         "box/tNA_usj_mariokart_yoshi.jpg",
         "raw/IMG_3183.jpg"
@@ -4427,7 +4427,7 @@
       "name_en": "Disney Resort Cruiser (Undercover Mission ver.)",
       "name_ja": "ディズニー・ビークル・コレクション〈トミカ〉 ズートピア(ディズニーリゾートクルーザー アンダーカバーミッション)",
       "name_zh": "迪士尼交通工具收藏系列 迪士尼度假區巡遊巴士(秘密行動版)",
-      "year": "",
+      "year": "2025",
       "series": "Disney Motors / Disney Resort Cruiser",
       "category": [
         "迪士尼",
@@ -4448,7 +4448,7 @@
       "main_image": "loose/tNA_disney-resort-cruiser-undercover-mission_c.jpg",
       "has_image": true,
       "confidence": "high",
-      "notes": "東京迪士尼度假區「動物方城市 Undercover Mission」主題的度假區巡遊巴士,粉紫車身、車頂與車側有茱蒂與尼克的偵查道具圖案。官方圖取自迪士尼官方商店 ディズニーストア.jp「ディズニー・ビークル・コレクション〈トミカ〉 ズートピア」商品頁,與盒裝實拍比對一致。 年份待補:原記 2001 不可能(《動物方城市》2016 年上映),查官方/零售頁均未找到此款確切發售日,故清空 year。",
+      "notes": "東京迪士尼度假區「動物方城市 Undercover Mission」主題的度假區巡遊巴士,粉紫車身、車頂與車側有茱蒂與尼克的偵查道具圖案。官方圖取自迪士尼官方商店 ディズニーストア.jp「ディズニー・ビークル・コレクション〈トミカ〉 ズートピア」商品頁,與盒裝實拍比對一致。 年份待補:原記 2001 不可能(《動物方城市》2016 年上映),查官方/零售頁均未找到此款確切發售日,故清空 year。 2025/11 發售為單一 blog 來源、配合《動物方城市2》2025/11 上映(https://ameblo.jp/youmeshi83/entry-12948899332.html)",
       "photos": [
         "loose/tNA_disney-resort-cruiser-undercover-mission_c.jpg",
         "raw/IMG_3112.jpg"
