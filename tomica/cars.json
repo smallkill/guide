@@ -73,7 +73,7 @@
       "main_image": "loose/t05_fiat500_o.jpg",
       "has_image": true,
       "confidence": "high",
-      "notes": "Tomica Premium unlimited系列編號05,2024/12/21發售,以2018年Tomica Premium 29 Fiat 500F為基礎重新開模,呈現電影《魯邦三世 卡里奧斯特羅之城》中的座車。圖為官方商品照(非包裝盒)。 2026-12-05 Derek 確認:此為 Tomica Premium unlimited 05(ルパン三世 系列)的 05,與名探偵コナン系列的 05 各自獨立編號,非重複。",
+      "notes": "Tomica Premium unlimited系列編號05,2024/12/21發售,以2018年Tomica Premium 29 Fiat 500F為基礎重新開模,呈現電影《魯邦三世 卡里奧斯特羅之城》中的座車。圖為官方商品照(非包裝盒)。 2026-12-05 Derek 確認:此為 Tomica Premium unlimited 05(ルパン三世 系列)的 05,與名探偵コナン系列的 05 各自獨立編號,非重複。 官方依據:Takara Tomy 官網 unlimited 系列兩款皆稱「05」(new/2412.htm「05 ルパン三世 カリオストロの城 フィアット500」2024年12月;https://www.takaratomy.co.jp/products/tomica/new/2412.htm、https://www.takaratomy.co.jp/products/tomica/tomicabrand/unlimited/unlimited-05/),同號為官方事實。",
       "photos": [
         "loose/t05_fiat500_o.jpg",
         "raw/IMG_3142.jpg"
@@ -113,7 +113,7 @@
       "main_image": "loose/t05_rx7-amuro_c.jpg",
       "has_image": true,
       "confidence": "high",
-      "notes": "Tomica Premium unlimited系列編號05(與Fiat 500同編號05,屬不同批次改版,id以車型slug區分避免衝突),2023/10/21發售,重現安室透座駕白色RX-7,可開關車門及避震結構。圖為零售平台商品照(非包裝盒)。 2026-12-05 Derek 確認:此為 Tomica Premium unlimited 05(名探偵コナン 系列)的 05,與ルパン三世系列的 05 各自獨立編號,非重複。",
+      "notes": "Tomica Premium unlimited系列編號05(與Fiat 500同編號05,屬不同批次改版,id以車型slug區分避免衝突),2023/10/21發售,重現安室透座駕白色RX-7,可開關車門及避震結構。圖為零售平台商品照(非包裝盒)。 2026-12-05 Derek 確認:此為 Tomica Premium unlimited 05(名探偵コナン 系列)的 05,與ルパン三世系列的 05 各自獨立編號,非重複。 官方依據:Takara Tomy 官網 unlimited 系列兩款皆稱「05」(unlimited/unlimited-05/「05 名探偵コナン RX-7(安室透)」;https://www.takaratomy.co.jp/products/tomica/new/2412.htm、https://www.takaratomy.co.jp/products/tomica/tomicabrand/unlimited/unlimited-05/),同號為官方事實。",
       "photos": [
         "loose/t05_rx7-amuro_c.jpg",
         "raw/IMG_3150.jpg"
@@ -548,7 +548,7 @@
       "id": "t132",
       "number": 132,
       "name_en": "Morita Small Off-Road Fire Fighting Vehicle Red Ladybug & Transporter",
-      "name_ja": "モリタ小型オフロード消防車 レッドレディバグ&トランスポーター",
+      "name_ja": "モリタ 小型オフロード消防車 レッドレディバグ ＆ 搬送車",
       "name_zh": "森田小型越野消防車 紅色瓢蟲號&運輸車",
       "year": 2026,
       "series": "Long Type Tomica",
@@ -574,7 +574,7 @@
       "main_image": "loose/t132_o.jpg",
       "has_image": true,
       "confidence": "high",
-      "notes": "Long Tomica No.132,2026年新發售。展示圖為官方單車去背照(取自HLJ),非盒裝照。",
+      "notes": "Long Tomica No.132,2026年新發售。展示圖為官方單車去背照(取自HLJ),非盒裝照。 官方:2026年6月發售 ¥1,100,官方名「No.132 モリタ 小型オフロード消防車 レッドレディバグ ＆ 搬送車」(https://www.takaratomy.co.jp/products/tomica/new/2606.htm)。",
       "photos": [
         "loose/t132_o.jpg",
         "raw/IMG_3075.jpg"
@@ -3788,7 +3788,7 @@
       "id": "tNA_zootopia2",
       "number": "",
       "name_en": "Dream Tomica SP Disney Motors Goody Carry - Zootopia 2",
-      "name_ja": "ドリームトミカ SP ディズニーモータース グッディキャリー ズートピア2",
+      "name_ja": "ディズニーモータース グッディキャリー ズートピア２",
       "name_zh": "夢幻多美 SP 迪士尼汽車 好夥伴貨車 動物方城市2(非官方譯名)",
       "year": "2025",
       "series": "Dream Tomica SP / Disney Motors",
@@ -3812,7 +3812,7 @@
       "main_image": "box/tNA_zootopia2.jpg",
       "has_image": true,
       "confidence": "high",
-      "notes": "發售日 2025-11-08(HLJ 商品頁);無官方番號,中文名為非官方翻譯 2026-12-05 Derek 實物確認(資料與圖為同一款)。",
+      "notes": "發售日 2025-11-08(HLJ 商品頁);無官方番號,中文名為非官方翻譯 2026-12-05 Derek 實物確認(資料與圖為同一款)。 官方:2025年11月發售 ¥880,官方名「ディズニーモータース グッディキャリー ズートピア２」(https://www.takaratomy.co.jp/products/tomica/new/2511.htm)。",
       "photos": [
         "box/tNA_zootopia2.jpg",
         "raw/IMG_3118.jpg"
@@ -4128,7 +4128,7 @@
       "name_en": "Zootopia Tomica Judy's Mini Patrol Car",
       "name_ja": "ドリームトミカSP ズートピア ジュディのミニパトカー",
       "name_zh": "夢幻多美卡 SP 朱迪的迷你巡邏車(動物方城市)",
-      "year": "",
+      "year": "2025",
       "series": "Dream Tomica SP",
       "category": [
         "Disney",
@@ -4153,7 +4153,7 @@
       "main_image": "loose/tjudy.jpg",
       "has_image": true,
       "confidence": "low",
-      "notes": "既有裸車照已Read自檢確認清楚可見白色ZPD警車造型與Judy人偶,與商品相符。JAN 4904810099741 / HLJ SKU TKT85643,SP特別項目無正式型錄編號;另有2025年Zootopia 2紀念版可能為不同款,無法確認確切版本，故confidence維持low，未再花WebSearch額度重查。",
+      "notes": "既有裸車照已Read自檢確認清楚可見白色ZPD警車造型與Judy人偶,與商品相符。JAN 4904810099741 / HLJ SKU TKT85643,SP特別項目無正式型錄編號;另有2025年Zootopia 2紀念版可能為不同款,無法確認確切版本，故confidence維持low，未再花WebSearch額度重查。 官方:「ジュディのミニパトカー」¥1,100 列於 2025年11月新製品頁(https://www.takaratomy.co.jp/products/tomica/new/2511.htm),year 暫填 2025;官網未說明是否為舊款再販,實物可能為舊款(JAN 4904810099741)。",
       "photos": [
         "loose/tjudy.jpg",
         "raw/IMG_3131.jpg"
