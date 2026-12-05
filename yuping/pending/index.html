@@ -94,7 +94,7 @@ CatalogViewer.init({
     {id:'maker',label:'依廠商',key:c=>c.maker||'其他'},
     {id:'type',label:'依類型',key:c=>TYPE_LABEL[c.type]||'其他'}
   ],
-  summary:(d,items)=>{const withImg=items.filter(c=>c.main_image).length,low=items.filter(c=>c.confidence==='low').length;
+  summary:(d,items)=>{const withImg=items.filter(c=>c.box_image).length,low=items.filter(c=>c.confidence==='low').length;
     return `${items.length} 件 · ${withImg} 有官方圖${low?` · ${low} 待確認`:''} · 更新 ${d.updated||''}`;},
   loadError:'items.json 載入失敗:'
 });
