@@ -1,7 +1,7 @@
 {
  "count": 54,
  "updated": "2026-12-05",
- "build": "20261205194243",
+ "build": "20261205194452",
  "items": [
   {
    "id": "chiikawa_hachiware_halloween_gamaguchi_pouch_2026",
@@ -157,7 +157,7 @@
    "maker": "MegaHouse(BANDAI NAMCO 盒標)",
    "line": "るかっぷ",
    "type": "figure",
-   "year": "2025",
+   "year": "2024",
    "category": [
     "銀魂",
     "公仔",
@@ -295,7 +295,7 @@
    "maker": "ポケモンセンター(株式会社ポケモン)",
    "line": "スタンドミラー",
    "type": "other",
-   "year": "",
+   "year": "2025",
    "category": [
     "寶可夢",
     "雜貨",
@@ -365,7 +365,7 @@
    "maker": "ポケモンセンター(株式会社ポケモン)",
    "line": "PIKACHU DINER",
    "type": "plush",
-   "year": "",
+   "year": "2025",
    "category": [
     "寶可夢",
     "絨毛娃娃",
@@ -399,7 +399,7 @@
    "maker": "ポケモンセンター(株式会社ポケモン)",
    "line": "PIKACHU DINER",
    "type": "plush",
-   "year": "",
+   "year": "2025",
    "category": [
     "寶可夢",
     "絨毛娃娃",
@@ -639,7 +639,7 @@
   },
   {
    "id": "pokemon_raichu_yurutto_nesoberi",
-   "name_ja": "ぬいぐるみ Pokémon Yurutto ライチュウ",
+   "name_ja": "ぬいぐるみ Pokémon Yurutto 寝そべりライチュウ",
    "name_en": "Pokémon Yurutto Raichu lying plush",
    "name_zh": "寶可夢 Yurutto 雷丘 趴姿毛絨娃娃(Kanahei 聯名)",
    "ip": "寶可夢(ポケットモンスター)",
@@ -674,7 +674,7 @@
   },
   {
    "id": "pokemon_pikachu_yurutto_nesoberi",
-   "name_ja": "ぬいぐるみ Pokémon Yurutto ピカチュウ",
+   "name_ja": "ぬいぐるみ Pokémon Yurutto 寝そべりピカチュウ",
    "name_en": "Pokémon Yurutto Pikachu lying plush",
    "name_zh": "寶可夢 Yurutto 皮卡丘 趴姿毛絨娃娃(Kanahei 聯名)",
    "ip": "寶可夢(ポケットモンスター)",
@@ -709,7 +709,7 @@
   },
   {
    "id": "pokemon_pichu_yurutto_nesoberi",
-   "name_ja": "ぬいぐるみ Pokémon Yurutto ピチュー",
+   "name_ja": "ぬいぐるみ Pokémon Yurutto 寝そべりピチュー",
    "name_en": "Pokémon Yurutto Pichu lying plush",
    "name_zh": "寶可夢 Yurutto 皮丘 趴姿毛絨娃娃(Kanahei 聯名)",
    "ip": "寶可夢(ポケットモンスター)",
@@ -786,7 +786,7 @@
    "maker": "ポケモンセンター(株式会社ポケモン)",
    "line": "へんしん!メタモン",
    "type": "plush",
-   "year": "",
+   "year": "2016",
    "category": [
     "寶可夢",
     "絨毛娃娃",
@@ -854,7 +854,7 @@
    "maker": "ポケモンセンター(株式会社ポケモン)",
    "line": "へんしん!メタモン",
    "type": "plush",
-   "year": "",
+   "year": "2019",
    "category": [
     "寶可夢",
     "絨毛娃娃",
@@ -1124,7 +1124,7 @@
    "name_zh": "吉伊卡哇 討伐吊飾玩偶(頭頂螺旋槳) 小八貓",
    "ip": "吉伊卡哇(ちいかわ)",
    "character": "ハチワレ",
-   "maker": "パレード(PARADE)/TAITO",
+   "maker": "パレード(Parade)",
    "line": "討伐マスコット(全3種)",
    "type": "plush",
    "year": "2024",
@@ -1158,7 +1158,7 @@
    "name_zh": "吉伊卡哇 討伐吊飾玩偶(頭頂螺旋槳) 吉伊卡哇",
    "ip": "吉伊卡哇(ちいかわ)",
    "character": "ちいかわ",
-   "maker": "パレード(PARADE)/TAITO",
+   "maker": "パレード(Parade)",
    "line": "討伐マスコット(全3種)",
    "type": "plush",
    "year": "2024",
@@ -1192,7 +1192,7 @@
    "name_zh": "吉伊卡哇 討伐吊飾玩偶(頭頂螺旋槳) 兔兔",
    "ip": "吉伊卡哇(ちいかわ)",
    "character": "うさぎ",
-   "maker": "パレード(PARADE)/TAITO",
+   "maker": "パレード(Parade)",
    "line": "討伐マスコット(全3種)",
    "type": "plush",
    "year": "2024",
@@ -1221,12 +1221,12 @@
   },
   {
    "id": "chiikawa_hachiware_hula_mascot_2026",
-   "name_ja": "映画ちいかわ マスコット(ハチワレ)フラダンス衣装",
+   "name_ja": "映画ちいかわ マスコット(ハチワレ)",
    "name_en": "Chiikawa Movie Hula Mascot (Hachiware)",
    "name_zh": "吉伊卡哇 小八貓 草裙舞造型吊飾(電影 人魚之島的祕密)",
    "ip": "吉伊卡哇(ちいかわ)",
    "character": "小八貓(ハチワレ)",
-   "maker": "ちいかわマーケット(ナガノ)",
+   "maker": "グレイ・パーカー・サービス(ちいかわマーケット)",
    "line": "映画ちいかわ 人魚の島のひみつ(2026) マスコット",
    "type": "plush",
    "year": 2026,
@@ -1254,12 +1254,12 @@
   },
   {
    "id": "chiikawa_chiikawa_hula_mascot_2026",
-   "name_ja": "映画ちいかわ マスコット(ちいかわ)フラダンス衣装",
+   "name_ja": "映画ちいかわ マスコット(ちいかわ)",
    "name_en": "Chiikawa Movie Hula Mascot (Chiikawa)",
    "name_zh": "吉伊卡哇 吉伊卡哇 草裙舞造型吊飾(電影 人魚之島的祕密)",
    "ip": "吉伊卡哇(ちいかわ)",
    "character": "吉伊卡哇(ちいかわ)",
-   "maker": "ちいかわマーケット(ナガノ)",
+   "maker": "グレイ・パーカー・サービス(ちいかわマーケット)",
    "line": "映画ちいかわ 人魚の島のひみつ(2026) マスコット",
    "type": "plush",
    "year": 2026,
@@ -1286,12 +1286,12 @@
   },
   {
    "id": "chiikawa_usagi_hula_mascot_2026",
-   "name_ja": "映画ちいかわ マスコット(うさぎ)フラダンス衣装",
+   "name_ja": "映画ちいかわ マスコット(うさぎ)",
    "name_en": "Chiikawa Movie Hula Mascot (Usagi)",
    "name_zh": "吉伊卡哇 兔兔 草裙舞造型吊飾(電影 人魚之島的祕密)",
    "ip": "吉伊卡哇(ちいかわ)",
    "character": "兔兔(うさぎ)",
-   "maker": "ちいかわマーケット(ナガノ)",
+   "maker": "グレイ・パーカー・サービス(ちいかわマーケット)",
    "line": "映画ちいかわ 人魚の島のひみつ(2026) マスコット",
    "type": "plush",
    "year": 2026,
@@ -1385,15 +1385,15 @@
   },
   {
    "id": "chiikawa_baby_usagi_duck_mascot_2026",
-   "name_ja": "Chiikawa Baby うさぎ アヒルに乗ったマスコット",
+   "name_ja": "Chiikawa Baby おまるマスコット(うさぎ)",
    "name_en": "Chiikawa Baby Usagi Riding a Duck Mascot",
-   "name_zh": "吉伊卡哇 Baby 兔兔騎白鴨吊飾",
+   "name_zh": "Chiikawa Baby 便盆吊飾(兔兔)",
    "ip": "吉伊卡哇(ちいかわ)",
    "character": "兔兔(うさぎ,Baby 版)",
    "maker": "ちいかわマーケット(ナガノ)",
    "line": "Chiikawa Baby",
    "type": "plush",
-   "year": 2026,
+   "year": "2026",
    "category": [
     "吊飾"
    ],
@@ -1425,7 +1425,7 @@
    "maker": "ちいかわマーケット",
    "line": "待確認",
    "type": "plush",
-   "year": null,
+   "year": "2025",
    "category": [
     "玩偶"
    ],
@@ -1457,7 +1457,7 @@
    "maker": "ちいかわマーケット",
    "line": "待確認",
    "type": "plush",
-   "year": null,
+   "year": "2025",
    "category": [
     "玩偶"
    ],
@@ -1512,12 +1512,12 @@
   },
   {
    "id": "chiikawa_usagi_nuipalette_sakura_2026",
-   "name_ja": "ちいかわ ぬいぱれっと〜さくらいろ〜 うさぎ",
+   "name_ja": "ちいかわ ぬいぱれっと〜さくらいろ〜マスコット②",
    "name_en": "Chiikawa Nuipalette Sakura-iro Usagi (prize)",
    "name_zh": "吉伊卡哇 兔兔 櫻花色 小玩偶(Parade 景品)",
    "ip": "吉伊卡哇(ちいかわ)",
    "character": "兔兔(うさぎ)",
-   "maker": "Parade(パレード)",
+   "maker": "パレード(Parade)",
    "line": "ぬいぱれっと さくらいろ",
    "type": "plush",
    "year": 2026,
@@ -1640,7 +1640,7 @@
     "raw/P_20261205_165559_4.jpg"
    ],
    "confidence": "medium",
-   "notes": "黃色星星、黑點眼+小『ᴗ』嘴與官方圖(正規品店家商品圖,標籤已去除)一致;確切商品名與發售年未能確認。與 N184(黑星)疑似同系列。",
+   "notes": "黃色星星、黑點眼+小『ᴗ』嘴與官方圖(正規品店家商品圖,標籤已去除)一致;確切商品名與發售年未能確認。與 N184(黑星)疑似同系列。 交叉查證:搜不到此官方品名,品名為暫擬。",
    "code": "N183"
   },
   {
@@ -1671,7 +1671,7 @@
     "raw/P_20261205_165559_5.jpg"
    ],
    "confidence": "medium",
-   "notes": "深灰星星、小黑點眼、無吊飾球鍊與 N183 同款樣式,對照店家商品圖一致(標籤已去除);與 N187『黒い星のマスコット(ヤホー)』不同款(N187 有球鍊+粉紅『ヤホー』氈片)。",
+   "notes": "深灰星星、小黑點眼、無吊飾球鍊與 N183 同款樣式,對照店家商品圖一致(標籤已去除);與 N187『黒い星のマスコット(ヤホー)』不同款(N187 有球鍊+粉紅『ヤホー』氈片)。 交叉查證:搜不到此官方品名,品名為暫擬。",
    "code": "N184"
   },
   {
@@ -1684,7 +1684,7 @@
    "maker": "ちいかわマーケット",
    "line": "待確認",
    "type": "plush",
-   "year": null,
+   "year": "2025",
    "category": [
     "吊飾"
    ],
@@ -1717,7 +1717,7 @@
    "maker": "ちいかわマーケット",
    "line": "待確認(疑似『弾き語りハチワレ』『ひとりごつ』圖案)",
    "type": "plush",
-   "year": null,
+   "year": "2025",
    "category": [
     "吊飾"
    ],
@@ -1783,7 +1783,7 @@
    "maker": "ちいかわもぐもぐ本舗(ナガノ)",
    "line": "おいもなぬいぐるみ(川越店)",
    "type": "plush",
-   "year": 2026,
+   "year": "2025",
    "category": [
     "玩偶"
    ],
