@@ -1,7 +1,7 @@
 {
  "count": 55,
  "updated": "2026-12-05",
- "build": "20261205182912",
+ "build": "20261205183231",
  "items": [
   {
    "id": "chiikawa_hachiware_halloween_gamaguchi_pouch_2026",
@@ -559,91 +559,108 @@
    "code": "N150"
   },
   {
-   "id": "pokemon_orange_lying_plush_unknown",
-   "name_ja": "",
-   "name_en": "",
-   "name_zh": "寶可夢 橘色側躺絨毛娃娃(袋裝,品名待確認)",
+   "id": "pokemon_raichu_yurutto_nesoberi_small",
+   "name_ja": "ぬいぐるみ Pokémon Yurutto ライチュウ",
+   "name_en": "Pokémon Yurutto Raichu lying plush",
+   "name_zh": "寶可夢 Yurutto 雷丘 趴姿毛絨娃娃(小)(Kanahei 聯名)",
    "ip": "寶可夢(ポケットモンスター)",
-   "character": "不明(皮卡丘系?)",
-   "maker": "ポケモンセンター(推測,吊牌標 THE POKÉMON COMPANY INTERNATIONAL)",
-   "line": "",
+   "character": "ライチュウ(雷丘)",
+   "maker": "ポケモンセンター(株式会社ポケモン)",
+   "line": "Pokémon Yurutto(カナヘイ聯名)",
    "type": "plush",
-   "year": "",
+   "year": "2020",
    "category": [
     "寶可夢",
-    "絨毛娃娃"
+    "絨毛娃娃",
+    "寶可夢中心",
+    "Kanahei"
    ],
    "keywords": [
-    "ポケモン",
-    "ぬいぐるみ"
+    "ライチュウ",
+    "雷丘",
+    "Yurutto",
+    "カナヘイ",
+    "ねそべり"
    ],
    "source_images": [],
-   "box_image": "",
-   "main_image": "raw/P_20261205_141139_1.jpg",
+   "box_image": "pokemon_raichu_yurutto_nesoberi.jpg",
+   "main_image": "box/pokemon_raichu_yurutto_nesoberi.jpg",
    "photos": [
+    "box/pokemon_raichu_yurutto_nesoberi.jpg",
     "raw/P_20261205_141139_1.jpg"
    ],
-   "confidence": "low",
-   "notes": "照片是袋裝橘黃色側躺圓形絨毛娃娃,有淡黃大圓形(臉頰?)刺繡與咖啡色細節,只拍到局部,角色無法判斷。吊牌顯示 The Pokémon Company International。曾試「おねむりピカチュウ」等比對不吻合。需要正面或吊牌照。",
+   "confidence": "medium",
+   "notes": "Derek 2026-12-05 指認:與 N154 同系列(Pokémon Yurutto),只是尺寸較小。官方圖沿用 N154 的大隻版圖(同設計),小尺寸正式品名/尺寸未查。",
    "code": "N151"
   },
   {
-   "id": "pokemon_yellow_lying_plush_pink_cheek_unknown",
-   "name_ja": "",
-   "name_en": "",
-   "name_zh": "寶可夢 淺黃色側躺絨毛娃娃・粉紅大圓臉頰(袋裝,品名待確認)",
+   "id": "pokemon_pichu_yurutto_nesoberi_small",
+   "name_ja": "ぬいぐるみ Pokémon Yurutto ピチュー",
+   "name_en": "Pokémon Yurutto Pichu lying plush",
+   "name_zh": "寶可夢 Yurutto 皮丘 趴姿毛絨娃娃(小)(Kanahei 聯名)",
    "ip": "寶可夢(ポケットモンスター)",
-   "character": "不明(皮卡丘系?)",
-   "maker": "ポケモンセンター(推測)",
-   "line": "",
+   "character": "ピチュー(皮丘)",
+   "maker": "ポケモンセンター(株式会社ポケモン)",
+   "line": "Pokémon Yurutto(カナヘイ聯名)",
    "type": "plush",
-   "year": "",
+   "year": "2020",
    "category": [
     "寶可夢",
-    "絨毛娃娃"
+    "絨毛娃娃",
+    "寶可夢中心",
+    "Kanahei"
    ],
    "keywords": [
-    "ポケモン",
-    "ぬいぐるみ",
-    "ピカチュウ"
+    "ピチュー",
+    "皮丘",
+    "Yurutto",
+    "カナヘイ",
+    "ねそべり"
    ],
    "source_images": [],
-   "box_image": "",
-   "main_image": "raw/P_20261205_141139_2.jpg",
+   "box_image": "pokemon_pichu_yurutto_nesoberi.jpg",
+   "main_image": "box/pokemon_pichu_yurutto_nesoberi.jpg",
    "photos": [
+    "box/pokemon_pichu_yurutto_nesoberi.jpg",
     "raw/P_20261205_141139_2.jpg"
    ],
-   "confidence": "low",
-   "notes": "袋裝淺黃綠色側躺絨毛娃娃,粉紅色大圓刺繡臉頰、吐舌小嘴、咖啡色耳尖。疑為皮卡丘系列的趴睡/側躺款,但搜尋未找到對應官方商品。需要正面或吊牌照。",
+   "confidence": "medium",
+   "notes": "Derek 2026-12-05 指認:與 N156 同系列(Pokémon Yurutto),只是尺寸較小。官方圖沿用 N156 的大隻版圖(同設計),小尺寸正式品名/尺寸未查。",
    "code": "N152"
   },
   {
-   "id": "pokemon_pikachu_unidentified_141139",
-   "name_ja": "ピカチュウ ぬいぐるみ(要確認)",
-   "name_en": "Pikachu plush (unidentified)",
-   "name_zh": "寶可夢 皮卡丘 毛絨玩偶(款式未確認)",
+   "id": "pokemon_pikachu_yurutto_nesoberi_small",
+   "name_ja": "ぬいぐるみ Pokémon Yurutto ピカチュウ",
+   "name_en": "Pokémon Yurutto Pikachu lying plush",
+   "name_zh": "寶可夢 Yurutto 皮卡丘 趴姿毛絨娃娃(小)(Kanahei 聯名)",
    "ip": "寶可夢(ポケットモンスター)",
    "character": "ピカチュウ(皮卡丘)",
-   "maker": "",
-   "line": "",
+   "maker": "ポケモンセンター(株式会社ポケモン)",
+   "line": "Pokémon Yurutto(カナヘイ聯名)",
    "type": "plush",
-   "year": "",
+   "year": "2020",
    "category": [
     "寶可夢",
-    "絨毛娃娃"
+    "絨毛娃娃",
+    "寶可夢中心",
+    "Kanahei"
    ],
    "keywords": [
     "ピカチュウ",
-    "皮卡丘"
+    "皮卡丘",
+    "Yurutto",
+    "カナヘイ",
+    "ねそべり"
    ],
    "source_images": [],
-   "box_image": "",
-   "main_image": "raw/P_20261205_141139_3.jpg",
+   "box_image": "pokemon_pikachu_yurutto_nesoberi.jpg",
+   "main_image": "box/pokemon_pikachu_yurutto_nesoberi.jpg",
    "photos": [
+    "box/pokemon_pikachu_yurutto_nesoberi.jpg",
     "raw/P_20261205_141139_3.jpg"
    ],
-   "confidence": "low",
-   "notes": "照片只拍到一張透明袋包裝的皮卡丘臉部特寫(單線閉眼、不對稱表情),無吊牌/JAN可辨,左側有別件黑色衣物入鏡。找不到官方圖,待 Yuping 提供吊牌或全身照。",
+   "confidence": "medium",
+   "notes": "Derek 2026-12-05 指認:與 N155 同系列(Pokémon Yurutto),只是尺寸較小。官方圖沿用 N155 的大隻版圖(同設計),小尺寸正式品名/尺寸未查。",
    "code": "N153"
   },
   {
@@ -678,7 +695,7 @@
     "raw/P_20261205_141709_1.jpg"
    ],
    "confidence": "medium",
-   "notes": "外型(趴姿、笑臉帶舌、淺黃頰)與 2020-12 發售 Pokémon Yurutto 第3彈(ピチュー/ピカチュウ/ライチュウ 3件組)官方圖一致;無吊牌故商品正式名稱為依系列推定。官方圖取自 pokemon.co.jp 系列頁三件合照裁切。與 N155、N156 同系列。",
+   "notes": "外型(趴姿、笑臉帶舌、淺黃頰)與 2020-12 發售 Pokémon Yurutto 第3彈(ピチュー/ピカチュウ/ライチュウ 3件組)官方圖一致;無吊牌故商品正式名稱為依系列推定。官方圖取自 pokemon.co.jp 系列頁三件合照裁切。與 N155、N156 同系列。另有小尺寸版 N151。",
    "code": "N154"
   },
   {
@@ -713,7 +730,7 @@
     "raw/P_20261205_141709_2.jpg"
    ],
    "confidence": "medium",
-   "notes": "與 Yurutto 第3彈皮卡丘官方圖外型相符,但實拍頰紅偏粉、疑為燈光;無吊牌。右側鄰接的是 N156 皮丘。官方圖取自三件合照裁切。",
+   "notes": "與 Yurutto 第3彈皮卡丘官方圖外型相符,但實拍頰紅偏粉、疑為燈光;無吊牌。右側鄰接的是 N156 皮丘。官方圖取自三件合照裁切。另有小尺寸版 N153。",
    "code": "N155"
   },
   {
@@ -748,7 +765,7 @@
     "raw/P_20261205_141709_3.jpg"
    ],
    "confidence": "medium",
-   "notes": "外型(淡黃綠身、粉頰、閉眼笑)與 Yurutto 第3彈皮丘官方圖相符;無吊牌。官方圖取自三件合照裁切。",
+   "notes": "外型(淡黃綠身、粉頰、閉眼笑)與 Yurutto 第3彈皮丘官方圖相符;無吊牌。官方圖取自三件合照裁切。另有小尺寸版 N152。",
    "code": "N156"
   },
   {
