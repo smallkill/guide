@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-05",
- "build": "20261205212945",
- "count": 186,
+ "updated": "2026-12-18",
+ "build": "20261218185437",
+ "count": 201,
  "items": [
   {
    "id": "gintama_justaway_mechamofugutto_132014_1",
@@ -6722,6 +6722,551 @@
    "confidence": "high",
    "notes": "Derek 指認萬聖節景品;FuRyu おばけシーツBIGぬいぐるみ(全2種 ちいかわ/ハチワレ,約28cm,2022/9)。Derek 提供 FuRyu 官方合照確認廠商。主圖取自 Cloud Catcher 商品頁 1000px 單品圖(已去 logo、置中)。",
    "code": "N189"
+  },
+  {
+   "id": "chiikawa_movie_nanka_natsuiteru_tori_mascot_2026",
+   "name_ja": "映画ちいかわ マスコット(なんか懐いてる「鳥」)",
+   "name_en": "Chiikawa Movie Mascot (Friendly Bird)",
+   "name_zh": "吉伊卡哇 電影 人魚之島的祕密 懷裡有紙的「鳥」吊飾",
+   "ip": "吉伊卡哇(ちいかわ)",
+   "character": "鳥(なんか懐いてる「鳥」)",
+   "maker": "グレイ・パーカー・サービス(ちいかわマーケット)",
+   "line": "映画ちいかわ 人魚の島のひみつ(2026) マスコット",
+   "type": "plush",
+   "year": "2026",
+   "category": [
+    "吊飾"
+   ],
+   "keywords": [
+    "ちいかわ",
+    "鳥",
+    "映画ちいかわ",
+    "マスコット",
+    "なんか懐いてる鳥"
+   ],
+   "source_images": [
+    "https://animeanime.jp/imgs/zoom/908662.jpg"
+   ],
+   "box_image": "chiikawa_movie_nanka_natsuiteru_tori_mascot_2026.jpg",
+   "main_image": "box/chiikawa_movie_nanka_natsuiteru_tori_mascot_2026.jpg",
+   "photos": [
+    "box/chiikawa_movie_nanka_natsuiteru_tori_mascot_2026.jpg",
+    "raw/P_20261218_131133_1.jpg"
+   ],
+   "confidence": "high",
+   "notes": "白色鳥、黃嘴黃腳、單翼舉起、胸前手寫風紙片,吊牌金色花框畫同一隻鳥,黑球鍊,與官方圖外型一致。品名依 animeanime 2026-07-23 報導「映画ちいかわ マスコット(なんか懐いてる「鳥」)」2026-08-07 發售、1,650円(tinpanblog 亦載)。官方圖為媒體轉載手持照(animeanime.jp/imgs/zoom/908662.jpg),非白底商品圖,可日後換 chiikawamarket 圖。JAN 未讀到。",
+   "code": "N190"
+  },
+  {
+   "id": "chiikawa_clinic_nurse_usagi_mascot_2026",
+   "name_ja": "ちいかわクリニック おだいじにね。マスコット(ナースなうさぎ)",
+   "name_en": "Chiikawa Clinic Nurse Usagi Mascot",
+   "name_zh": "吉伊卡哇診所 護士兔兔吊飾(おだいじにね。)",
+   "ip": "吉伊卡哇(ちいかわ)",
+   "character": "兔兔(うさぎ)",
+   "maker": "グレイ・パーカー・サービス(ちいかわマーケット)",
+   "line": "ちいかわクリニック おだいじにね。マスコット(全12種)",
+   "type": "plush",
+   "year": "2026",
+   "category": [
+    "吊飾"
+   ],
+   "keywords": [
+    "ちいかわクリニック",
+    "ナース",
+    "うさぎ",
+    "おだいじにね",
+    "マスコット"
+   ],
+   "source_images": [
+    "https://animeanime.jp/imgs/zoom/955217.jpg"
+   ],
+   "box_image": "chiikawa_clinic_nurse_usagi_mascot_2026_fixed.jpg",
+   "main_image": "box/chiikawa_clinic_nurse_usagi_mascot_2026_fixed.jpg",
+   "photos": [
+    "box/chiikawa_clinic_nurse_usagi_mascot_2026_fixed.jpg",
+    "raw/P_20261218_131133_2.jpg"
+   ],
+   "confidence": "medium",
+   "notes": "粉紅掛勾+「Chiikawa Clinic」吊牌、護士帽(愛心)、垂耳、黃色愛心,與 animeanime 2026-11-12 報導的系列圖中「ナースなうさぎ」一致(圖為系列合照裁切,解析度低,非單品圖)。系列 2026-11-27 發售,各1,980円。角色判定(うさぎ)靠外型,未見 JAN;若有誤請改。 主圖為 Codex 依官方圖修補(2026-12-18),非原始官方圖",
+   "code": "N191"
+  },
+  {
+   "id": "chiikawa_movie_seiren_hug_mermaid_hikkake_2026",
+   "name_ja": "映画ちいかわ デスクトップから見守るひっかけぬいぐるみ(セイレーン)",
+   "name_en": "Chiikawa Movie Desktop Watcher Hanging Plush (Seiren with two mermaids)",
+   "name_zh": "吉伊卡哇 電影 人魚之島的祕密 桌邊守望掛式玩偶(賽蓮抱兩隻人魚)",
+   "ip": "吉伊卡哇(ちいかわ)",
+   "character": "セイレーン+人魚×2",
+   "maker": "グレイ・パーカー・サービス(ちいかわマーケット)",
+   "line": "映画ちいかわ 人魚の島のひみつ(2026) ひっかけぬいぐるみ",
+   "type": "plush",
+   "year": "2026",
+   "category": [
+    "吊飾"
+   ],
+   "keywords": [
+    "ちいかわ",
+    "セイレーン",
+    "人魚",
+    "映画ちいかわ",
+    "ひっかけぬいぐるみ",
+    "デスクトップから見守る"
+   ],
+   "source_images": [
+    "https://chiikawamarket.jp/products/4571609403340"
+   ],
+   "box_image": "chiikawa_movie_seiren_hug_mermaid_hikkake_2026.jpg",
+   "main_image": "box/chiikawa_movie_seiren_hug_mermaid_hikkake_2026.jpg",
+   "photos": [
+    "box/chiikawa_movie_seiren_hug_mermaid_hikkake_2026.jpg",
+    "raw/P_20261218_131133_2_1.jpg"
+   ],
+   "confidence": "high",
+   "notes": "官方名「映画ちいかわ デスクトップから見守るひっかけぬいぐるみ(セイレーン)」(ちいかわマーケット,JAN/製品番號 4571609403340,2,420円,予約 2026/8/28–9/14,2026年11月下旬より順次出荷):セイレーン抱著兩隻人魚、掛在桌邊的掛式絨毛玩偶。Derek 更正(2026-12-18):原判為「マスコット(セイレーン/ふつうのお顔)」有誤,實拍為黑頭+橘心耳、白臉、粉腰帶、鮭橘魚尾,並抱兩隻戴紅橘帽的白色人魚(同 N195 人魚造型)。官方圖經 Derek 用自己的瀏覽器從 chiikawamarket 取得(站方擋爬蟲)。與 N193/N195 為不同商品。",
+   "code": "N192",
+   "jan": "4571609403340"
+  },
+  {
+   "id": "chiikawa_movie_seiren_karai_mascot_2026",
+   "name_ja": "映画ちいかわ マスコット(セイレーン/からいお顔)",
+   "name_en": "Chiikawa Movie Mascot (Seiren, spicy face)",
+   "name_zh": "吉伊卡哇 電影 人魚之島的祕密 賽蓮吊飾(辛辣臉/渦卷眼)",
+   "ip": "吉伊卡哇(ちいかわ)",
+   "character": "セイレーン(からいお顔)",
+   "maker": "グレイ・パーカー・サービス(ちいかわマーケット)",
+   "line": "映画ちいかわ 人魚の島のひみつ(2026) マスコット",
+   "type": "plush",
+   "year": "2026",
+   "category": [
+    "吊飾"
+   ],
+   "keywords": [
+    "ちいかわ",
+    "セイレーン",
+    "からいお顔",
+    "人魚",
+    "映画ちいかわ",
+    "マスコット"
+   ],
+   "source_images": [
+    "https://animeanime.jp/imgs/zoom/892182.jpg"
+   ],
+   "box_image": "chiikawa_movie_seiren_karai_mascot_2026_fixed.jpg",
+   "main_image": "box/chiikawa_movie_seiren_karai_mascot_2026_fixed.jpg",
+   "photos": [
+    "box/chiikawa_movie_seiren_karai_mascot_2026_fixed.jpg",
+    "raw/P_20261218_131133_2_2.jpg"
+   ],
+   "confidence": "high",
+   "notes": "橘紅臉、渦卷眼、白手摀嘴、橘色魚尾,與官方「セイレーン/からいお顔」(2,420円)左側一致。吊牌「映画ちいかわ…(セイレーン)/かわ…」、©nagano、グレイ・パーカー・サービス,JAN 4571609399216(放大讀取,僅憑條碼數字,chiikawamarket 擋爬 429)。主圖用官方 2 件合照全圖(本件為左側那隻),因兩隻重疊無法乾淨裁單隻。 反查(12-18):JAN 4571609399216 對應 chiikawamarket「セイレーン/からいお顔」(搜尋標題確認);發售 2026年11月下旬より順次。 主圖為 Codex 依官方圖修補(2026-12-18),非原始官方圖",
+   "code": "N193"
+  },
+  {
+   "id": "chiikawa_clinic_doctor_usagi_mascot_2026",
+   "name_ja": "ちいかわクリニック われわれにおまかせください。マスコット(お医者さんなうさぎ)",
+   "name_en": "Chiikawa Clinic Doctor Usagi Mascot",
+   "name_zh": "吉伊卡哇診所 醫生兔兔吊飾(われわれにおまかせください。)",
+   "ip": "吉伊卡哇(ちいかわ)",
+   "character": "兔兔(うさぎ)",
+   "maker": "グレイ・パーカー・サービス(ちいかわマーケット)",
+   "line": "ちいかわクリニック われわれにおまかせください。マスコット(全2種)",
+   "type": "plush",
+   "year": "2026",
+   "category": [
+    "吊飾"
+   ],
+   "keywords": [
+    "ちいかわクリニック",
+    "お医者さん",
+    "うさぎ",
+    "マスコット"
+   ],
+   "source_images": [
+    "https://animeanime.jp/imgs/zoom/955223.jpg"
+   ],
+   "box_image": "chiikawa_clinic_doctor_usagi_mascot_2026.jpg",
+   "main_image": "box/chiikawa_clinic_doctor_usagi_mascot_2026.jpg",
+   "photos": [
+    "box/chiikawa_clinic_doctor_usagi_mascot_2026.jpg",
+    "raw/P_20261218_131133_3.jpg"
+   ],
+   "confidence": "high",
+   "notes": "藍色掛勾+「Chiikawa Clinic」吊牌、額鏡+兔耳、白袍藍領帶、聽診器,與官方「お医者さんなうさぎ」(1,980円,2026-11-27 發售,animeanime 2026-11-12)一致。官方圖為手持情境照。未讀到 JAN。",
+   "code": "N194"
+  },
+  {
+   "id": "chiikawa_movie_mermaid_mascot_2026",
+   "name_ja": "映画ちいかわ マスコット(人魚)",
+   "name_en": "Chiikawa Movie Mascot (Mermaid)",
+   "name_zh": "吉伊卡哇 電影 人魚之島的祕密 人魚吊飾",
+   "ip": "吉伊卡哇(ちいかわ)",
+   "character": "人魚",
+   "maker": "グレイ・パーカー・サービス(ちいかわマーケット)",
+   "line": "映画ちいかわ 人魚の島のひみつ(2026) マスコット",
+   "type": "plush",
+   "year": "2026",
+   "category": [
+    "吊飾"
+   ],
+   "keywords": [
+    "ちいかわ",
+    "人魚",
+    "映画ちいかわ",
+    "マスコット"
+   ],
+   "source_images": [
+    "https://animeanime.jp/imgs/sq_sl/892184.jpg(zoom 版)"
+   ],
+   "box_image": "chiikawa_movie_mermaid_mascot_2026.jpg",
+   "main_image": "box/chiikawa_movie_mermaid_mascot_2026.jpg",
+   "photos": [
+    "box/chiikawa_movie_mermaid_mascot_2026.jpg",
+    "raw/P_20261218_131133_4.jpg"
+   ],
+   "confidence": "medium",
+   "notes": "白色驚嘆臉、紅色頭巾帽、粉色領、紅褐魚尾、黑球鍊,與官方「マスコット(人魚)」(1,650円,animeanime 2026-06-16)白底圖一致;吊牌金色花框。未讀到 JAN。 反查(12-18):外型與官方白底圖一致,但「マスコット(人魚)」品名與價格在公開報導中查無,正式名待 chiikawamarket 頁(擋爬)確認。",
+   "code": "N195"
+  },
+  {
+   "id": "chiikawa_movie_mimi_nobichatta_chiikawa_mascot_2026",
+   "name_ja": "映画ちいかわ 耳伸びちゃった ちいかわマスコット",
+   "name_en": "Chiikawa Movie Mascot (Stretched Ears Chiikawa)",
+   "name_zh": "吉伊卡哇 電影 耳朵伸長了的吉伊卡哇吊飾",
+   "ip": "吉伊卡哇(ちいかわ)",
+   "character": "吉伊卡哇(ちいかわ)",
+   "maker": "グレイ・パーカー・サービス(ちいかわマーケット)",
+   "line": "映画ちいかわ 人魚の島のひみつ(2026) マスコット",
+   "type": "plush",
+   "year": "2026",
+   "category": [
+    "吊飾"
+   ],
+   "keywords": [
+    "ちいかわ",
+    "耳伸びちゃった",
+    "映画ちいかわ",
+    "マスコット"
+   ],
+   "source_images": [
+    "https://tinpanblog.com/wp-content/uploads/2026/07/chiikawa-movie-mimi-mascot.jpg"
+   ],
+   "box_image": "chiikawa_movie_mimi_nobichatta_chiikawa_mascot_2026.jpg",
+   "main_image": "box/chiikawa_movie_mimi_nobichatta_chiikawa_mascot_2026.jpg",
+   "photos": [
+    "box/chiikawa_movie_mimi_nobichatta_chiikawa_mascot_2026.jpg",
+    "raw/P_20261218_131133_5.jpg"
+   ],
+   "confidence": "medium",
+   "notes": "白色吉伊卡哇、單手舉起、粉紅叉狀飾片+粉紅熊臉斜背小包、粉紅球鍊,與 tinpanblog「耳伸びちゃった ちいかわマスコット」(2026-08-07,1,870円)商品圖一致;吊牌金色花框。粉紅叉狀物與「耳伸びた」的關係未驗證;未讀到 JAN。",
+   "code": "N196"
+  },
+  {
+   "id": "pokemon_alolan_vulpix_yukidaruma_plush",
+   "name_ja": "ぬいぐるみ アローラロコンゆきだるま",
+   "name_en": "Pokémon Center Plush Alolan Vulpix Snowman",
+   "name_zh": "寶可夢 冰六尾(阿羅拉六尾)雪人 毛絨娃娃",
+   "ip": "寶可夢(ポケットモンスター)",
+   "character": "阿羅拉六尾(アローラロコン)",
+   "maker": "ポケモンセンター(株式会社ポケモン)",
+   "line": "ゆきだるま(冬季雪人系列)ぬいぐるみ",
+   "type": "plush",
+   "year": "2026",
+   "category": [
+    "寶可夢",
+    "絨毛娃娃",
+    "寶可夢中心",
+    "冬季"
+   ],
+   "keywords": [
+    "寶可夢",
+    "ポケモンセンター",
+    "ゆきだるま",
+    "雪人",
+    "アローラロコン",
+    "阿羅拉六尾",
+    "ぬいぐるみ"
+   ],
+   "source_images": [
+    "https://www.pokemoncenter-online.com/4521329456331.html"
+   ],
+   "box_image": "pokemon_alolan_vulpix_yukidaruma_plush.jpg",
+   "main_image": "box/pokemon_alolan_vulpix_yukidaruma_plush.jpg",
+   "photos": [
+    "box/pokemon_alolan_vulpix_yukidaruma_plush.jpg",
+    "raw/P_20261218_133010_1.jpg"
+   ],
+   "confidence": "high",
+   "notes": "吊牌字「ぬいぐるみ アローラロコンゆきだるま」;外型與 pokemoncenter-online.com/4521329456331.html 官方圖逐項對照一致(JAN 4521329456331,發售 2026-11-26,聚酯纖維,菲律賓製)。",
+   "code": "N197"
+  },
+  {
+   "id": "pokemon_psyduck_yukidaruma_plush",
+   "name_ja": "ぬいぐるみ コダックゆきだるま",
+   "name_en": "Pokémon Center Plush Psyduck Snowman",
+   "name_zh": "寶可夢 可達鴨雪人 毛絨娃娃",
+   "ip": "寶可夢(ポケットモンスター)",
+   "character": "可達鴨(コダック)",
+   "maker": "ポケモンセンター(株式会社ポケモン)",
+   "line": "ゆきだるま(冬季雪人系列)ぬいぐるみ",
+   "type": "plush",
+   "year": "2026",
+   "category": [
+    "寶可夢",
+    "絨毛娃娃",
+    "寶可夢中心",
+    "冬季"
+   ],
+   "keywords": [
+    "寶可夢",
+    "ポケモンセンター",
+    "ゆきだるま",
+    "雪人",
+    "コダック",
+    "可達鴨",
+    "ぬいぐるみ"
+   ],
+   "source_images": [
+    "https://www.pokemoncenter-online.com/4521329456317.html"
+   ],
+   "box_image": "pokemon_psyduck_yukidaruma_plush.jpg",
+   "main_image": "box/pokemon_psyduck_yukidaruma_plush.jpg",
+   "photos": [
+    "box/pokemon_psyduck_yukidaruma_plush.jpg",
+    "raw/P_20261218_133010_2.jpg"
+   ],
+   "confidence": "high",
+   "notes": "吊牌字「ぬいぐるみ コダックゆきだるま」;外型與 pokemoncenter-online.com/4521329456317.html 官方圖逐項對照一致(JAN 4521329456317,發售 2026-11-26,聚酯纖維,菲律賓製)。",
+   "code": "N198"
+  },
+  {
+   "id": "pokemon_ditto_yukidaruma_plush",
+   "name_ja": "ぬいぐるみ メタモンゆきだるま",
+   "name_en": "Pokémon Center Plush Ditto Snowman",
+   "name_zh": "寶可夢 百變怪雪人 毛絨娃娃",
+   "ip": "寶可夢(ポケットモンスター)",
+   "character": "百變怪(メタモン)",
+   "maker": "ポケモンセンター(株式会社ポケモン)",
+   "line": "ゆきだるま(冬季雪人系列)ぬいぐるみ",
+   "type": "plush",
+   "year": "2026",
+   "category": [
+    "寶可夢",
+    "絨毛娃娃",
+    "寶可夢中心",
+    "冬季"
+   ],
+   "keywords": [
+    "寶可夢",
+    "ポケモンセンター",
+    "ゆきだるま",
+    "雪人",
+    "メタモン",
+    "百變怪",
+    "ぬいぐるみ"
+   ],
+   "source_images": [
+    "https://www.pokemoncenter-online.com/4521329456324.html"
+   ],
+   "box_image": "pokemon_ditto_yukidaruma_plush.jpg",
+   "main_image": "box/pokemon_ditto_yukidaruma_plush.jpg",
+   "photos": [
+    "box/pokemon_ditto_yukidaruma_plush.jpg",
+    "raw/P_20261218_133010_3.jpg"
+   ],
+   "confidence": "high",
+   "notes": "吊牌字「ぬいぐるみ メタモンゆきだるま」;外型與 pokemoncenter-online.com/4521329456324.html 官方圖逐項對照一致(JAN 4521329456324,發售 2026-11-26,聚酯纖維,菲律賓製)。",
+   "code": "N199"
+  },
+  {
+   "id": "pokemon_snorlax_yukidaruma_plush",
+   "name_ja": "ぬいぐるみ カビゴンゆきだるま",
+   "name_en": "Pokémon Center Plush Snorlax Snowman",
+   "name_zh": "寶可夢 卡比獸雪人 毛絨娃娃",
+   "ip": "寶可夢(ポケットモンスター)",
+   "character": "卡比獸(カビゴン)",
+   "maker": "ポケモンセンター(株式会社ポケモン)",
+   "line": "ゆきだるま(冬季雪人系列)ぬいぐるみ",
+   "type": "plush",
+   "year": "2025",
+   "category": [
+    "寶可夢",
+    "絨毛娃娃",
+    "寶可夢中心",
+    "冬季"
+   ],
+   "keywords": [
+    "寶可夢",
+    "ポケモンセンター",
+    "ゆきだるま",
+    "雪人",
+    "カビゴン",
+    "卡比獸",
+    "ぬいぐるみ"
+   ],
+   "source_images": [
+    "https://www.pokemoncenter-online.com/4521329400570.html"
+   ],
+   "box_image": "pokemon_snorlax_yukidaruma_plush.jpg",
+   "main_image": "box/pokemon_snorlax_yukidaruma_plush.jpg",
+   "photos": [
+    "box/pokemon_snorlax_yukidaruma_plush.jpg",
+    "raw/P_20261218_133010_4.jpg"
+   ],
+   "confidence": "high",
+   "notes": "吊牌字「ぬいぐるみ カビゴンゆきだるま」;外型與 pokemoncenter-online.com/4521329400570.html 官方圖逐項對照一致(JAN 4521329400570,發售 2025-11-27,聚酯纖維,菲律賓製)。",
+   "code": "N200"
+  },
+  {
+   "id": "pokemon_slowpoke_yukidaruma_plush",
+   "name_ja": "ぬいぐるみ ヤドンゆきだるま",
+   "name_en": "Pokémon Center Plush Slowpoke Snowman",
+   "name_zh": "寶可夢 呆呆獸雪人 毛絨娃娃",
+   "ip": "寶可夢(ポケットモンスター)",
+   "character": "呆呆獸(ヤドン)",
+   "maker": "ポケモンセンター(株式会社ポケモン)",
+   "line": "ゆきだるま(冬季雪人系列)ぬいぐるみ",
+   "type": "plush",
+   "year": "2025",
+   "category": [
+    "寶可夢",
+    "絨毛娃娃",
+    "寶可夢中心",
+    "冬季"
+   ],
+   "keywords": [
+    "寶可夢",
+    "ポケモンセンター",
+    "ゆきだるま",
+    "雪人",
+    "ヤドン",
+    "呆呆獸",
+    "ぬいぐるみ"
+   ],
+   "source_images": [
+    "https://www.pokemoncenter-online.com/4521329400563.html"
+   ],
+   "box_image": "pokemon_slowpoke_yukidaruma_plush.jpg",
+   "main_image": "box/pokemon_slowpoke_yukidaruma_plush.jpg",
+   "photos": [
+    "box/pokemon_slowpoke_yukidaruma_plush.jpg",
+    "raw/P_20261218_133010_5.jpg"
+   ],
+   "confidence": "medium",
+   "notes": "吊牌字「ぬいぐるみ ヤドンゆきだるま」;外型與 pokemoncenter-online.com/4521329400563.html 官方圖逐項對照一致(JAN 4521329400563,發售 2025-11-27,聚酯纖維,菲律賓製)。吊牌只拍到「…ドンゆきだるま」,外型(粉雪花圍巾+藍紫帽/銀色雪花扣)對應官方ヤドンゆきだるま,推定為呆呆獸。",
+   "code": "N201"
+  },
+  {
+   "id": "pokemon_pikachu_yukiasobi_plush_2025",
+   "name_ja": "ぬいぐるみ ピカチュウとゆきあそび",
+   "name_en": "Pokémon Center Plush Pikachu Snow Play",
+   "name_zh": "寶可夢 皮卡丘與雪遊(抱雪球) 毛絨娃娃",
+   "ip": "寶可夢(ポケットモンスター)",
+   "character": "皮卡丘(ピカチュウ)",
+   "maker": "ポケモンセンター(株式会社ポケモン)",
+   "line": "ゆきだるま(冬季雪人系列)ぬいぐるみ",
+   "type": "plush",
+   "year": "2025",
+   "category": [
+    "寶可夢",
+    "絨毛娃娃",
+    "寶可夢中心",
+    "冬季"
+   ],
+   "keywords": [
+    "寶可夢",
+    "ポケモンセンター",
+    "ゆきだるま",
+    "雪人",
+    "ピカチュウ",
+    "皮卡丘",
+    "ぬいぐるみ"
+   ],
+   "source_images": [
+    "https://www.pokemoncenter-online.com/4521329400594.html"
+   ],
+   "box_image": "pokemon_pikachu_yukiasobi_plush_2025.jpg",
+   "main_image": "box/pokemon_pikachu_yukiasobi_plush_2025.jpg",
+   "photos": [
+    "box/pokemon_pikachu_yukiasobi_plush_2025.jpg",
+    "raw/P_20261218_133010_6.jpg"
+   ],
+   "confidence": "high",
+   "notes": "吊牌字「ぬいぐるみ ピカチュウとゆきあそび」;外型與 pokemoncenter-online.com/4521329400594.html 官方圖逐項對照一致(JAN 4521329400594,發售 2025-11-27,聚酯纖維,菲律賓製)。同系列另有ピカチュウゆきだるま(JAN 4521329400587)但本件吊牌為「ピカチュウとゆきあそび」且抱雪球,與 4521329400594 一致。",
+   "code": "N202"
+  },
+  {
+   "id": "emojinoko_mascot_honya",
+   "name_ja": "えもじの子(仮) マスコット ホニャ(開)",
+   "name_en": "Emoji no Ko (Tentative) plush mascot keychain",
+   "name_zh": "えもじの子(仮) ホニャ款(腮紅+橘舌)",
+   "ip": "繪文字之子(暫)(えもじの子(仮))",
+   "character": "えもじの子(仮)",
+   "maker": "LINE FRIENDS Japan(LINEヤフー)",
+   "line": "ぬいぐるみマスコット(LINE FRIENDS SQUARE/LINEギフト)",
+   "type": "plush",
+   "year": "2026",
+   "category": [
+    "絨毛娃娃",
+    "吊飾"
+   ],
+   "keywords": [
+    "えもじの子",
+    "LINE",
+    "絵文字",
+    "マスコット",
+    "吊飾"
+   ],
+   "source_images": [
+    "https://www.walkerplus.com/article/1442863/",
+    "https://mall.line.me/sb/emojinokoshop/8441009",
+    "https://linefriendssquare.jp/products/100036183"
+   ],
+   "box_image": "emojinoko_mascot_honya_plush.jpg",
+   "main_image": "box/emojinoko_mascot_honya_plush.jpg",
+   "photos": [
+    "box/emojinoko_mascot_honya_plush.jpg",
+    "raw/P_20261218_150913_1.jpg"
+   ],
+   "confidence": "high",
+   "notes": "2026-12-18 比對 LINEギフト官方商品圖(mall.line.me/sb/emojinokoshop/8441009「マスコット ホニャ」):腮紅、橘舌、笑眼與實拍一致,判定為ホニャ款(中信心,實拍為斜拍)。官方圖來源 LINEギフト えもじの子(仮)ショップ。 原備註:疑似 N204 同系列。吊卡可讀「えもじの子(仮)」;臉為皺眉+橘嘴。反查(12-18):Walker+ 第一彈マスコット清單為ホニャ/うる/ロングレッグ/レインボー/マッスル/レインボーうんち,スン眉/キリ眉 是另一款 BOXぬいぐるみ(4,730円),故款名未定。角色=LINE 預設絵文字角色,LINE FRIENDS 2026 推出ぬいぐるみマスコット(1,540円)。來源:walkerplus.com/article/1442863/。LINE FRIENDS SQUARE 頁被 429 限流,官方單品圖需 Derek 截圖。 2026-12-18 Derek 提供 LINE FRIENDS SQUARE 商品頁:正式品名「マスコット ホニャ(開)えもじの子(仮)」¥1,540(税込)、100×55×90mm;官方圖與 LINEギフト版相同。",
+   "code": "N203"
+  },
+  {
+   "id": "emojinoko_mascot_rainbow",
+   "name_ja": "えもじの子(仮) マスコット レインボー",
+   "name_en": "Emoji no Ko (Tentative) plush mascot keychain",
+   "name_zh": "えもじの子(仮) レインボー款(吐彩虹舌)",
+   "ip": "繪文字之子(暫)(えもじの子(仮))",
+   "character": "えもじの子(仮)",
+   "maker": "LINE FRIENDS Japan(LINEヤフー)",
+   "line": "ぬいぐるみマスコット(LINE FRIENDS SQUARE/LINEギフト)",
+   "type": "plush",
+   "year": "2026",
+   "category": [
+    "絨毛娃娃",
+    "吊飾"
+   ],
+   "keywords": [
+    "えもじの子",
+    "LINE",
+    "絵文字",
+    "マスコット",
+    "吊飾"
+   ],
+   "source_images": [
+    "https://www.walkerplus.com/article/1442863/",
+    "https://mall.line.me/sb/emojinokoshop/8441011"
+   ],
+   "box_image": "emojinoko_mascot_rainbow_plush.jpg",
+   "main_image": "box/emojinoko_mascot_rainbow_plush.jpg",
+   "photos": [
+    "box/emojinoko_mascot_rainbow_plush.jpg",
+    "raw/P_20261218_150913_2.jpg"
+   ],
+   "confidence": "medium",
+   "notes": "官方圖取自 LINEギフト「マスコット レインボー」(mall.line.me/sb/emojinokoshop/8441011),與實拍吐彩虹款一致。 吊卡頂端字樣模糊,疑為「えもじの子(仮)」。Walker+ 報導第一彈 1,540 日圓マスコット含「レインボー」,店內陳列照中吐彩虹的款式與此相同,但未取得單品官方圖。 角色=LINE 預設絵文字角色「えもじの子(仮)」,LINE FRIENDS 2026 年起推出ぬいぐるみマスコット(1,540円,110x55x95mm 級小吊飾)。來源:walkerplus.com/article/1442863/、mall.line.me/sb/emojinokoshop/8441013。LINE FRIENDS SQUARE 商品頁(linefriendssquare.jp/products/100036190、100036191)被 429 限流,官方單品圖需 Derek 截圖。",
+   "code": "N204"
   }
  ]
 }
