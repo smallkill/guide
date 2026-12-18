@@ -1,7 +1,7 @@
 {
   "count": 15,
   "updated": "2026-12-18",
-  "build": "20261218165641",
+  "build": "20261218172500",
   "items": [
     {
       "id": "chiikawa_movie_nanka_natsuiteru_tori_mascot_2026",
@@ -61,14 +61,14 @@
       "source_images": [
         "https://animeanime.jp/imgs/zoom/955217.jpg"
       ],
-      "box_image": "chiikawa_clinic_nurse_usagi_mascot_2026.jpg",
-      "main_image": "box/chiikawa_clinic_nurse_usagi_mascot_2026.jpg",
+      "box_image": "chiikawa_clinic_nurse_usagi_mascot_2026_fixed.jpg",
+      "main_image": "box/chiikawa_clinic_nurse_usagi_mascot_2026_fixed.jpg",
       "photos": [
-        "box/chiikawa_clinic_nurse_usagi_mascot_2026.jpg",
+        "box/chiikawa_clinic_nurse_usagi_mascot_2026_fixed.jpg",
         "raw/P_20261218_131133_2.jpg"
       ],
       "confidence": "medium",
-      "notes": "粉紅掛勾+「Chiikawa Clinic」吊牌、護士帽(愛心)、垂耳、黃色愛心,與 animeanime 2026-11-12 報導的系列圖中「ナースなうさぎ」一致(圖為系列合照裁切,解析度低,非單品圖)。系列 2026-11-27 發售,各1,980円。角色判定(うさぎ)靠外型,未見 JAN;若有誤請改。",
+      "notes": "粉紅掛勾+「Chiikawa Clinic」吊牌、護士帽(愛心)、垂耳、黃色愛心,與 animeanime 2026-11-12 報導的系列圖中「ナースなうさぎ」一致(圖為系列合照裁切,解析度低,非單品圖)。系列 2026-11-27 發售,各1,980円。角色判定(うさぎ)靠外型,未見 JAN;若有誤請改。 主圖為 Codex 依官方圖修補(2026-12-18),非原始官方圖",
       "code": "N191"
     },
     {
@@ -132,14 +132,14 @@
       "source_images": [
         "https://animeanime.jp/imgs/zoom/892182.jpg"
       ],
-      "box_image": "chiikawa_movie_seiren_karai_mascot_2026.jpg",
-      "main_image": "box/chiikawa_movie_seiren_karai_mascot_2026.jpg",
+      "box_image": "chiikawa_movie_seiren_karai_mascot_2026_fixed.jpg",
+      "main_image": "box/chiikawa_movie_seiren_karai_mascot_2026_fixed.jpg",
       "photos": [
-        "box/chiikawa_movie_seiren_karai_mascot_2026.jpg",
+        "box/chiikawa_movie_seiren_karai_mascot_2026_fixed.jpg",
         "raw/P_20261218_131133_2_2.jpg"
       ],
       "confidence": "high",
-      "notes": "橘紅臉、渦卷眼、白手摀嘴、橘色魚尾,與官方「セイレーン/からいお顔」(2,420円)左側一致。吊牌「映画ちいかわ…(セイレーン)/かわ…」、©nagano、グレイ・パーカー・サービス,JAN 4571609399216(放大讀取,僅憑條碼數字,chiikawamarket 擋爬 429)。主圖用官方 2 件合照全圖(本件為左側那隻),因兩隻重疊無法乾淨裁單隻。 反查(12-18):JAN 4571609399216 對應 chiikawamarket「セイレーン/からいお顔」(搜尋標題確認);發售 2026年11月下旬より順次。",
+      "notes": "橘紅臉、渦卷眼、白手摀嘴、橘色魚尾,與官方「セイレーン/からいお顔」(2,420円)左側一致。吊牌「映画ちいかわ…(セイレーン)/かわ…」、©nagano、グレイ・パーカー・サービス,JAN 4571609399216(放大讀取,僅憑條碼數字,chiikawamarket 擋爬 429)。主圖用官方 2 件合照全圖(本件為左側那隻),因兩隻重疊無法乾淨裁單隻。 反查(12-18):JAN 4571609399216 對應 chiikawamarket「セイレーン/からいお顔」(搜尋標題確認);發售 2026年11月下旬より順次。 主圖為 Codex 依官方圖修補(2026-12-18),非原始官方圖",
       "code": "N193"
     },
     {
