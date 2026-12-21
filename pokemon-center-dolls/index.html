@@ -84,9 +84,9 @@
 // 資料:原本三個陣列,欄位 box(img/box/ 官方圖)、img(img/ 自己拍的;有 imgLabel 時為商品圖)
 const items = [
  {box:"29-bkk-male.jpg", img:"29-bkk-male-mine.jpg", name:"曼谷寶可夢中心 泰服皮卡丘(男生)", jp:"ตุ๊กตา (พิคาชู) ร่างตัวผู้(泰國官方名;無官方日文名)", loc:"Pokémon Center BANGKOK 開幕商品(日本 PCO 無販售)", year:"2026/12", conf:"高",
-  note:"泰國傳統服裝:金色緞面立領上衣(พระราชทาน 式)配金腰帶與徽章、深褐燈籠褲。Pokémon Center BANGKOK(centralwOrld 6F)2026/12/01 開幕商品,฿680(含稅),JAN 4521329453484(與吊牌相符)。官方圖取自泰國官網開幕商品合照(原與女生款、謝米同框),經 AI 修圖移除謝米後裁切(Derek 提供)。與女生款成對購入。"},
+  note:"泰國傳統服裝:金色緞面立領上衣(พระราชทาน 式)配金腰帶與徽章、深褐燈籠褲。Pokémon Center BANGKOK(centralwOrld 6F)2026/12/01 開幕商品,฿680(含稅),JAN 4521329453484(與吊牌相符)。官方圖取自泰國官網開幕商品合照(原與女生款、謝米同框),經 AI 修圖移除謝米,再轉正、去背改白底(本機 rembg)。與女生款成對購入。"},
  {box:"29b-bkk-female.jpg", img:"29b-bkk-female-mine.jpg", name:"曼谷寶可夢中心 泰服皮卡丘(女生)", jp:"ตุ๊กตา (พิคาชู) ร่างตัวเมีย(泰國官方名;無官方日文名)", loc:"Pokémon Center BANGKOK 開幕商品(日本 PCO 無販售)", year:"2026/12", conf:"高",
-  note:"泰國傳統服裝:金色緞面披肩(สไบ)、金腰帶與徽章、花紋裙,耳朵別橘色花。Pokémon Center BANGKOK 2026/12/01 開幕商品,฿680(含稅),JAN 4521329453491(與吊牌相符)。官方圖同上:泰國官網合照經 AI 修圖移除謝米後裁切。與男生款成對購入。"},
+  note:"泰國傳統服裝:金色緞面披肩(สไบ)、金腰帶與徽章、花紋裙,耳朵別橘色花。Pokémon Center BANGKOK 2026/12/01 開幕商品,฿680(含稅),JAN 4521329453491(與吊牌相符)。官方圖同上:泰國官網合照經 AI 修圖移除謝米,再轉正、去背改白底。與男生款成對購入。"},
  {box:"28-fresh-farm.jpg", img:"28-fresh-farm-mine.jpg", name:"農場皮卡丘(PIKA PIKA Fresh Farm)", jp:"ぬいぐるみ PIKA PIKA Fresh Farm 農場すがたのピカチュウ", loc:"寶可夢中心(通販/全店)", year:"2026/11", conf:"高",
   note:"「PIKA PIKA Fresh Farm」系列的農場裝皮卡丘:麥稈草帽(帽上別著皮卡丘珍視的「たいりょくのハネ」)、格紋襯衫配牛仔吊帶褲。官方商品頁 2026/11/26 發售,¥3,850,16.5×13.5×20.5cm,JAN 4521329452944(與吊牌相符)。"},
   {box:"18-xmas-sleigh-clodsire.jpg", img:"18-xmas-sleigh-clodsire-mine.jpg", name:"聖誕送禮雪橇 皮卡丘＆土王(ドオー)", jp:"プレゼントお届けチュウ ぬいぐるみ ピカチュウ ドオー", loc:"寶可夢中心(通販/全店)", year:"2026/10", conf:"高",
@@ -181,7 +181,7 @@ const TABS=[
 // 每個分頁內各自編號(同原本 1..n)
 const ALL=[];
 TABS.forEach(t=>t.data.forEach((it,i)=>ALL.push(Object.assign({},it,{id:t.id+'-'+(i+1),tab:t.id,n:i+1}))));
-const IMGV='?v=20261221b';
+const IMGV='?v=20261221c';
 const photosOf=c=>[c.box&&'img/box/'+c.box+IMGV,c.img&&'img/'+c.img+IMGV].filter(Boolean);
 CatalogViewer.init({
   load:()=>({items:ALL}),
