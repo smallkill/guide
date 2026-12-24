@@ -10,8 +10,8 @@
 <link rel="manifest" href="../site.webmanifest">
 <meta name="theme-color" content="#0f1115">
 <title>Yuping 周邊收藏圖鑑</title>
-<link rel="stylesheet" href="../../assets/catalog-viewer.css?v=20261129b">
-<script src="../../assets/catalog-viewer.js?v=20261129b"></script>
+<link rel="stylesheet" href="../../assets/catalog-viewer.css?v=20261224a">
+<script src="../../assets/catalog-viewer.js?v=20261224a"></script>
 <style>
   :root{
     --bg:#0f1115; --panel:#171a21; --panel2:#1e222b; --line:#2a2f3a;
@@ -61,11 +61,12 @@ CatalogViewer.init({
   json:'items.json',
   parse:d=>({items:d.items||[],build:d.build||''}),
   emptyIcon:'🎁',
+  cardName:c=>CatalogViewer.cardName(c.parts),
   photoLabel:p=>p.startsWith('raw/')?['我拍的','mine']:p.startsWith('box/')?['官方圖','']:['',''],
   thumb:{
     badges:c=>(c.code?`<span class="code">${esc(c.code)}</span>`:'')+(c.confidence==='low'?`<span class="lc">待確認</span>`:''),
-    meta:c=>{const sub=[c.maker,c.line].filter(Boolean).join(' · ');
-      return `<div class="nm">${esc(nameOf(c))}</div>
+    meta:(c,title)=>{const sub=[c.maker,c.line].filter(Boolean).join(' · ');
+      return `${title}
     <div class="nsub" title="${esc(sub)}">${esc(sub)}</div>
     ${c.year?`<div class="yr">${esc(c.year)}</div>`:''}`;}
   },
@@ -77,14 +78,14 @@ CatalogViewer.init({
   detail:c=>{
     const rows=[['中文名',c.name_zh],['英文名',c.name_en],['日文名',c.name_ja],['作品',c.ip],['角色',c.character],
       ['廠商',c.maker],['系列',c.line],['類型',TYPE_LABEL[c.type]||c.type],['年份',c.year],
-      ['分類',(c.category||[]).join('、')]].filter(r=>r[1]);
+      ['分類',(c.category||[]).join('、')],['其他資訊',c.moved]].filter(r=>r[1]);
     const kv=rows.map(r=>`<b>${r[0]}</b><div>${esc(r[1])}</div>`).join('');
     const tags=(c.keywords||[]).map(k=>`<span class="tag">${esc(k)}</span>`).join('');
     const note=[c.confidence==='low'?'⚠️ 辨識信心低,待確認':'',c.notes?('📝 '+esc(c.notes)):''].filter(Boolean).join('<br>');
     return `<h2>${c.code?`<span class="mcode">${esc(c.code)}</span>`:''}${esc(c.name_zh||c.name_en||c.id)}</h2><div class="kv">${kv}</div>
     <div class="tags">${tags}</div>${note?`<div class="note">${note}</div>`:''}`;
   },
-  search:c=>[c.name_zh,c.name_en,c.name_ja,c.ip,c.character,c.maker,c.line,c.id,c.code,c.category,c.keywords],
+  search:c=>[c.name_zh,c.name_en,c.name_ja,c.ip,c.character,c.maker,c.line,c.id,c.code,c.category,c.keywords,c.moved],
   chips:{values:c=>c.category,top:14},
   modes:[
     {id:'ip',label:'依作品',key:c=>c.ip||'其他'},

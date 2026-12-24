@@ -9,8 +9,8 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
 <title>Tomica 收藏圖鑑</title>
-<link rel="stylesheet" href="../assets/catalog-viewer.css?v=20261129b">
-<script src="../assets/catalog-viewer.js?v=20261129b"></script>
+<link rel="stylesheet" href="../assets/catalog-viewer.css?v=20261224a">
+<script src="../assets/catalog-viewer.js?v=20261224a"></script>
 <style>
   :root{
     --bg:#0f1115; --panel:#171a21; --panel2:#1e222b; --line:#2a2f3a;
@@ -67,12 +67,13 @@ CatalogViewer.init({
   json:'cars.json',
   parse:d=>({items:d.cars||[],build:d.build||d.updated||''}),
   emptyIcon:'🚗',
+  cardName:c=>CatalogViewer.cardName(c.parts),
   photoLabel:p=>p.startsWith('box/')?['盒裝','']:p.startsWith('loose/')?['裸車','']:p.startsWith('raw/')?['我拍的','mine']:['',''],
   thumb:{
     badges:c=>(c.number?`<span class="num">No.${esc(c.number)}</span>`:'')+(c.confidence==='low'?`<span class="lc">待確認</span>`:'')+
       (c.main_image&&c.main_image.startsWith('raw/')?'<span class="own">📷自拍</span>':''),
-    meta:c=>{const sub=[c.name_en,c.series].filter(Boolean).join(' · ');
-      return `<div class="nm">${esc(c.name_zh||c.name_en||c.name_ja||c.id)}</div>
+    meta:(c,title)=>{const sub=[c.name_en,c.series].filter(Boolean).join(' · ');
+      return `${title}
     <div class="nsub">${sub?esc(sub):'&nbsp;'}</div>
     ${c.year?`<div class="yr">${esc(c.year)}</div>`:''}`;}
   },
@@ -84,7 +85,7 @@ CatalogViewer.init({
   detail:c=>{
     const rows=[['番號',c.number],['中文名',c.name_zh],['英文名',c.name_en],
       ['日文名',c.name_ja],['年份',c.year],['系列',c.series],
-      ['分類',(c.category||[]).join('、')]].filter(r=>r[1]);
+      ['分類',(c.category||[]).join('、')],['其他資訊',c.moved]].filter(r=>r[1]);
     const kv=rows.map(r=>`<b>${r[0]}</b><span>${esc(r[1])}</span>`).join('');
     const tags=(c.keywords||[]).map(k=>`<span class="tag">${esc(k)}</span>`).join('');
     const note=[c.confidence==='low'?'⚠ 此筆資料信心較低,可能需人工確認。':'',
@@ -93,7 +94,7 @@ CatalogViewer.init({
     <div class="kv">${kv}</div>${tags?`<div class="tags">${tags}</div>`:''}
     ${note?`<div class="note">${note}</div>`:''}`;
   },
-  search:c=>[c.number,c.name_zh,c.name_en,c.name_ja,c.series,c.id,c.ip,c.category,c.keywords],
+  search:c=>[c.number,c.name_zh,c.name_en,c.name_ja,c.series,c.id,c.ip,c.category,c.keywords,c.moved],
   chips:{values:c=>c.category,top:14},
   modes:[
     {id:'ip',label:'依 IP 分類',key:c=>ACC(c)?'__ACC':(c.ip||''),sort:byNum,

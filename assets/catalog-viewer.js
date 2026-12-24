@@ -9,11 +9,13 @@
  *   load()        -> Promise<{items, build?, raw?}>  或用 json:'items.json' + parse(d)->{items,build}
  *   imgBase       圖片路徑前綴(預設 'images/'),會 encodeURI 並加 ?v=build
  *   emptyIcon     沒圖時顯示的 emoji
- *   name(c)       主要名稱
+ *   name(c)       主要名稱(完整名稱;搜尋、大圖視窗、圖片說明用)
+ *   cardName(c)   -> {work,char,big} 或 null:卡片改成兩層,小字「作品・角色」、大字「造型 品項(補充)」。
+ *                 通常用 CatalogViewer.cardName(c.parts, 選項);null 或不給就照舊顯示 name(c)
  *   photos(c)     照片路徑陣列(預設 c.photos || [c.main_image])
  *   mainImage(c)  單張照片卡的縮圖(預設 c.main_image)
  *   photoLabel(p,c,i) -> [標籤, 'mine'|'' , 額外 class(會加在 .sl 與 .pth)]
- *   thumb:{badges(c), meta(c)}            縮圖卡:圖上徽章 HTML、下方文字 HTML
+ *   thumb:{badges(c), meta(c, title)}     縮圖卡:圖上徽章 HTML、下方文字 HTML(title = 名稱區塊 HTML,已跳脫)
  *   photo:{code(c), conf(c)->[cls,label]|null, sub(c), pills(c)->[str|{t,cls}], note(c)}  照片卡
  *   detail(c)     大圖視窗下方內容 HTML
  *   search(c)     -> 可搜尋字串陣列(空白分詞 AND、不分大小寫)
@@ -32,6 +34,19 @@
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const $ = s => document.querySelector(s);
 
+  // 名稱欄位 parts -> 卡片兩層文字(規則:collections/NAMING.md「卡片顯示」)
+  // hideWork:整頁同一作品時不寫作品;hideItem:整頁的預設品項不寫(娃娃頁的「娃娃」)。「車」一律不寫。
+  function cardName(p, o) {
+    if (!p) return null;
+    o = o || {};
+    const work = o.hideWork ? '' : p.work;
+    let char = p.character === p.work && !o.hideWork ? '' : p.character;
+    const item = p.item === '車' || p.item === o.hideItem ? '' : p.item;
+    let big = [p.variant, item].filter(Boolean).join(' ');
+    if (!big) { big = p.character || p.work; char = ''; }
+    return { work, char, big: big + (p.qualifier ? `(${p.qualifier})` : '') };
+  }
+
   function init(cfg) {
     const grid = $('#grid');
     const S = { items: [], build: '', filter: null, mode: cfg.modes && cfg.modes.length ? cfg.modes[0].id : null,
@@ -49,6 +64,12 @@
     const mainImage = cfg.mainImage || (c => c.main_image);
     const plabel = cfg.photoLabel || (() => ['', '', '']);
     const T = cfg.thumb || {}, P = cfg.photo || {};
+    function titleHtml(c) {
+      const n = cfg.cardName ? cfg.cardName(c) : null;
+      if (!n) return `<div class="nm">${esc(nameOf(c))}</div>`;
+      const small = [n.work && esc(n.work), n.char && `<b>${esc(n.char)}</b>`].filter(Boolean).join('・');
+      return `${small ? `<div class="nwc">${small}</div>` : ''}<div class="nm">${esc(n.big)}</div>`;
+    }
 
     // ===== HTML =====
     function imgHtml(c, cls) {
@@ -71,7 +92,7 @@
     function cardThumb(c) {
       return `<div class="card" data-id="${esc(c.id)}">
     <div class="cardhead">${thumbImg(c)}${T.badges ? T.badges(c) : ''}</div>
-    <div class="meta">${T.meta ? T.meta(c) : `<div class="nm">${esc(nameOf(c))}</div>`}</div></div>`;
+    <div class="meta">${T.meta ? T.meta(c, titleHtml(c)) : titleHtml(c)}</div></div>`;
     }
     function cardPhoto(c) {
       const name = nameOf(c);
@@ -84,7 +105,7 @@
       const note = P.note ? P.note(c) : c.notes;
       return `<div class="card pcard" data-id="${esc(c.id)}">
     <div class="cardhead">${sliderHtml(c, '', name)}${code ? `<span class="pcode">${esc(code)}</span>` : ''}${cf}</div>
-    <div class="meta"><div class="nm">${esc(name)}</div>${sub && sub !== name ? `<div class="nja">${esc(sub)}</div>` : ''}
+    <div class="meta">${titleHtml(c)}${sub && sub !== name ? `<div class="nja">${esc(sub)}</div>` : ''}
     ${pills ? `<div class="pills">${pills}</div>` : ''}${note ? `<div class="pnote">${esc(note)}</div>` : ''}</div></div>`;
     }
     const card = c => VIEW === 'photo' ? cardPhoto(c) : cardThumb(c);
@@ -262,5 +283,5 @@
     return { render, open, state: S };
   }
 
-  window.CatalogViewer = { init, esc };
+  window.CatalogViewer = { init, esc, cardName };
 })();

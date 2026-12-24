@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-29",
+  "updated": "2026-12-24",
   "count": 133,
   "cars": [
     {
@@ -8,6 +8,13 @@
       "name_en": "JSDF Type 90 Tank",
       "name_ja": "自衛隊 90式戦車",
       "name_zh": "陸上自衛隊 90式戰車",
+      "parts": {
+        "work": "陸上自衛隊",
+        "character": "",
+        "variant": "90式戰車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "",
       "series": "Tomica Premium",
       "category": [
@@ -19,7 +26,8 @@
         "90式戦車",
         "JSDF",
         "自衛隊",
-        "1/124"
+        "1/124",
+        "陸上自衛隊 90式戰車"
       ],
       "source_images": [
         "https://www.hlj.co.jp/product/TKT82428",
@@ -46,6 +54,13 @@
       "name_en": "Lupin III Castle of Cagliostro Fiat 500",
       "name_ja": "ルパン三世 カリオストロの城 フィアット500",
       "name_zh": "魯邦三世 卡里奧斯特羅之城 飛雅特500",
+      "parts": {
+        "work": "魯邦三世",
+        "character": "魯邦三世",
+        "variant": "卡里奧斯特羅之城 飛雅特500",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2024",
       "series": "Tomica Premium unlimited",
       "category": [
@@ -60,7 +75,8 @@
         "ルパン三世",
         "カリオストロの城",
         "魯邦三世",
-        "卡里奧斯特羅之城"
+        "卡里奧斯特羅之城",
+        "魯邦三世 卡里奧斯特羅之城 飛雅特500"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/lineup/",
@@ -87,7 +103,14 @@
       "number": "05",
       "name_en": "Detective Conan RX-7 (Amuro Toru)",
       "name_ja": "名探偵コナン RX-7（安室透）",
-      "name_zh": "名偵探柯南 RX-7(安室透)",
+      "name_zh": "名偵探柯南 安室透 RX-7",
+      "parts": {
+        "work": "名偵探柯南",
+        "character": "安室透",
+        "variant": "RX-7",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2023",
       "series": "Tomica Premium unlimited",
       "category": [
@@ -101,7 +124,8 @@
         "Detective Conan",
         "名探偵コナン",
         "安室透",
-        "名偵探柯南"
+        "名偵探柯南",
+        "名偵探柯南 RX-7(安室透)"
       ],
       "source_images": [
         "https://kakaku.com/item/S0000938735/",
@@ -128,6 +152,13 @@
       "name_en": "Harry Potter Hogwarts Express",
       "name_ja": "ハリー・ポッター ホグワーツ特急",
       "name_zh": "哈利波特 霍格華茲特快車",
+      "parts": {
+        "work": "哈利波特",
+        "character": "",
+        "variant": "霍格華茲特快車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2025",
       "series": "Tomica Premium unlimited",
       "category": [
@@ -141,7 +172,8 @@
         "Harry Potter",
         "哈利波特",
         "霍格華茲特快車",
-        "GWR 5972"
+        "GWR 5972",
+        "哈利波特 霍格華茲特快車"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/lineup/",
@@ -170,7 +202,14 @@
       "number": "07",
       "name_en": "Detective Conan Porsche (Gin)",
       "name_ja": "名探偵コナン ポルシェ（ジン）",
-      "name_zh": "名偵探柯南 保時捷(琴酒)",
+      "name_zh": "名偵探柯南 琴酒 保時捷",
+      "parts": {
+        "work": "名偵探柯南",
+        "character": "琴酒",
+        "variant": "保時捷",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2025",
       "series": "Tomica Premium unlimited",
       "category": [
@@ -185,7 +224,8 @@
         "名探偵コナン",
         "ジン",
         "琴酒",
-        "名偵探柯南"
+        "名偵探柯南",
+        "名偵探柯南 保時捷(琴酒)"
       ],
       "source_images": [
         "https://www.hlj.co.jp/product/TKT29767",
@@ -211,7 +251,14 @@
       "number": "10",
       "name_en": "Tomica Premium Toyota Crown Police Car",
       "name_ja": "トミカプレミアム 10 トヨタ クラウン パトロールカー",
-      "name_zh": "Tomica Premium No.10 豐田皇冠警車",
+      "name_zh": "豐田 皇冠 警車(220系)",
+      "parts": {
+        "work": "豐田",
+        "character": "",
+        "variant": "皇冠 警車",
+        "item": "車",
+        "qualifier": "220系"
+      },
       "year": "2024",
       "series": "Tomica Premium",
       "category": [
@@ -223,8 +270,10 @@
         "toyota crown",
         "police car",
         "tomica premium",
-        "1/65 scale"
+        "1/65 scale",
+        "Tomica Premium No.10 豐田皇冠警車"
       ],
+      "moved": "警視廳塗裝",
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/new/2403.htm",
         "IMG_3114.jpg"
@@ -248,7 +297,14 @@
       "number": 101,
       "name_en": "No.101 Isuzu Giga Dump Truck",
       "name_ja": "トミカ No.101 いすゞ ギガ ダンプカー",
-      "name_zh": "多美卡 No.101 五十鈴 Giga 傾卸車",
+      "name_zh": "五十鈴 Giga 傾卸車",
+      "parts": {
+        "work": "五十鈴",
+        "character": "",
+        "variant": "Giga 傾卸車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2016",
       "series": "トミカ 標準車(No.1-120)",
       "category": [
@@ -258,7 +314,8 @@
         "isuzu giga",
         "dump truck",
         "傾卸車",
-        "tomica no.101"
+        "tomica no.101",
+        "多美卡 No.101 五十鈴 Giga 傾卸車"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/lineup/",
@@ -284,7 +341,14 @@
       "number": "102",
       "name_en": "Hitachi Construction Machinery Rigid Dump Truck EH3500ACII",
       "name_ja": "日立建機 リジッドダンプトラック EH3500ACII",
-      "name_zh": "日立建機 剛性自卸卡車 EH3500ACII",
+      "name_zh": "日立建機 EH3500ACII 剛性傾卸車",
+      "parts": {
+        "work": "日立建機",
+        "character": "",
+        "variant": "EH3500ACII 剛性傾卸車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2009",
       "series": "Tomica Regular",
       "category": [
@@ -298,7 +362,8 @@
         "dump truck",
         "日立",
         "自卸卡車",
-        "礦車"
+        "礦車",
+        "日立建機 剛性自卸卡車 EH3500ACII"
       ],
       "source_images": [
         "IMG_3167.jpg"
@@ -322,7 +387,14 @@
       "number": "110",
       "name_en": "No.110 Toyota Crown Patrol Car (2012)",
       "name_ja": "トミカ No.110 トヨタ クラウン パトロールカー",
-      "name_zh": "多美卡 No.110 豐田皇冠 巡邏警車",
+      "name_zh": "豐田 皇冠 警車(200系)",
+      "parts": {
+        "work": "豐田",
+        "character": "",
+        "variant": "皇冠 警車",
+        "item": "車",
+        "qualifier": "200系"
+      },
       "year": "2012",
       "series": "レギュラー (Regular Tomica)",
       "category": [
@@ -337,8 +409,10 @@
         "パトカー",
         "police car",
         "警車",
-        "1/69"
+        "1/69",
+        "多美卡 No.110 豐田皇冠 巡邏警車"
       ],
+      "moved": "警視廳塗裝",
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/lineup/",
         "https://cdn11.bigcommerce.com/s-lsouzjo20i/images/stencil/1280x1280/products/1884/3492/Tomica_No._110_392705_01__74611.1619904515.jpg",
@@ -364,6 +438,13 @@
       "name_en": "Lupin III Mercedes-Benz SSK",
       "name_ja": "ルパン三世 メルセデスベンツ SSK",
       "name_zh": "魯邦三世 賓士 SSK",
+      "parts": {
+        "work": "魯邦三世",
+        "character": "魯邦三世",
+        "variant": "賓士 SSK",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2023",
       "series": "Tomica Premium unlimited",
       "category": [
@@ -377,7 +458,8 @@
         "Lupin III",
         "ルパン三世",
         "魯邦三世",
-        "賓士SSK"
+        "賓士SSK",
+        "魯邦三世 賓士 SSK"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/lineup/",
@@ -405,6 +487,13 @@
       "name_en": "Toyota Alphard",
       "name_ja": "トヨタ アルファード",
       "name_zh": "豐田 Alphard 商旅車",
+      "parts": {
+        "work": "豐田",
+        "character": "",
+        "variant": "Alphard 商旅車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2015",
       "series": "Tomica Regular (No.1-120)",
       "category": [
@@ -415,7 +504,8 @@
         "toyota",
         "alphard",
         "minivan",
-        "3代目"
+        "3代目",
+        "豐田 Alphard 商旅車"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/lineup/",
@@ -441,6 +531,13 @@
       "name_en": "Ichihara City Fire Bureau Scrum Force",
       "name_ja": "市原市消防局 スクラムフォース",
       "name_zh": "市原市消防局 特種消防車組",
+      "parts": {
+        "work": "市原市消防局",
+        "character": "",
+        "variant": "特種消防車組",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": 2022,
       "series": "Long Type Tomica",
       "category": [
@@ -452,7 +549,8 @@
         "Scrum Force",
         "fire bureau",
         "市原市",
-        "消防局"
+        "消防局",
+        "市原市消防局 特種消防車組"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/lineup/",
@@ -477,7 +575,14 @@
       "number": 127,
       "name_en": "Mercedes-Benz 4850 Type 240 Schnabel Trailer",
       "name_ja": "メルセデスベンツ 4850 240型 シュナーベル式トレーラー",
-      "name_zh": "賓士 4850 240型 重型拖板車(含牽引車)",
+      "name_zh": "賓士 4850 240型 重型拖板車",
+      "parts": {
+        "work": "賓士",
+        "character": "",
+        "variant": "4850 240型 重型拖板車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": 2018,
       "series": "Long Type Tomica",
       "category": [
@@ -488,8 +593,10 @@
         "Mercedes-Benz 4850",
         "Schnabel trailer",
         "重型拖板車",
-        "賓士"
+        "賓士",
+        "賓士 4850 240型 重型拖板車(含牽引車)"
       ],
+      "moved": "含牽引車",
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/new/1812.htm (via Wayback)",
         "IMG_3082.jpg"
@@ -514,6 +621,13 @@
       "name_en": "Mitsubishi Fuso Super Great Transporter",
       "name_ja": "三菱ふそう スーパーグレート キャリアカー",
       "name_zh": "三菱扶桑 Super Great 汽車運輸車",
+      "parts": {
+        "work": "三菱扶桑",
+        "character": "",
+        "variant": "Super Great 汽車運輸車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": 2009,
       "series": "Long Type Tomica",
       "category": [
@@ -524,7 +638,8 @@
         "Mitsubishi Fuso",
         "Super Great",
         "car transporter",
-        "三菱扶桑"
+        "三菱扶桑",
+        "三菱扶桑 Super Great 汽車運輸車"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/lineup/",
@@ -549,7 +664,14 @@
       "number": 132,
       "name_en": "Morita Small Off-Road Fire Fighting Vehicle Red Ladybug & Transporter",
       "name_ja": "モリタ 小型オフロード消防車 レッドレディバグ ＆ 搬送車",
-      "name_zh": "森田小型越野消防車 紅色瓢蟲號&運輸車",
+      "name_zh": "森田 紅色瓢蟲號 小型越野消防車與運輸車",
+      "parts": {
+        "work": "森田",
+        "character": "",
+        "variant": "紅色瓢蟲號 小型越野消防車與運輸車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": 2026,
       "series": "Long Type Tomica",
       "category": [
@@ -563,7 +685,8 @@
         "off-road fire truck",
         "transporter",
         "森田",
-        "瓢蟲"
+        "瓢蟲",
+        "森田小型越野消防車 紅色瓢蟲號&運輸車"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/lineup/",
@@ -589,6 +712,13 @@
       "name_en": "UD Trucks Quon Tank Lorry",
       "name_ja": "UDトラックス クオン タンクローリー",
       "name_zh": "UD卡車 Quon 油罐車",
+      "parts": {
+        "work": "UD卡車",
+        "character": "",
+        "variant": "Quon 油罐車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": 2023,
       "series": "Long Type Tomica",
       "category": [
@@ -599,7 +729,8 @@
         "UD Trucks",
         "Quon",
         "tank lorry",
-        "油罐車"
+        "油罐車",
+        "UD卡車 Quon 油罐車"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/new/2309.htm (via Wayback)",
@@ -627,9 +758,16 @@
       "number": "P-01",
       "name_en": "Pokémon Quest Tomica P-01 Pikachu",
       "name_ja": "ポケモンクエスト トミカ P-01 ピカチュウ",
-      "name_zh": "寶可夢探險尋寶 皮卡丘 方塊車",
+      "name_zh": "寶可夢 皮卡丘 方塊車",
+      "parts": {
+        "work": "寶可夢",
+        "character": "皮卡丘",
+        "variant": "方塊車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2018",
-      "series": "ポケモンクエスト トミカ (Pokémon Quest Tomica)",
+      "series": "寶可夢探險尋寶",
       "category": [
         "聯名角色車",
         "寶可夢",
@@ -645,8 +783,10 @@
         "方塊車",
         "box car",
         "P-01",
-        "JAN 4904810615187"
+        "JAN 4904810615187",
+        "寶可夢探險尋寶 皮卡丘 方塊車"
       ],
+      "moved": "寶可夢探險尋寶",
       "source_images": [
         "https://www.sofmap.com/product_detail.aspx?sku=18360907",
         "IMG_3163.jpg"
@@ -673,6 +813,13 @@
       "name_en": "Super Ambulance (Tokyo Fire Department)",
       "name_ja": "スーパーアンビュランス(東京消防庁)",
       "name_zh": "東京消防廳 大型特殊救護車",
+      "parts": {
+        "work": "東京消防廳",
+        "character": "",
+        "variant": "大型特殊救護車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": 2025,
       "series": "Long Type Tomica",
       "category": [
@@ -683,7 +830,8 @@
         "Super Ambulance",
         "Tokyo Fire Department",
         "東京消防廳",
-        "救護車"
+        "救護車",
+        "東京消防廳 大型特殊救護車"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/lineup/",
@@ -708,7 +856,14 @@
       "number": "145",
       "name_en": "Dream Tomica No.145 Initial D AE86 Trueno",
       "name_ja": "ドリームトミカ No.145 頭文字D(イニシャルD) AE86 トレノ",
-      "name_zh": "夢幻多美卡 No.145 頭文字D AE86 Trueno(白色)",
+      "name_zh": "頭文字D AE86 Trueno(白色)",
+      "parts": {
+        "work": "頭文字D",
+        "character": "",
+        "variant": "AE86 Trueno",
+        "item": "車",
+        "qualifier": "白色"
+      },
       "year": "2015",
       "series": "Dream Tomica",
       "category": [
@@ -725,7 +880,8 @@
         "Trueno",
         "藤原とうふ店",
         "Fujiwara Tofu Shop",
-        "Takumi Fujiwara"
+        "Takumi Fujiwara",
+        "夢幻多美卡 No.145 頭文字D AE86 Trueno(白色)"
       ],
       "source_images": [
         "https://japan-figure.com/products/takara-tomy-tomica-dream-tomica-initial-d-ae86-trueno-f-s-tomica",
@@ -752,7 +908,14 @@
       "number": 145,
       "name_en": "Nagoya City Fire Bureau Ladder Truck M32L-AT",
       "name_ja": "名古屋市消防局 はしご付消防自動車 M32L-AT",
-      "name_zh": "名古屋市消防局 30米雲梯消防車 M32L-AT",
+      "name_zh": "名古屋市消防局 M32L-AT 30米雲梯消防車",
+      "parts": {
+        "work": "名古屋市消防局",
+        "character": "",
+        "variant": "M32L-AT 30米雲梯消防車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": 2021,
       "series": "Long Type Tomica",
       "category": [
@@ -764,7 +927,8 @@
         "ladder truck",
         "M32L-AT",
         "名古屋",
-        "雲梯車"
+        "雲梯車",
+        "名古屋市消防局 30米雲梯消防車 M32L-AT"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/new/2106.htm",
@@ -790,7 +954,14 @@
       "number": 149,
       "name_en": "HRC Motor Home",
       "name_ja": "HRC モーターホーム",
-      "name_zh": "HRC (Honda Racing) 賽事拖車廂",
+      "name_zh": "本田 HRC 賽事拖車廂",
+      "parts": {
+        "work": "本田",
+        "character": "",
+        "variant": "HRC 賽事拖車廂",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": 2024,
       "series": "Long Type Tomica",
       "category": [
@@ -801,8 +972,10 @@
         "HRC",
         "Honda Racing",
         "motor home",
-        "本田賽事拖車"
+        "本田賽事拖車",
+        "HRC (Honda Racing) 賽事拖車廂"
       ],
+      "moved": "Honda Racing",
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/lineup/",
         "IMG_3078.jpg",
@@ -829,6 +1002,13 @@
       "name_en": "Isuzu Giga Special High Pressure Tank Transporter",
       "name_ja": "いすゞ ギガ 特殊高圧タンク輸送車",
       "name_zh": "五十鈴 GIGA 特殊高壓罐輸送車",
+      "parts": {
+        "work": "五十鈴",
+        "character": "",
+        "variant": "GIGA 特殊高壓罐輸送車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": 2021,
       "series": "Long Type Tomica",
       "category": [
@@ -840,7 +1020,8 @@
         "high pressure tank",
         "transporter",
         "五十鈴",
-        "高壓罐"
+        "高壓罐",
+        "五十鈴 GIGA 特殊高壓罐輸送車"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/lineup/",
@@ -866,6 +1047,13 @@
       "name_en": "McLaren Senna",
       "name_ja": "マクラーレン セナ",
       "name_zh": "麥拉倫 Senna",
+      "parts": {
+        "work": "麥拉倫",
+        "character": "",
+        "variant": "Senna",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2019",
       "series": "Tomica Premium",
       "category": [
@@ -876,7 +1064,8 @@
         "McLaren Senna",
         "マクラーレンセナ",
         "麥拉倫",
-        "1/62"
+        "1/62",
+        "麥拉倫 Senna"
       ],
       "source_images": [
         "https://japan-figure.com/products/takara-tomy-quot-tomica-premium-14-mclaren-senna-quot-mini-car-toy-6-years-old-and-up-boxed-toy-safety-standard-passed-st-mark-certified-tomica-takara-tomy",
@@ -904,6 +1093,13 @@
       "name_en": "Enoshima Electric Railway Type 300",
       "name_ja": "江ノ島電鉄 300形",
       "name_zh": "江之電 300型 雙節電車",
+      "parts": {
+        "work": "江之電",
+        "character": "",
+        "variant": "300型 雙節電車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": 2024,
       "series": "Long Type Tomica",
       "category": [
@@ -914,7 +1110,8 @@
         "Enoshima Electric Railway",
         "Enoden",
         "Type 300",
-        "江之電"
+        "江之電",
+        "江之電 300型 雙節電車"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/lineup/",
@@ -939,7 +1136,14 @@
       "number": "151",
       "name_en": "Dream Tomica No.151 Pokemon to Dokoiku!? Dokoikkocar (Pikachu)",
       "name_ja": "ドリームトミカ No.151 ポケモンとどこいく!? どこいこっカー",
-      "name_zh": "夢幻多美 151號 要跟寶可夢去哪裡!? 去哪裡車(皮卡丘)",
+      "name_zh": "寶可夢 皮卡丘 去哪裡車",
+      "parts": {
+        "work": "寶可夢",
+        "character": "皮卡丘",
+        "variant": "去哪裡車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": 2024,
       "series": "Dream Tomica",
       "category": [
@@ -953,8 +1157,10 @@
         "ピカチュウ",
         "Pikachu",
         "どこいこっカー",
-        "PoKeDoKo"
+        "PoKeDoKo",
+        "夢幻多美 151號 要跟寶可夢去哪裡!? 去哪裡車(皮卡丘)"
       ],
+      "moved": "副標:要跟寶可夢去哪裡!?",
       "source_images": [
         "https://www.pokemoncenter-online.com/a/img/item/4904810913894/L/36ab8ef55027e9dd2eb3cb27324c1b848311b321741e352f23aab3497566eebf.jpg",
         "IMG_3211.JPG"
@@ -979,7 +1185,14 @@
       "number": "153",
       "name_en": "Dream Tomica No.153 Snoopy Car II",
       "name_ja": "ドリームトミカ No.153 スヌーピーカーII",
-      "name_zh": "夢幻多美卡 No.153 史努比車 II",
+      "name_zh": "史努比 造型車 II",
+      "parts": {
+        "work": "史努比",
+        "character": "史努比",
+        "variant": "造型車 II",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2024",
       "series": "Dream Tomica",
       "category": [
@@ -994,7 +1207,8 @@
         "史努比",
         "Peanuts",
         "ピーナッツ",
-        "novelty car"
+        "novelty car",
+        "夢幻多美卡 No.153 史努比車 II"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/lineup/",
@@ -1020,7 +1234,14 @@
       "number": "155",
       "name_en": "Dream Tomica Rilakkuma Car",
       "name_ja": "ドリームトミカ No.155 リラックマカー",
-      "name_zh": "夢幻多美卡 No.155 拉拉熊車",
+      "name_zh": "拉拉熊",
+      "parts": {
+        "work": "拉拉熊",
+        "character": "拉拉熊",
+        "variant": "",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2023",
       "series": "Dream Tomica",
       "category": [
@@ -1031,7 +1252,8 @@
         "rilakkuma",
         "dream tomica",
         "san-x",
-        "character car"
+        "character car",
+        "夢幻多美卡 No.155 拉拉熊車"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/lineup/",
@@ -1057,6 +1279,13 @@
       "name_en": "Gudetama",
       "name_ja": "ぐでたま",
       "name_zh": "蛋黃哥",
+      "parts": {
+        "work": "蛋黃哥",
+        "character": "蛋黃哥",
+        "variant": "",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2016",
       "series": "Dream Tomica",
       "category": [
@@ -1092,7 +1321,14 @@
       "number": "158",
       "name_en": "Dream Tomica Doraemon Wrapping Bus",
       "name_ja": "ドリームトミカ ドラえもん ラッピングバス",
-      "name_zh": "夢幻多美卡 哆啦A夢 彩繪巴士",
+      "name_zh": "哆啦A夢 彩繪巴士",
+      "parts": {
+        "work": "哆啦A夢",
+        "character": "哆啦A夢",
+        "variant": "彩繪巴士",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2020",
       "series": "Dream Tomica",
       "category": [
@@ -1103,7 +1339,8 @@
       "keywords": [
         "doraemon",
         "wrapping bus",
-        "fujiko f fujio"
+        "fujiko f fujio",
+        "夢幻多美卡 哆啦A夢 彩繪巴士"
       ],
       "source_images": [
         "IMG_3108.JPG"
@@ -1127,7 +1364,14 @@
       "number": "159",
       "name_en": "Dream Tomica Nontan",
       "name_ja": "ドリームトミカ No.159 ノンタン",
-      "name_zh": "夢幻多美卡 No.159 小貓丹丹(NONTAN／ノンタン)",
+      "name_zh": "小貓丹丹",
+      "parts": {
+        "work": "小貓丹丹",
+        "character": "小貓丹丹",
+        "variant": "",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2024",
       "series": "Dream Tomica",
       "category": [
@@ -1144,7 +1388,8 @@
         "ノンタン",
         "白貓",
         "紅色敞篷車",
-        "COCOS"
+        "COCOS",
+        "夢幻多美卡 No.159 小貓丹丹(NONTAN／ノンタン)"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/lineup/",
@@ -1169,7 +1414,14 @@
       "number": "161",
       "name_en": "Dream Tomica No.161 Cup Noodle W Tab",
       "name_ja": "ドリームトミカ No.161 カップヌードル Wタブ",
-      "name_zh": "夢幻多美卡 No.161 杯麵 雙開蓋版",
+      "name_zh": "合味道 造型車(雙開蓋版)",
+      "parts": {
+        "work": "合味道",
+        "character": "",
+        "variant": "造型車",
+        "item": "車",
+        "qualifier": "雙開蓋版"
+      },
       "year": "2023",
       "series": "Dream Tomica",
       "category": [
@@ -1184,7 +1436,8 @@
         "日清",
         "Nissin",
         "novelty car",
-        "ドリームトミカ"
+        "ドリームトミカ",
+        "夢幻多美卡 No.161 杯麵 雙開蓋版"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/lineup/",
@@ -1210,7 +1463,14 @@
       "number": "165",
       "name_en": "Dream Tomica Doraemon",
       "name_ja": "ドリームトミカ ドラえもん",
-      "name_zh": "夢幻多美卡 哆啦A夢",
+      "name_zh": "哆啦A夢",
+      "parts": {
+        "work": "哆啦A夢",
+        "character": "哆啦A夢",
+        "variant": "",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2022",
       "series": "Dream Tomica",
       "category": [
@@ -1219,7 +1479,8 @@
       ],
       "keywords": [
         "doraemon",
-        "character car"
+        "character car",
+        "夢幻多美卡 哆啦A夢"
       ],
       "source_images": [
         "IMG_3109.JPG"
@@ -1243,7 +1504,14 @@
       "number": "166",
       "name_en": "Natsume's Book of Friends - Nyanko-sensei",
       "name_ja": "夏目友人帳 ニャンコ先生",
-      "name_zh": "多美夢幻 夏目友人帳 貓咪老師(Nyanko-sensei)",
+      "name_zh": "夏目友人帳 貓咪老師",
+      "parts": {
+        "work": "夏目友人帳",
+        "character": "貓咪老師",
+        "variant": "",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "",
       "series": "Dream Tomica",
       "category": [
@@ -1255,7 +1523,8 @@
         "ニャンコ先生",
         "Nyanko-sensei",
         "貓咪老師",
-        "夢幻トミカ"
+        "夢幻トミカ",
+        "多美夢幻 夏目友人帳 貓咪老師(Nyanko-sensei)"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/lineup/dream/",
@@ -1282,7 +1551,14 @@
       "number": "167",
       "name_en": "Dream Tomica No.167 Sumikko Gurashi Yumemiru Fune Tokage",
       "name_ja": "ドリームトミカ NO.167 すみっコぐらし ゆめみるふね とかげ",
-      "name_zh": "夢幻多美 167號 角落小夥伴 夢幻船 蜥蜴版",
+      "name_zh": "角落小夥伴 蜥蜴 夢想船",
+      "parts": {
+        "work": "角落小夥伴",
+        "character": "蜥蜴",
+        "variant": "夢想船",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": 2025,
       "series": "Dream Tomica",
       "category": [
@@ -1296,7 +1572,8 @@
         "とかげ",
         "tokage",
         "lizard",
-        "ゆめみるふね"
+        "ゆめみるふね",
+        "夢幻多美 167號 角落小夥伴 夢幻船 蜥蜴版"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/sp/sumikkogurashi/images/pic_dt_sg_202509_tokage_01.webp",
@@ -1321,7 +1598,14 @@
       "number": "168",
       "name_en": "Dream Tomica Kirby",
       "name_ja": "ドリームトミカ 星のカービィ",
-      "name_zh": "夢幻多美卡 星之卡比",
+      "name_zh": "星之卡比 卡比",
+      "parts": {
+        "work": "星之卡比",
+        "character": "卡比",
+        "variant": "",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2022",
       "series": "Dream Tomica",
       "category": [
@@ -1332,7 +1616,8 @@
         "kirby",
         "hoshi no kirby",
         "warp star",
-        "nintendo"
+        "nintendo",
+        "夢幻多美卡 星之卡比"
       ],
       "source_images": [
         "IMG_3106.JPG",
@@ -1359,6 +1644,13 @@
       "name_en": "Sakai City Fire Bureau Special High-Level Rescue Work Vehicle",
       "name_ja": "堺市消防局 特別高度救助工作車",
       "name_zh": "堺市消防局 特別高度救助工作車",
+      "parts": {
+        "work": "堺市消防局",
+        "character": "",
+        "variant": "特別高度救助工作車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2022",
       "series": "Tomica Regular",
       "category": [
@@ -1370,7 +1662,8 @@
         "rescue",
         "sakai",
         "hino ranger",
-        "boom"
+        "boom",
+        "堺市消防局 特別高度救助工作車"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/lineup/",
@@ -1396,7 +1689,14 @@
       "number": "33",
       "name_en": "Nissan Skyline Patrol Car",
       "name_ja": "日産 スカイライン パトロールカー",
-      "name_zh": "日產 Skyline 巡邏車",
+      "name_zh": "日產 Skyline 警車",
+      "parts": {
+        "work": "日產",
+        "character": "",
+        "variant": "Skyline 警車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2025",
       "series": "Tomica Regular (No.1-120)",
       "category": [
@@ -1408,7 +1708,8 @@
         "skyline",
         "police",
         "patrol car",
-        "v37"
+        "v37",
+        "日產 Skyline 巡邏車"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/lineup/",
@@ -1433,7 +1734,14 @@
       "number": "34",
       "name_en": "Isuzu Elf (New 2024)",
       "name_ja": "いすゞ エルフ",
-      "name_zh": "五十鈴 Elf 廂型貨車(2024年新登場)",
+      "name_zh": "五十鈴 Elf 廂型貨車",
+      "parts": {
+        "work": "五十鈴",
+        "character": "",
+        "variant": "Elf 廂型貨車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2024",
       "series": "Tomica Regular No.34",
       "category": [
@@ -1445,8 +1753,10 @@
         "elf",
         "box truck",
         "7代目エルフ",
-        "2024年10月発売"
+        "2024年10月発売",
+        "五十鈴 Elf 廂型貨車(2024年新登場)"
       ],
+      "moved": "2024年新登場",
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/lineup/",
         "IMG_3138"
@@ -1472,6 +1782,13 @@
       "name_en": "Honda VFR Police Bike",
       "name_ja": "Honda VFR 白バイ",
       "name_zh": "本田 VFR 白色警用機車",
+      "parts": {
+        "work": "本田",
+        "character": "",
+        "variant": "VFR 白色警用機車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2005",
       "series": "Tomica Regular (No.1-120)",
       "category": [
@@ -1483,7 +1800,8 @@
         "vfr",
         "police bike",
         "motorcycle",
-        "白バイ"
+        "白バイ",
+        "本田 VFR 白色警用機車"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/lineup/",
@@ -1508,7 +1826,14 @@
       "number": 41,
       "name_en": "No.41 Morita Fire Engine Type CD-I",
       "name_ja": "トミカ No.41 モリタ CD-I型 ポンプ消防車",
-      "name_zh": "多美卡 No.41 森田 CD-I型 消防幫浦車",
+      "name_zh": "森田 CD-I型 消防幫浦車",
+      "parts": {
+        "work": "森田",
+        "character": "",
+        "variant": "CD-I型 消防幫浦車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": 2003,
       "series": "トミカ 標準車(No.1-120)",
       "category": [
@@ -1518,7 +1843,8 @@
         "morita fire engine",
         "cd-i",
         "消防車",
-        "tomica no.41"
+        "tomica no.41",
+        "多美卡 No.41 森田 CD-I型 消防幫浦車"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/lineup/",
@@ -1545,7 +1871,14 @@
       "number": 53,
       "name_en": "No.53 UD Trucks Quon Mixer Car",
       "name_ja": "トミカ No.53 UDトラックス クオン ミキサー車",
-      "name_zh": "多美卡 No.53 UD卡車 Quon 攪拌車",
+      "name_zh": "UD卡車 Quon 水泥攪拌車",
+      "parts": {
+        "work": "UD卡車",
+        "character": "",
+        "variant": "Quon 水泥攪拌車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "",
       "series": "トミカ 標準車(No.1-120)",
       "category": [
@@ -1555,7 +1888,8 @@
         "ud trucks quon",
         "mixer truck",
         "混凝土攪拌車",
-        "tomica no.53"
+        "tomica no.53",
+        "多美卡 No.53 UD卡車 Quon 攪拌車"
       ],
       "source_images": [
         "https://tsurumai-hobby.jp/images/item/takaratomy/4904810742241.jpg",
@@ -1580,7 +1914,14 @@
       "number": "69",
       "name_en": "Aquarium Truck (Kaiyukan)",
       "name_ja": "水族館トラック（海遊館）",
-      "name_zh": "水族館卡車（海遊館）",
+      "name_zh": "海遊館 水族館卡車",
+      "parts": {
+        "work": "海遊館",
+        "character": "",
+        "variant": "水族館卡車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2007",
       "series": "レギュラー（Tomica Regular）",
       "category": [
@@ -1596,7 +1937,8 @@
         "shark",
         "サメ",
         "UD Quon",
-        "no.69"
+        "no.69",
+        "水族館卡車（海遊館）"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/lineup/",
@@ -1626,7 +1968,14 @@
       "number": "77",
       "name_en": "Hitachi Construction Machinery Macadam Roller ZC125M-5",
       "name_ja": "日立建機 マカダムローラ ZC125M-5",
-      "name_zh": "日立建機 碎石壓路機 ZC125M-5",
+      "name_zh": "日立建機 ZC125M-5 碎石壓路機",
+      "parts": {
+        "work": "日立建機",
+        "character": "",
+        "variant": "ZC125M-5 碎石壓路機",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2022",
       "series": "Tomica Regular No.77",
       "category": [
@@ -1639,7 +1988,8 @@
         "road roller",
         "construction",
         "zc125m-5",
-        "1/80"
+        "1/80",
+        "日立建機 碎石壓路機 ZC125M-5"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/lineup/",
@@ -1665,6 +2015,13 @@
       "name_en": "Suzuki Alto",
       "name_ja": "スズキ アルト",
       "name_zh": "鈴木 Alto",
+      "parts": {
+        "work": "鈴木",
+        "character": "",
+        "variant": "Alto",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2015",
       "series": "レギュラー（Tomica Regular, 2015 NEW）",
       "category": [
@@ -1678,7 +2035,8 @@
         "hatchback",
         "no.8",
         "2015 new",
-        "1/56"
+        "1/56",
+        "鈴木 Alto"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/new/1510.htm (via Wayback)",
@@ -1705,7 +2063,14 @@
       "number": "85",
       "name_en": "No.85 Mitsubishi Fuso Super Great (container truck)",
       "name_ja": "トミカ No.85 三菱ふそう スーパーグレート",
-      "name_zh": "多美卡 No.85 三菱扶桑 Super Great 貨櫃車",
+      "name_zh": "三菱扶桑 Super Great 貨櫃車",
+      "parts": {
+        "work": "三菱扶桑",
+        "character": "",
+        "variant": "Super Great 貨櫃車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2018",
       "series": "レギュラー (Regular Tomica)",
       "category": [
@@ -1720,7 +2085,8 @@
         "Super Great",
         "貨櫃車",
         "container truck",
-        "トラック"
+        "トラック",
+        "多美卡 No.85 三菱扶桑 Super Great 貨櫃車"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/lineup/",
@@ -1746,7 +2112,14 @@
       "number": 87,
       "name_en": "No.87 Sprinkler Truck",
       "name_ja": "トミカ No.87 散水車",
-      "name_zh": "多美卡 No.87 灑水車",
+      "name_zh": "TAKARA TOMY 灑水車",
+      "parts": {
+        "work": "TAKARA TOMY",
+        "character": "",
+        "variant": "灑水車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": 2025,
       "series": "トミカ 標準車(No.1-120)",
       "category": [
@@ -1756,7 +2129,8 @@
         "sprinkler truck",
         "watering truck",
         "散水車",
-        "tomica no.87"
+        "tomica no.87",
+        "多美卡 No.87 灑水車"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/lineup/",
@@ -1782,7 +2156,14 @@
       "number": "9",
       "name_en": "Komatsu Excavator PC200-10",
       "name_ja": "コマツ 油圧ショベル PC200-10型",
-      "name_zh": "小松 油壓挖土機 PC200-10",
+      "name_zh": "小松 PC200-10 油壓挖土機",
+      "parts": {
+        "work": "小松",
+        "character": "",
+        "variant": "PC200-10 油壓挖土機",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2012",
       "series": "Tomica Regular",
       "category": [
@@ -1795,7 +2176,8 @@
         "PC200-10",
         "小松",
         "挖土機",
-        "トミカ9"
+        "トミカ9",
+        "小松 油壓挖土機 PC200-10"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/lineup/",
@@ -1821,7 +2203,14 @@
       "number": "90",
       "name_en": "Tomica No.90 UD Trucks Quon Eneos Tank Lorry",
       "name_ja": "トミカ No.90 UDトラックス クオン エネオス タンクローリー",
-      "name_zh": "多美卡 No.90 UD卡車 Quon Eneos油罐車",
+      "name_zh": "UD卡車 Quon ENEOS 油罐車",
+      "parts": {
+        "work": "UD卡車",
+        "character": "",
+        "variant": "Quon ENEOS 油罐車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2016",
       "series": "Tomica Regular",
       "category": [
@@ -1834,7 +2223,8 @@
         "quon",
         "eneos",
         "tank lorry",
-        "tomica regular"
+        "tomica regular",
+        "多美卡 No.90 UD卡車 Quon Eneos油罐車"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/lineup/",
@@ -1861,7 +2251,14 @@
       "number": "DMT-04",
       "name_en": "Disney Motors Tsum Tsum Nemo",
       "name_ja": "ディズニーモータース ツムツム ニモ",
-      "name_zh": "多美 迪士尼小汽車 疊疊樂 尼莫",
+      "name_zh": "海底總動員 尼莫 疊疊樂車",
+      "parts": {
+        "work": "海底總動員",
+        "character": "尼莫",
+        "variant": "疊疊樂車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2016",
       "series": "Disney Motors Tsum Tsum",
       "category": [
@@ -1875,8 +2272,10 @@
         "Nemo",
         "Finding Nemo",
         "海底總動員",
-        "疊疊樂"
+        "疊疊樂",
+        "多美 迪士尼小汽車 疊疊樂 尼莫"
       ],
+      "moved": "迪士尼小汽車 疊疊樂系列",
       "source_images": [
         "https://store.shopping.yahoo.co.jp/tokiwaya/4904810-851943.html (JAN 4904810851943, DMT-04 ニモ ツムトップ)",
         "https://item.fril.jp/66b02ea002bd83ede91261644c1503dd",
@@ -1902,7 +2301,14 @@
       "number": "MMC02",
       "name_en": "King Bob",
       "name_ja": "キングボブ",
-      "name_zh": "多美夢幻 王者鮑伯(King Bob)",
+      "name_zh": "小小兵 鮑伯 國王",
+      "parts": {
+        "work": "小小兵",
+        "character": "鮑伯",
+        "variant": "國王",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2019",
       "series": "Dream Tomica Minion Movie Collection",
       "category": [
@@ -1916,8 +2322,11 @@
         "Minion Movie Collection",
         "MMC02",
         "小小兵",
-        "國王鮑伯"
+        "國王鮑伯",
+        "多美夢幻 王者鮑伯(King Bob)",
+        "國王蘿蔔"
       ],
+      "moved": "King Bob",
       "source_images": [
         "https://www.sofmap.com/ (JAN 4904810131410)",
         "https://item.fril.jp/1006c3ac624fca9798168e6a78dad553",
@@ -1943,7 +2352,14 @@
       "number": "MMC03",
       "name_en": "Cro-Minion Stuart",
       "name_ja": "クロミニオン／スチュアート",
-      "name_zh": "多美夢幻 穴居小兵/史都華(Cro-Minion/Stuart)",
+      "name_zh": "小小兵 史都華 穴居小兵",
+      "parts": {
+        "work": "小小兵",
+        "character": "史都華",
+        "variant": "穴居小兵",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2019",
       "series": "Dream Tomica Minion Movie Collection",
       "category": [
@@ -1957,8 +2373,10 @@
         "Cro-Minion",
         "MMC03",
         "小小兵",
-        "史都華"
+        "史都華",
+        "多美夢幻 穴居小兵/史都華(Cro-Minion/Stuart)"
       ],
+      "moved": "Cro-Minion",
       "source_images": [
         "https://www.sofmap.com/ (JAN 4904810131434)",
         "https://store.shopping.yahoo.co.jp/tokiwaya/4904810-131434.html",
@@ -1983,7 +2401,14 @@
       "number": "MMC04",
       "name_en": "Bored Silly / Bob",
       "name_ja": "氷河期／ボブ",
-      "name_zh": "多美夢幻 冰河期/鮑伯(Bored Silly/Bob)",
+      "name_zh": "小小兵 鮑伯 冰河期",
+      "parts": {
+        "work": "小小兵",
+        "character": "鮑伯",
+        "variant": "冰河期",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2019",
       "series": "Dream Tomica Minion Movie Collection",
       "category": [
@@ -1997,8 +2422,10 @@
         "氷河期",
         "MMC04",
         "小小兵",
-        "冰河期"
+        "冰河期",
+        "多美夢幻 冰河期/鮑伯(Bored Silly/Bob)"
       ],
+      "moved": "Bored Silly",
       "source_images": [
         "https://www.sofmap.com/ (JAN 4904810131427)",
         "https://auctions.yahoo.co.jp/jp/auction/x1155509902",
@@ -2024,7 +2451,14 @@
       "number": "MMC05",
       "name_en": "Break Out Stripe / Mel",
       "name_ja": "囚人／メル",
-      "name_zh": "多美夢幻 越獄條紋/梅爾(Break Out Stripe/Mel)",
+      "name_zh": "小小兵 梅爾 監獄版",
+      "parts": {
+        "work": "小小兵",
+        "character": "梅爾",
+        "variant": "監獄版",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2019",
       "series": "Dream Tomica Minion Movie Collection",
       "category": [
@@ -2038,8 +2472,11 @@
         "囚人",
         "MMC05",
         "小小兵",
-        "越獄"
+        "越獄",
+        "多美夢幻 越獄條紋/梅爾(Break Out Stripe/Mel)",
+        "小小兵監獄版"
       ],
+      "moved": "Break Out Stripe",
       "source_images": [
         "https://www.sofmap.com/ (JAN 4904810618898; takaratomy 1903 page lists MMC05 -> takaratomymall g4904810618898)",
         "https://item.fril.jp/41ffefee0fe1aebb7b8bff8bd197ad7e",
@@ -2064,7 +2501,14 @@
       "number": "MMC06",
       "name_en": "Evil Minion / Kevin",
       "name_ja": "イーブルミニオン／ケビン",
-      "name_zh": "多美夢幻 邪惡小兵/凱文(Evil Minion/Kevin)",
+      "name_zh": "小小兵 凱文 邪惡小兵",
+      "parts": {
+        "work": "小小兵",
+        "character": "凱文",
+        "variant": "邪惡小兵",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2019",
       "series": "Dream Tomica Minion Movie Collection",
       "category": [
@@ -2078,8 +2522,10 @@
         "イーブルミニオン",
         "MMC06",
         "小小兵",
-        "邪惡小兵"
+        "邪惡小兵",
+        "多美夢幻 邪惡小兵/凱文(Evil Minion/Kevin)"
       ],
+      "moved": "Evil Minion",
       "source_images": [
         "https://www.sofmap.com/ (JAN 4904810618782)",
         "https://store.shopping.yahoo.co.jp/toy-manoa/4904810618782.html",
@@ -2104,7 +2550,14 @@
       "number": "",
       "name_en": "Avante Jr.",
       "name_ja": "アバンテJr.",
-      "name_zh": "Avante Jr.",
+      "name_zh": "迷你四驅車 Avante Jr.",
+      "parts": {
+        "work": "迷你四驅車",
+        "character": "",
+        "variant": "Avante Jr.",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2024",
       "series": "Tomica Premium unlimited x Tamiya (Mini 4WD)",
       "category": [
@@ -2143,7 +2596,14 @@
       "number": "",
       "name_en": "Baymax's Forklift",
       "name_ja": "ベイマックスのフォークリフト",
-      "name_zh": "大白的堆高機",
+      "name_zh": "大英雄天團 杯麵 堆高機",
+      "parts": {
+        "work": "大英雄天團",
+        "character": "杯麵",
+        "variant": "堆高機",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2020",
       "series": "Disney Vehicle Collection (ディズニーキャラクターカーコレクション)",
       "category": [
@@ -2156,7 +2616,8 @@
         "大白",
         "Big Hero 6",
         "堆高機",
-        "迪士尼"
+        "迪士尼",
+        "大白的堆高機"
       ],
       "source_images": [
         "IMG_3116.jpg"
@@ -2181,7 +2642,14 @@
       "number": "",
       "name_en": "Beak Spider",
       "name_ja": "ビークスパイダー",
-      "name_zh": "Beak Spider",
+      "name_zh": "爆走兄弟 Beak Spider",
+      "parts": {
+        "work": "爆走兄弟",
+        "character": "",
+        "variant": "Beak Spider",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2025",
       "series": "Tomica Premium unlimited x Tamiya (爆走兄弟レッツ&ゴー!! Mini 4WD)",
       "category": [
@@ -2225,7 +2693,14 @@
       "number": "",
       "name_en": "Brocken Gigant",
       "name_ja": "ブロッケンギガント",
-      "name_zh": "Brocken Gigant",
+      "name_zh": "爆走兄弟 Brocken Gigant",
+      "parts": {
+        "work": "爆走兄弟",
+        "character": "",
+        "variant": "Brocken Gigant",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": 2026,
       "series": "Tomica Premium unlimited",
       "category": [
@@ -2265,7 +2740,14 @@
       "number": "",
       "name_en": "Dream Tomica SP Chiikawa Furuhonya (Used Bookstore)",
       "name_ja": "ドリームトミカSP ちいかわ 古本屋",
-      "name_zh": "夢幻多美 吉伊卡哇 二手書店版(暫譯)",
+      "name_zh": "吉伊卡哇 古本屋",
+      "parts": {
+        "work": "吉伊卡哇",
+        "character": "古本屋",
+        "variant": "",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": 2025,
       "series": "Dream Tomica SP",
       "category": [
@@ -2277,8 +2759,10 @@
         "Chiikawa",
         "ちいかわ",
         "古本屋",
-        "used bookstore"
+        "used bookstore",
+        "夢幻多美 吉伊卡哇 二手書店版(暫譯)"
       ],
+      "moved": "二手書店版",
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/sp/chiikawa/images/pic_202508_chiikawa_08.webp",
         "IMG_3202.JPG"
@@ -2302,7 +2786,14 @@
       "number": "",
       "name_en": "Dream Tomica SP Chiikawa Hachiware",
       "name_ja": "ドリームトミカSP ちいかわ ハチワレ",
-      "name_zh": "夢幻多美 吉伊卡哇 八割貓版",
+      "name_zh": "吉伊卡哇 小八貓",
+      "parts": {
+        "work": "吉伊卡哇",
+        "character": "小八貓",
+        "variant": "",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": 2023,
       "series": "Dream Tomica SP",
       "category": [
@@ -2315,7 +2806,8 @@
         "ちいかわ",
         "ハチワレ",
         "Hachiware",
-        "cat"
+        "cat",
+        "夢幻多美 吉伊卡哇 八割貓版"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/sp/chiikawa/images/pic_chiikawa_02.png",
@@ -2340,7 +2832,14 @@
       "number": "",
       "name_en": "Dream Tomica SP Chiikawa Kuri-manju",
       "name_ja": "ドリームトミカSP ちいかわ くりまんじゅう",
-      "name_zh": "夢幻多美 吉伊卡哇 栗子饅頭版(暫譯)",
+      "name_zh": "吉伊卡哇 栗子饅頭",
+      "parts": {
+        "work": "吉伊卡哇",
+        "character": "栗子饅頭",
+        "variant": "",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": 2024,
       "series": "Dream Tomica SP",
       "category": [
@@ -2352,7 +2851,8 @@
         "Chiikawa",
         "ちいかわ",
         "くりまんじゅう",
-        "chestnut manju"
+        "chestnut manju",
+        "夢幻多美 吉伊卡哇 栗子饅頭版(暫譯)"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/sp/chiikawa/images/pic_chiikawa_06.png",
@@ -2377,7 +2877,14 @@
       "number": "",
       "name_en": "Dream Tomica SP Chiikawa",
       "name_ja": "ドリームトミカSP ちいかわ",
-      "name_zh": "夢幻多美 吉伊卡哇 本體版",
+      "name_zh": "吉伊卡哇",
+      "parts": {
+        "work": "吉伊卡哇",
+        "character": "吉伊卡哇",
+        "variant": "",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": 2023,
       "series": "Dream Tomica SP",
       "category": [
@@ -2388,7 +2895,8 @@
       "keywords": [
         "Chiikawa",
         "ちいかわ",
-        "pink roof"
+        "pink roof",
+        "夢幻多美 吉伊卡哇 本體版"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/sp/chiikawa/images/pic_chiikawa_01.png",
@@ -2413,7 +2921,14 @@
       "number": "",
       "name_en": "Dream Tomica SP Chiikawa Momonga (Flying Squirrel)",
       "name_ja": "ドリームトミカSP ちいかわ モモンガ",
-      "name_zh": "夢幻多美 吉伊卡哇 飛鼠版(暫譯)",
+      "name_zh": "吉伊卡哇 小桃鼠",
+      "parts": {
+        "work": "吉伊卡哇",
+        "character": "小桃鼠",
+        "variant": "",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": 2024,
       "series": "Dream Tomica SP",
       "category": [
@@ -2425,7 +2940,9 @@
         "Chiikawa",
         "ちいかわ",
         "モモンガ",
-        "flying squirrel"
+        "flying squirrel",
+        "夢幻多美 吉伊卡哇 飛鼠版(暫譯)",
+        "飛鼠"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/sp/chiikawa/images/pic_chiikawa_04.png",
@@ -2450,7 +2967,14 @@
       "number": "",
       "name_en": "Dream Tomica SP Chiikawa Rakko (Sea Otter)",
       "name_ja": "ドリームトミカSP ちいかわ ラッコ",
-      "name_zh": "夢幻多美 吉伊卡哇 海獺版(暫譯)",
+      "name_zh": "吉伊卡哇 海獺",
+      "parts": {
+        "work": "吉伊卡哇",
+        "character": "海獺",
+        "variant": "",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": 2024,
       "series": "Dream Tomica SP",
       "category": [
@@ -2462,7 +2986,8 @@
         "Chiikawa",
         "ちいかわ",
         "ラッコ",
-        "sea otter"
+        "sea otter",
+        "夢幻多美 吉伊卡哇 海獺版(暫譯)"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/sp/chiikawa/images/pic_chiikawa_05.png",
@@ -2487,7 +3012,14 @@
       "number": "",
       "name_en": "Dream Tomica SP Chiikawa Shisa",
       "name_ja": "ドリームトミカSP ちいかわ シーサー",
-      "name_zh": "夢幻多美 吉伊卡哇 風獅爺版(暫譯)",
+      "name_zh": "吉伊卡哇 風獅爺",
+      "parts": {
+        "work": "吉伊卡哇",
+        "character": "風獅爺",
+        "variant": "",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": 2025,
       "series": "Dream Tomica SP",
       "category": [
@@ -2499,7 +3031,8 @@
         "Chiikawa",
         "ちいかわ",
         "シーサー",
-        "Shisa"
+        "Shisa",
+        "夢幻多美 吉伊卡哇 風獅爺版(暫譯)"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/sp/chiikawa/images/pic_202508_chiikawa_07.webp",
@@ -2524,7 +3057,14 @@
       "number": "",
       "name_en": "Dream Tomica SP Chiikawa Usagi (Rabbit)",
       "name_ja": "ドリームトミカSP ちいかわ うさぎ",
-      "name_zh": "夢幻多美 吉伊卡哇 兔子版(暫譯)",
+      "name_zh": "吉伊卡哇 兔兔",
+      "parts": {
+        "work": "吉伊卡哇",
+        "character": "兔兔",
+        "variant": "",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": 2023,
       "series": "Dream Tomica SP",
       "category": [
@@ -2537,7 +3077,9 @@
         "ちいかわ",
         "うさぎ",
         "rabbit",
-        "Usagi"
+        "Usagi",
+        "夢幻多美 吉伊卡哇 兔子版(暫譯)",
+        "烏薩奇"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/sp/chiikawa/images/pic_chiikawa_03.png",
@@ -2562,7 +3104,14 @@
       "number": "",
       "name_en": "Cyclone Magnum",
       "name_ja": "サイクロンマグナム",
-      "name_zh": "Cyclone Magnum",
+      "name_zh": "爆走兄弟 Cyclone Magnum",
+      "parts": {
+        "work": "爆走兄弟",
+        "character": "",
+        "variant": "Cyclone Magnum",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2024",
       "series": "Tomica Premium unlimited x Tamiya (爆走兄弟レッツ&ゴー!! Mini 4WD)",
       "category": [
@@ -2604,7 +3153,14 @@
       "number": "",
       "name_en": "Tomica Assembly Factory Vol.21 Daihatsu Wake",
       "name_ja": "トミカ 組み立て工場 第21弾 ダイハツ ウェイク",
-      "name_zh": "多美卡 組裝工廠 第21彈 大發 Wake（暫譯）",
+      "name_zh": "大發 Wake(組裝工廠)",
+      "parts": {
+        "work": "大發",
+        "character": "",
+        "variant": "Wake",
+        "item": "車",
+        "qualifier": "組裝工廠"
+      },
       "year": "2019",
       "series": "トミカ組み立て工場（Tomica Shop original event series）",
       "category": [
@@ -2620,8 +3176,10 @@
         "第21弾",
         "ダイハツ",
         "kei car",
-        "tomica shop"
+        "tomica shop",
+        "多美卡 組裝工廠 第21彈 大發 Wake（暫譯）"
       ],
+      "moved": "第21彈",
       "source_images": [
         "https://www.beep-shop.com/ec/products/detail/30835",
         "https://www.toys-zero.com/?pid=117164513",
@@ -2647,7 +3205,14 @@
       "number": "",
       "name_en": "Disney Motors Cubot Nemo",
       "name_ja": "ディズニーモータース キュビット ニモ",
-      "name_zh": "迪士尼小汽車 方塊車 尼莫",
+      "name_zh": "海底總動員 尼莫 方塊車",
+      "parts": {
+        "work": "海底總動員",
+        "character": "尼莫",
+        "variant": "方塊車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2016",
       "series": "Disney Motors Cubot",
       "category": [
@@ -2660,8 +3225,10 @@
         "尼莫",
         "海底總動員",
         "Finding Nemo",
-        "Cubot"
+        "Cubot",
+        "迪士尼小汽車 方塊車 尼莫"
       ],
+      "moved": "迪士尼小汽車",
       "source_images": [
         "https://item.fril.jp/69595c20d16680a2c2b091cef17d66b3",
         "IMG_3190.JPG"
@@ -2686,7 +3253,14 @@
       "number": "",
       "name_en": "Disney Motors Tsum Tsum Baymax",
       "name_ja": "ディズニーモータース ツムツム ベイマックス",
-      "name_zh": "迪士尼小汽車 疊疊樂 大白",
+      "name_zh": "大英雄天團 杯麵 疊疊樂車",
+      "parts": {
+        "work": "大英雄天團",
+        "character": "杯麵",
+        "variant": "疊疊樂車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "",
       "series": "Disney Motors Tsum Tsum",
       "category": [
@@ -2699,8 +3273,10 @@
         "大白",
         "杯麵",
         "Big Hero 6",
-        "Tsum Tsum"
+        "Tsum Tsum",
+        "迪士尼小汽車 疊疊樂 大白"
       ],
+      "moved": "迪士尼小汽車",
       "source_images": [
         "https://item.fril.jp/11e064b068677a080b5a6ca21a2cf2c1",
         "IMG_3192.JPG"
@@ -2725,7 +3301,14 @@
       "number": "",
       "name_en": "Disney Resort Cruiser (Happy New Year 2026 Version)",
       "name_ja": "ディズニーリゾートクルーザー HAPPY NEW YEAR 2026",
-      "name_zh": "迪士尼度假區巡遊巴士 2026新年版(暫譯)",
+      "name_zh": "迪士尼度假區 巡遊巴士(2026新年版)",
+      "parts": {
+        "work": "迪士尼度假區",
+        "character": "",
+        "variant": "巡遊巴士",
+        "item": "車",
+        "qualifier": "2026新年版"
+      },
       "year": "2025",
       "series": "Disney Vehicle Collection (Tomica)",
       "category": [
@@ -2741,7 +3324,8 @@
         "午年",
         "horse",
         "tokyo disney resort",
-        "ディズニービークルコレクション"
+        "ディズニービークルコレクション",
+        "迪士尼度假區巡遊巴士 2026新年版(暫譯)"
       ],
       "source_images": [
         "IMG_3135"
@@ -2766,7 +3350,14 @@
       "number": "",
       "name_en": "Tokyo Disney Resort Cruiser (opening door version)",
       "name_ja": "ディズニーリゾートクルーザー(ドア開閉)",
-      "name_zh": "迪士尼度假區巡遊巴士(車門可開闔)",
+      "name_zh": "迪士尼度假區 巡遊巴士(車門可開闔)",
+      "parts": {
+        "work": "迪士尼度假區",
+        "character": "",
+        "variant": "巡遊巴士",
+        "item": "車",
+        "qualifier": "車門可開闔"
+      },
       "year": "2008",
       "series": "Tokyo Disney Resort Vehicle Collection",
       "category": [
@@ -2779,7 +3370,8 @@
         "Tokyo Disney Resort",
         "接駁巴士",
         "東京迪士尼",
-        "1/126"
+        "1/126",
+        "迪士尼度假區巡遊巴士(車門可開闔)"
       ],
       "source_images": [
         "https://store.disney.co.jp/goods/0401130026579.html",
@@ -2806,6 +3398,13 @@
       "name_en": "Toyota e-Palette",
       "name_ja": "トヨタ e-Palette",
       "name_zh": "豐田 e-Palette",
+      "parts": {
+        "work": "豐田",
+        "character": "",
+        "variant": "e-Palette",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2021",
       "series": "Tomica 一般系列",
       "category": [
@@ -2816,7 +3415,8 @@
         "Toyota e-Palette",
         "トヨタイーパレット",
         "autonomous shuttle",
-        "自動駕駛接駁車"
+        "自動駕駛接駁車",
+        "豐田 e-Palette"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/lineup/",
@@ -2842,7 +3442,14 @@
       "number": "",
       "name_en": "Tomica Transporter with Mitsubishi Lancer Evolution VI GSR (Tomica Premium)",
       "name_ja": "tomicaトランスポーター 三菱 ランサーエボリューションVI GSR",
-      "name_zh": "Tomica 運輸車組(附三菱 Lancer Evolution VI GSR)",
+      "name_zh": "三菱 Lancer Evolution VI GSR 運輸車組",
+      "parts": {
+        "work": "三菱",
+        "character": "",
+        "variant": "Lancer Evolution VI GSR 運輸車組",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": 2023,
       "series": "Tomica Premium",
       "category": [
@@ -2854,8 +3461,10 @@
         "GSR",
         "Tomica Transporter",
         "Tomica Premium",
-        "藍旗亞"
+        "藍旗亞",
+        "Tomica 運輸車組(附三菱 Lancer Evolution VI GSR)"
       ],
+      "moved": "附三菱 Lancer(運輸車組)",
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/lineup/",
         "IMG_3085.jpg"
@@ -2879,7 +3488,14 @@
       "number": "",
       "name_en": "Flying Ford Anglia (Harry Potter, USJ limited)",
       "name_ja": "飛ぶフォード・アングリア(ハリー・ポッター、USJ限定)",
-      "name_zh": "飛天福特安格里亞(哈利波特,USJ環球影城限定)",
+      "name_zh": "哈利波特 飛天福特安格里亞",
+      "parts": {
+        "work": "哈利波特",
+        "character": "",
+        "variant": "飛天福特安格里亞",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2015",
       "series": "Tomica Harry Potter (USJ限定)",
       "category": [
@@ -2892,8 +3508,10 @@
         "Harry Potter",
         "USJ",
         "環球影城",
-        "哈利波特"
+        "哈利波特",
+        "飛天福特安格里亞(哈利波特,USJ環球影城限定)"
       ],
+      "moved": "USJ 環球影城限定",
       "source_images": [
         "https://www.suruga-ya.jp/product/detail/770537400",
         "https://ameblo.jp/about595/entry-12623336108.html",
@@ -2918,7 +3536,14 @@
       "number": "",
       "name_en": "Hurricane Sonic",
       "name_ja": "トミカプレミアムunlimited 爆走兄弟レッツ&ゴー!! ミニ四駆 ハリケーンソニック",
-      "name_zh": "Hurricane Sonic",
+      "name_zh": "爆走兄弟 Hurricane Sonic",
+      "parts": {
+        "work": "爆走兄弟",
+        "character": "",
+        "variant": "Hurricane Sonic",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2024",
       "series": "Tomica Premium unlimited (Tomica x Tamiya crossover)",
       "category": [
@@ -2933,7 +3558,8 @@
         "tamiya",
         "tomica unlimited",
         "爆走兄弟",
-        "30周年"
+        "30周年",
+        "Hurricane Sonic"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/sp/tamiya/",
@@ -2960,7 +3586,14 @@
       "number": "",
       "name_en": "Little Green Men Planet Car",
       "name_ja": "リトルグリーンメンのプラネットカー",
-      "name_zh": "三眼怪星球車(非官方譯名)",
+      "name_zh": "玩具總動員 三眼怪 星球車",
+      "parts": {
+        "work": "玩具總動員",
+        "character": "三眼怪",
+        "variant": "星球車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "",
       "series": "Tokyo Disney Resort Vehicle Collection (Toy Story and Beyond)",
       "category": [
@@ -2974,7 +3607,8 @@
         "三眼怪",
         "Toy Story",
         "玩具總動員",
-        "Alien"
+        "Alien",
+        "三眼怪星球車(非官方譯名)"
       ],
       "source_images": [
         "https://store.disney.co.jp/goods/0401130023295.html",
@@ -3000,7 +3634,14 @@
       "number": "",
       "name_en": "Magnum Saber",
       "name_ja": "マグナムセイバー",
-      "name_zh": "Magnum Saber",
+      "name_zh": "爆走兄弟 Magnum Saber",
+      "parts": {
+        "work": "爆走兄弟",
+        "character": "",
+        "variant": "Magnum Saber",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2024",
       "series": "Tomica Premium unlimited x Tamiya (爆走兄弟レッツ&ゴー!! Mini 4WD)",
       "category": [
@@ -3041,7 +3682,14 @@
       "number": "",
       "name_en": "Minion Car \"Bites\" Ice Cream (USJ exclusive)",
       "name_ja": "USJオリジナル ミニオンカー Bites アイスクリーム",
-      "name_zh": "小小兵造型車「Bites 冰淇淋」（日本環球影城限定）",
+      "name_zh": "小小兵 Bites 冰淇淋車",
+      "parts": {
+        "work": "小小兵",
+        "character": "",
+        "variant": "Bites 冰淇淋車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2018",
       "series": "Tomica x Minions (USJ exclusive Minion Car line)",
       "category": [
@@ -3056,8 +3704,10 @@
         "ice cream",
         "小小兵",
         "環球影城",
-        "冰淇淋"
+        "冰淇淋",
+        "小小兵造型車「Bites 冰淇淋」（日本環球影城限定）"
       ],
+      "moved": "日本環球影城限定、冰淇淋",
       "source_images": [
         "IMG_3161.jpg"
       ],
@@ -3080,7 +3730,14 @@
       "number": "",
       "name_en": "Minion Car Bob",
       "name_ja": "ミニオンカー ボブ",
-      "name_zh": "小小兵車 鮑伯(抱著泰迪熊Tim)",
+      "name_zh": "小小兵 鮑伯 造型車(抱泰迪熊Tim)",
+      "parts": {
+        "work": "小小兵",
+        "character": "鮑伯",
+        "variant": "造型車",
+        "item": "車",
+        "qualifier": "抱泰迪熊Tim"
+      },
       "year": "2018",
       "series": "Minion Car (USJ限定)",
       "category": [
@@ -3094,7 +3751,8 @@
         "Bob",
         "鮑伯",
         "USJ",
-        "環球影城"
+        "環球影城",
+        "小小兵車 鮑伯(抱著泰迪熊Tim)"
       ],
       "source_images": [
         "https://item.fril.jp/f559d3c7a433f27dc0a34109e8d817ea",
@@ -3119,7 +3777,14 @@
       "number": "",
       "name_en": "Dream Tomica SP Natsume's Book of Friends Kuro Nyanko",
       "name_ja": "ドリームトミカSP 夏目友人帳 黒ニャンコ",
-      "name_zh": "夢幻多美 夏目友人帳 黑貓老師(暫譯)",
+      "name_zh": "夏目友人帳 貓咪老師(黑貓版)",
+      "parts": {
+        "work": "夏目友人帳",
+        "character": "貓咪老師",
+        "variant": "",
+        "item": "車",
+        "qualifier": "黑貓版"
+      },
       "year": 2022,
       "series": "Dream Tomica SP",
       "category": [
@@ -3133,7 +3798,8 @@
         "Nyanko Sensei",
         "夏目友人帳",
         "黒ニャンコ",
-        "cat"
+        "cat",
+        "夢幻多美 夏目友人帳 黑貓老師(暫譯)"
       ],
       "source_images": [
         "https://animeanime.jp/imgs/zoom/492647.jpg",
@@ -3158,7 +3824,14 @@
       "number": "",
       "name_en": "Oshi no Ko Dream Tomica SP Concert Truck - Komachi ver.",
       "name_ja": "ドリームトミカSP 【推しの子】 コンサートトラック B小町ver.",
-      "name_zh": "多美夢幻SP 我推的孩子 演唱會卡車 B小町版",
+      "name_zh": "我推的孩子 B小町 演唱會卡車",
+      "parts": {
+        "work": "我推的孩子",
+        "character": "B小町",
+        "variant": "演唱會卡車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "",
       "series": "Dream Tomica SP",
       "category": [
@@ -3171,7 +3844,8 @@
         "コンサートトラック",
         "Komachi",
         "小町",
-        "演唱會卡車"
+        "演唱會卡車",
+        "多美夢幻SP 我推的孩子 演唱會卡車 B小町版"
       ],
       "source_images": [
         "https://car.watch.impress.co.jp/docs/news/1549996.html",
@@ -3197,7 +3871,14 @@
       "number": "",
       "name_en": "Dream Tomica SP [Oshi no Ko] Concert Truck Aqua & Ruby ver.",
       "name_ja": "ドリームトミカSP 【推しの子】コンサートトラック アクア&ルビーver.",
-      "name_zh": "夢幻多美 我推的孩子 演唱會卡車 愛久亞&露比版(暫譯)",
+      "name_zh": "我推的孩子 阿奎亞&露比 演唱會卡車",
+      "parts": {
+        "work": "我推的孩子",
+        "character": "阿奎亞&露比",
+        "variant": "演唱會卡車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": 2024,
       "series": "Dream Tomica SP",
       "category": [
@@ -3212,7 +3893,8 @@
         "Ruby",
         "concert truck",
         "アクア",
-        "ルビー"
+        "ルビー",
+        "夢幻多美 我推的孩子 演唱會卡車 愛久亞&露比版(暫譯)"
       ],
       "source_images": [
         "https://car.watch.impress.co.jp/docs/news/1549996.html",
@@ -3238,7 +3920,14 @@
       "number": "",
       "name_en": "Ray Stinger",
       "name_ja": "レイスティンガー",
-      "name_zh": "Ray Stinger",
+      "name_zh": "爆走兄弟 Ray Stinger",
+      "parts": {
+        "work": "爆走兄弟",
+        "character": "",
+        "variant": "Ray Stinger",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": 2026,
       "series": "Tomica Premium unlimited",
       "category": [
@@ -3278,7 +3967,14 @@
       "number": "",
       "name_en": "Sonic Saber",
       "name_ja": "ソニックセイバー",
-      "name_zh": "Sonic Saber",
+      "name_zh": "爆走兄弟 Sonic Saber",
+      "parts": {
+        "work": "爆走兄弟",
+        "character": "",
+        "variant": "Sonic Saber",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2024",
       "series": "Tomica Premium unlimited x Tamiya (爆走兄弟レッツ&ゴー!! Mini 4WD)",
       "category": [
@@ -3319,7 +4015,14 @@
       "number": "",
       "name_en": "Dream Tomica SP Sumikko Gurashi Yumemiru Fune Neko",
       "name_ja": "ドリームトミカSP すみっコぐらし ゆめみるふね ねこ",
-      "name_zh": "夢幻多美 角落小夥伴 夢幻船 貓咪版(暫譯)",
+      "name_zh": "角落小夥伴 貓咪 夢想船",
+      "parts": {
+        "work": "角落小夥伴",
+        "character": "貓咪",
+        "variant": "夢想船",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": 2025,
       "series": "Dream Tomica SP",
       "category": [
@@ -3333,7 +4036,8 @@
         "ねこ",
         "neko",
         "cat",
-        "ゆめみるふね"
+        "ゆめみるふね",
+        "夢幻多美 角落小夥伴 夢幻船 貓咪版(暫譯)"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/sp/sumikkogurashi/images/pic_dt_sg_202509_neko_01.webp",
@@ -3358,7 +4062,14 @@
       "number": "",
       "name_en": "Dream Tomica SP Sumikko Gurashi Yumemiru Fune Pengin?",
       "name_ja": "ドリームトミカSP すみっコぐらし ゆめみるふね ぺんぎん?",
-      "name_zh": "夢幻多美 角落小夥伴 夢幻船 企鵝(?)版(暫譯)",
+      "name_zh": "角落小夥伴 企鵝? 夢想船",
+      "parts": {
+        "work": "角落小夥伴",
+        "character": "企鵝?",
+        "variant": "夢想船",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": 2025,
       "series": "Dream Tomica SP",
       "category": [
@@ -3372,7 +4083,8 @@
         "ぺんぎん",
         "penguin?",
         "ゆめみるふね",
-        "dream ship"
+        "dream ship",
+        "夢幻多美 角落小夥伴 夢幻船 企鵝(?)版(暫譯)"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/sp/sumikkogurashi/images/pic_dt_sg_202509_penguin_01.webp",
@@ -3397,7 +4109,14 @@
       "number": "",
       "name_en": "Dream Tomica SP Sumikko Gurashi Yumemiru Fune Shirokuma",
       "name_ja": "ドリームトミカSP すみっコぐらし ゆめみるふね しろくま",
-      "name_zh": "夢幻多美 角落小夥伴 夢幻船 白熊版(暫譯)",
+      "name_zh": "角落小夥伴 白熊 夢想船",
+      "parts": {
+        "work": "角落小夥伴",
+        "character": "白熊",
+        "variant": "夢想船",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": 2025,
       "series": "Dream Tomica SP",
       "category": [
@@ -3411,7 +4130,8 @@
         "しろくま",
         "shirokuma",
         "ゆめみるふね",
-        "dream ship"
+        "dream ship",
+        "夢幻多美 角落小夥伴 夢幻船 白熊版(暫譯)"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/sp/sumikkogurashi/images/pic_dt_sg_202509_shirokuma_01.webp",
@@ -3436,7 +4156,14 @@
       "number": "",
       "name_en": "Dream Tomica SP Sumikko Gurashi Yumemiru Fune Tonkatsu",
       "name_ja": "ドリームトミカSP すみっコぐらし ゆめみるふね とんかつ",
-      "name_zh": "夢幻多美 角落小夥伴 夢幻船 炸豬排版(暫譯)",
+      "name_zh": "角落小夥伴 炸豬排 夢想船",
+      "parts": {
+        "work": "角落小夥伴",
+        "character": "炸豬排",
+        "variant": "夢想船",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": 2025,
       "series": "Dream Tomica SP",
       "category": [
@@ -3450,7 +4177,8 @@
         "とんかつ",
         "tonkatsu",
         "pork cutlet",
-        "ゆめみるふね"
+        "ゆめみるふね",
+        "夢幻多美 角落小夥伴 夢幻船 炸豬排版(暫譯)"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/sp/sumikkogurashi/images/pic_dt_sg_202509_tonkatsu_01.webp",
@@ -3476,6 +4204,13 @@
       "name_en": "Mario Kart Bowser (USJ limited)",
       "name_ja": "マリオカート クッパ",
       "name_zh": "瑪利歐賽車 庫巴",
+      "parts": {
+        "work": "瑪利歐賽車",
+        "character": "庫巴",
+        "variant": "",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2021",
       "series": "Tomica Mario Kart (USJ限定)",
       "category": [
@@ -3489,7 +4224,8 @@
         "Mario Kart",
         "瑪利歐賽車",
         "USJ",
-        "Super Nintendo World"
+        "Super Nintendo World",
+        "瑪利歐賽車 庫巴"
       ],
       "source_images": [
         "https://item.fril.jp/9737c82d1baf986dad77e90538f85446",
@@ -3515,6 +4251,13 @@
       "name_en": "Mario Kart Luigi (USJ limited)",
       "name_ja": "マリオカート ルイージ",
       "name_zh": "瑪利歐賽車 路易吉",
+      "parts": {
+        "work": "瑪利歐賽車",
+        "character": "路易吉",
+        "variant": "",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2021",
       "series": "Tomica Mario Kart (USJ限定)",
       "category": [
@@ -3528,7 +4271,8 @@
         "Mario Kart",
         "瑪利歐賽車",
         "USJ",
-        "Super Nintendo World"
+        "Super Nintendo World",
+        "瑪利歐賽車 路易吉"
       ],
       "source_images": [
         "https://store.shopping.yahoo.co.jp/media-world/65305261001.html",
@@ -3554,6 +4298,13 @@
       "name_en": "Mario Kart Mario (USJ limited)",
       "name_ja": "マリオカート マリオ",
       "name_zh": "瑪利歐賽車 瑪利歐",
+      "parts": {
+        "work": "瑪利歐賽車",
+        "character": "瑪利歐",
+        "variant": "",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2021",
       "series": "Tomica Mario Kart (USJ限定)",
       "category": [
@@ -3567,7 +4318,8 @@
         "Mario Kart",
         "瑪利歐賽車",
         "USJ",
-        "Super Nintendo World"
+        "Super Nintendo World",
+        "瑪利歐賽車 瑪利歐"
       ],
       "source_images": [
         "https://item.fril.jp/d206d61c556bc24e5bfdf7f72d493861",
@@ -3593,6 +4345,13 @@
       "name_en": "Mario Kart Peach (USJ limited)",
       "name_ja": "マリオカート ピーチ",
       "name_zh": "瑪利歐賽車 碧姬公主",
+      "parts": {
+        "work": "瑪利歐賽車",
+        "character": "碧姬公主",
+        "variant": "",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2021",
       "series": "Tomica Mario Kart (USJ限定)",
       "category": [
@@ -3606,7 +4365,8 @@
         "Mario Kart",
         "瑪利歐賽車",
         "USJ",
-        "Super Nintendo World"
+        "Super Nintendo World",
+        "瑪利歐賽車 碧姬公主"
       ],
       "source_images": [
         "https://item.fril.jp/7f8c94e788b4fbe7ad8a1029be1c6545",
@@ -3631,7 +4391,14 @@
       "number": "",
       "name_en": "Mario Kart Toad (USJ limited)",
       "name_ja": "マリオカート キノピオ",
-      "name_zh": "瑪利歐賽車 奇諾比奧(蘑菇仔)",
+      "name_zh": "瑪利歐賽車 奇諾比奧",
+      "parts": {
+        "work": "瑪利歐賽車",
+        "character": "奇諾比奧",
+        "variant": "",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2021",
       "series": "Tomica Mario Kart (USJ限定)",
       "category": [
@@ -3645,8 +4412,10 @@
         "蘑菇仔",
         "Mario Kart",
         "瑪利歐賽車",
-        "USJ"
+        "USJ",
+        "瑪利歐賽車 奇諾比奧(蘑菇仔)"
       ],
+      "moved": "蘑菇仔(別稱)",
       "source_images": [
         "https://item.fril.jp/b6dfb8ebc44b49e5dbc9cd42c43b9dd7",
         "IMG_3184.JPG"
@@ -3671,6 +4440,13 @@
       "name_en": "Mario Kart Yoshi (USJ limited)",
       "name_ja": "マリオカート ヨッシー",
       "name_zh": "瑪利歐賽車 耀西",
+      "parts": {
+        "work": "瑪利歐賽車",
+        "character": "耀西",
+        "variant": "",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2021",
       "series": "Tomica Mario Kart (USJ限定)",
       "category": [
@@ -3684,7 +4460,8 @@
         "Mario Kart",
         "瑪利歐賽車",
         "USJ",
-        "Super Nintendo World"
+        "Super Nintendo World",
+        "瑪利歐賽車 耀西"
       ],
       "source_images": [
         "https://item.fril.jp/755300874",
@@ -3709,7 +4486,14 @@
       "number": "",
       "name_en": "Vanguard Sonic",
       "name_ja": "バンガードソニック",
-      "name_zh": "Vanguard Sonic",
+      "name_zh": "爆走兄弟 Vanguard Sonic",
+      "parts": {
+        "work": "爆走兄弟",
+        "character": "",
+        "variant": "Vanguard Sonic",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2024",
       "series": "Tomica Premium unlimited x Tamiya (爆走兄弟レッツ&ゴー!! Mini 4WD)",
       "category": [
@@ -3749,7 +4533,14 @@
       "number": "",
       "name_en": "Victory Magnum",
       "name_ja": "ビクトリーマグナム",
-      "name_zh": "Victory Magnum",
+      "name_zh": "爆走兄弟 Victory Magnum",
+      "parts": {
+        "work": "爆走兄弟",
+        "character": "",
+        "variant": "Victory Magnum",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2024",
       "series": "Tomica Premium unlimited x Tamiya (爆走兄弟レッツ&ゴー!! Mini 4WD)",
       "category": [
@@ -3789,7 +4580,14 @@
       "number": "",
       "name_en": "Dream Tomica SP Disney Motors Goody Carry - Zootopia 2",
       "name_ja": "ディズニーモータース グッディキャリー ズートピア２",
-      "name_zh": "夢幻多美 SP 迪士尼汽車 好夥伴貨車 動物方城市2(非官方譯名)",
+      "name_zh": "動物方城市2 好夥伴貨車",
+      "parts": {
+        "work": "動物方城市2",
+        "character": "",
+        "variant": "好夥伴貨車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2025",
       "series": "Dream Tomica SP / Disney Motors",
       "category": [
@@ -3802,8 +4600,10 @@
         "disney motors",
         "goody carry",
         "dream tomica",
-        "truck"
+        "truck",
+        "夢幻多美 SP 迪士尼汽車 好夥伴貨車 動物方城市2(非官方譯名)"
       ],
+      "moved": "迪士尼汽車",
       "source_images": [
         "IMG_3118.JPG"
       ],
@@ -3826,7 +4626,14 @@
       "number": "",
       "name_en": "Dream Tomica SP Zootopia 2 Judy",
       "name_ja": "ドリームトミカ SP ズートピア2 ジュディ",
-      "name_zh": "夢幻多美卡 SP 動物方城市2 茱蒂",
+      "name_zh": "動物方城市2 茱蒂",
+      "parts": {
+        "work": "動物方城市2",
+        "character": "茱蒂",
+        "variant": "",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2025",
       "series": "Dream Tomica SP",
       "category": [
@@ -3838,7 +4645,8 @@
         "zootopia",
         "judy hopps",
         "disney",
-        "police"
+        "police",
+        "夢幻多美卡 SP 動物方城市2 茱蒂"
       ],
       "source_images": [
         "IMG_3107.JPG"
@@ -3863,6 +4671,13 @@
       "name_en": "Mitsubishi Fuso Aero Queen",
       "name_ja": "三菱ふそう エアロクィーン",
       "name_zh": "三菱扶桑 Aero Queen 巴士",
+      "parts": {
+        "work": "三菱扶桑",
+        "character": "",
+        "variant": "Aero Queen 巴士",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "",
       "series": "Pocket Tomica (ポケットトミカ) Vol.12",
       "category": [
@@ -3875,8 +4690,10 @@
         "fuso",
         "aero queen",
         "taito prize",
-        "yellow black"
+        "yellow black",
+        "三菱扶桑 Aero Queen 巴士"
       ],
+      "moved": "Pocket Tomica Vol.12",
       "source_images": [
         "IMG_3139"
       ],
@@ -3900,6 +4717,13 @@
       "name_en": "Isuzu Elf (Cool Delivery Service)",
       "name_ja": "いすゞ エルフ クール宅配便",
       "name_zh": "五十鈴 Elf 冷藏宅配車",
+      "parts": {
+        "work": "五十鈴",
+        "character": "",
+        "variant": "Elf 冷藏宅配車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "",
       "series": "Pocket Tomica (ポケットトミカ) Vol.12",
       "category": [
@@ -3912,8 +4736,10 @@
         "isuzu elf",
         "cool delivery",
         "クール宅配便",
-        "taito prize"
+        "taito prize",
+        "五十鈴 Elf 冷藏宅配車"
       ],
+      "moved": "Pocket Tomica Vol.12",
       "source_images": [
         "IMG_3139"
       ],
@@ -3936,7 +4762,14 @@
       "number": "",
       "name_en": "Dream Tomica Ride On R10 Pikachu & Monster Ball Car",
       "name_ja": "ドリームトミカ ライドオン R10 ピカチュウ＆モンスターボールカー",
-      "name_zh": "夢幻多美 Ride On R10 皮卡丘與精靈球車",
+      "name_zh": "寶可夢 皮卡丘 精靈球車",
+      "parts": {
+        "work": "寶可夢",
+        "character": "皮卡丘",
+        "variant": "精靈球車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "",
       "series": "ドリームトミカ ライドオン",
       "category": [
@@ -3947,8 +4780,10 @@
         "pikachu",
         "monster ball car",
         "pokemon tomica",
-        "dream tomica ride on r10"
+        "dream tomica ride on r10",
+        "夢幻多美 Ride On R10 皮卡丘與精靈球車"
       ],
+      "moved": "R10;Ride On 系列",
       "source_images": [
         "https://www.sofmap.com/ (JAN 4904810119432)",
         "https://tshop.r10s.jp/diomart/cabinet/diopic/systempic865/dio-07hpd555z1.jpg",
@@ -3974,7 +4809,14 @@
       "number": "",
       "name_en": "Dream Tomica Ghibli Collection 01 My Neighbor Totoro - Catbus (Nekobus)",
       "name_ja": "ドリームトミカ ジブリがいっぱい 01 となりのトトロ ネコバス",
-      "name_zh": "夢幻多美 吉卜力大集合 01 龍貓 貓巴士",
+      "name_zh": "龍貓 貓巴士",
+      "parts": {
+        "work": "龍貓",
+        "character": "貓巴士",
+        "variant": "",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "",
       "series": "ドリームトミカ ジブリがいっぱい",
       "category": [
@@ -3987,8 +4829,10 @@
         "catbus",
         "ghibli tomica",
         "龍貓",
-        "貓巴士"
+        "貓巴士",
+        "夢幻多美 吉卜力大集合 01 龍貓 貓巴士"
       ],
+      "moved": "吉卜力大集合編號 01",
       "source_images": [
         "https://tshop.r10s.jp/diomart/cabinet/diopic/systempic297/b0bgkjqz9mv-00.jpg",
         "IMG_3095.JPG"
@@ -4013,7 +4857,14 @@
       "number": "",
       "name_en": "Dream Tomica Ghibli Collection 02 Porco Rosso - Savoia S.21F",
       "name_ja": "ドリームトミカ ジブリがいっぱい 02 紅の豚 サボイアS.21F",
-      "name_zh": "夢幻多美 吉卜力大集合 02 紅豬 薩伏亞 S.21F",
+      "name_zh": "紅豬 薩伏亞 S.21F",
+      "parts": {
+        "work": "紅豬",
+        "character": "",
+        "variant": "薩伏亞 S.21F",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": 2022,
       "series": "ドリームトミカ ジブリがいっぱい",
       "category": [
@@ -4025,8 +4876,10 @@
         "savoia s.21f",
         "ghibli tomica",
         "紅豬",
-        "水上飛機"
+        "水上飛機",
+        "夢幻多美 吉卜力大集合 02 紅豬 薩伏亞 S.21F"
       ],
+      "moved": "吉卜力大集合編號 02",
       "source_images": [
         "https://tshop.r10s.jp/gloria-kyoto/cabinet/4904810212348.jpg",
         "IMG_3094.JPG"
@@ -4051,7 +4904,14 @@
       "number": "",
       "name_en": "Dream Tomica Ghibli Collection 03 Spirited Away - Umihara Electric Railway",
       "name_ja": "ドリームトミカ ジブリがいっぱい 03 千と千尋の神隠し 海原電鉄",
-      "name_zh": "夢幻多美 吉卜力大集合 03 神隱少女 海原電鐵",
+      "name_zh": "神隱少女 海原電鐵",
+      "parts": {
+        "work": "神隱少女",
+        "character": "",
+        "variant": "海原電鐵",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "",
       "series": "ドリームトミカ ジブリがいっぱい",
       "category": [
@@ -4063,8 +4923,10 @@
         "umihara railway",
         "ghibli tomica",
         "神隱少女",
-        "海原電鐵"
+        "海原電鐵",
+        "夢幻多美 吉卜力大集合 03 神隱少女 海原電鐵"
       ],
+      "moved": "吉卜力大集合編號 03",
       "source_images": [
         "https://tshop.r10s.jp/gloria-kyoto/cabinet/4904810189916.jpg",
         "IMG_3096.JPG"
@@ -4089,7 +4951,14 @@
       "number": "",
       "name_en": "Dream Tomica Ghibli Collection 05 Ponyo - Sosuke's Pon-Pon Boat",
       "name_ja": "ドリームトミカ ジブリがいっぱい 05 崖の上のポニョ 宗介のポンポン船",
-      "name_zh": "夢幻多美 吉卜力大集合 05 崖上的波妞 宗介的噗噗船",
+      "name_zh": "崖上的波妞 宗介 噗噗船",
+      "parts": {
+        "work": "崖上的波妞",
+        "character": "宗介",
+        "variant": "噗噗船",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": 2023,
       "series": "ドリームトミカ ジブリがいっぱい",
       "category": [
@@ -4101,8 +4970,10 @@
         "sosuke boat",
         "ghibli tomica",
         "波妞",
-        "宗介"
+        "宗介",
+        "夢幻多美 吉卜力大集合 05 崖上的波妞 宗介的噗噗船"
       ],
+      "moved": "吉卜力大集合編號 05",
       "source_images": [
         "https://tshop.r10s.jp/hobbyone/cabinet/plamodel/sonota2/4904810221722.jpg",
         "IMG_3093.JPG"
@@ -4127,7 +4998,14 @@
       "number": "",
       "name_en": "Zootopia Tomica Judy's Mini Patrol Car",
       "name_ja": "ドリームトミカSP ズートピア ジュディのミニパトカー",
-      "name_zh": "夢幻多美卡 SP 朱迪的迷你巡邏車(動物方城市)",
+      "name_zh": "動物方城市 茱蒂 迷你警車",
+      "parts": {
+        "work": "動物方城市",
+        "character": "茱蒂",
+        "variant": "迷你警車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2025",
       "series": "Dream Tomica SP",
       "category": [
@@ -4142,7 +5020,8 @@
         "Zootopia",
         "動物方城市",
         "ZPD",
-        "巡邏車"
+        "巡邏車",
+        "夢幻多美卡 SP 朱迪的迷你巡邏車(動物方城市)"
       ],
       "source_images": [
         "https://d2ev13g7cze5ka.cloudfront.net/tkt/tkt85643_0_1459220298.jpg",
@@ -4167,7 +5046,14 @@
       "number": "10",
       "name_en": "Dream Tomica Ghibli No.10 Spirited Away Kaonashi (No-Face)",
       "name_ja": "カオナシ",
-      "name_zh": "夢幻多美 吉卜力大集合 10 神隱少女 無臉男",
+      "name_zh": "神隱少女 無臉男",
+      "parts": {
+        "work": "神隱少女",
+        "character": "無臉男",
+        "variant": "",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "",
       "series": "夢幻多美 吉卜力大集合 (Dream Tomica Ghibli)",
       "category": [
@@ -4180,7 +5066,8 @@
         "無臉男",
         "神隱少女",
         "Spirited Away",
-        "吉卜力"
+        "吉卜力",
+        "夢幻多美 吉卜力大集合 10 神隱少女 無臉男"
       ],
       "source_images": [
         "IMG_3092.jpg"
@@ -4206,6 +5093,13 @@
       "name_en": "Jurassic World Tour Vehicle",
       "name_ja": "ジュラシック・ワールド ツアービークル",
       "name_zh": "侏儸紀世界 導覽車",
+      "parts": {
+        "work": "侏儸紀世界",
+        "character": "",
+        "variant": "導覽車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2018",
       "series": "Dream Tomica",
       "category": [
@@ -4216,7 +5110,8 @@
         "Jurassic World",
         "Ford Explorer",
         "Tour Vehicle",
-        "電影周邊"
+        "電影周邊",
+        "侏儸紀世界 導覽車"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/lineup/",
@@ -4241,7 +5136,14 @@
       "number": "72",
       "name_en": "Hino S'Elega JR Bus Tohoku Komachi Color",
       "name_ja": "日野セレガ ジェイアールバス東北 こまちカラー",
-      "name_zh": "日野 Selega JR巴士東北（Komachi 新幹線塗裝）",
+      "name_zh": "日野 Selega JR巴士東北(Komachi塗裝)",
+      "parts": {
+        "work": "日野",
+        "character": "",
+        "variant": "Selega JR巴士東北",
+        "item": "車",
+        "qualifier": "Komachi塗裝"
+      },
       "year": "2015",
       "series": "Tomica",
       "category": [
@@ -4253,8 +5155,10 @@
         "JR Bus Tohoku",
         "Komachi",
         "Shinkansen livery",
-        "巴士"
+        "巴士",
+        "日野 Selega JR巴士東北（Komachi 新幹線塗裝）"
       ],
+      "moved": "新幹線塗裝",
       "source_images": [
         "https://japan-figure.com/products/tomica-no-72-hino-selega-jr-bus-tohoku-komachi-color-box",
         "IMG_3172.jpg"
@@ -4279,7 +5183,14 @@
       "number": "",
       "name_en": "Tomica Town Aquarium (with Tomica)",
       "name_ja": "トミカタウン 水族館(トミカ付き)",
-      "name_zh": "Tomica Town 街中水族館場景組(附水族館運輸車)",
+      "name_zh": "TAKARA TOMY 街中水族館 場景組(附運輸車)",
+      "parts": {
+        "work": "TAKARA TOMY",
+        "character": "",
+        "variant": "街中水族館",
+        "item": "場景組",
+        "qualifier": "附運輸車"
+      },
       "year": "2024",
       "series": "Tomica Town",
       "category": [
@@ -4291,8 +5202,10 @@
         "水族館",
         "UD Trucks Quon",
         "移動水族館",
-        "まちなか水族館"
+        "まちなか水族館",
+        "Tomica Town 街中水族館場景組(附水族館運輸車)"
       ],
+      "moved": "Tomica Town、附水族館運輸車",
       "source_images": [
         "IMG_3087.jpg"
       ],
@@ -4316,7 +5229,14 @@
       "number": "",
       "name_en": "Black Saber",
       "name_ja": "ブラックセイバー",
-      "name_zh": "Black Saber",
+      "name_zh": "爆走兄弟 Black Saber",
+      "parts": {
+        "work": "爆走兄弟",
+        "character": "",
+        "variant": "Black Saber",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2024",
       "series": "Tomica Premium unlimited",
       "category": [
@@ -4326,7 +5246,8 @@
       "keywords": [
         "30周年紀念",
         "黑澤太",
-        "Tomica Premium unlimited"
+        "Tomica Premium unlimited",
+        "Black Saber"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/sp/tamiya/",
@@ -4352,7 +5273,14 @@
       "number": "60",
       "name_en": "Tomica No.60 Isuzu Elf Vehicle Transporter",
       "name_ja": "いすゞ エルフ 車両運搬車",
-      "name_zh": "多美卡 No.60 五十鈴 Elf 車輛運輸車(附黃色轎跑)",
+      "name_zh": "五十鈴 Elf 車輛運輸車",
+      "parts": {
+        "work": "五十鈴",
+        "character": "",
+        "variant": "Elf 車輛運輸車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "",
       "series": "トミカ 標準車(No.1-120)",
       "category": [
@@ -4365,8 +5293,10 @@
         "車輛運輸車",
         "拖板車",
         "No.60",
-        "yellow coupe"
+        "yellow coupe",
+        "多美卡 No.60 五十鈴 Elf 車輛運輸車(附黃色轎跑)"
       ],
+      "moved": "附黃色轎跑",
       "source_images": [
         "IMG_3175.jpg"
       ],
@@ -4389,7 +5319,14 @@
       "number": "53",
       "name_en": "Tomica No.31 Nissan Diesel Quon Mixer Car",
       "name_ja": "日産ディーゼル ビッグサム／クオン ミキサー車",
-      "name_zh": "多美卡 No.31 日產柴油 Quon 水泥預拌車",
+      "name_zh": "日產柴油 Quon 水泥攪拌車",
+      "parts": {
+        "work": "日產柴油",
+        "character": "",
+        "variant": "Quon 水泥攪拌車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "",
       "series": "トミカ 標準車(No.1-120)",
       "category": [
@@ -4402,8 +5339,10 @@
         "mixer",
         "水泥車",
         "攪拌車",
-        "No.31"
+        "No.31",
+        "多美卡 No.31 日產柴油 Quon 水泥預拌車"
       ],
+      "moved": "舊番號 No.31",
       "source_images": [
         "IMG_3168.jpg"
       ],
@@ -4426,7 +5365,14 @@
       "number": "",
       "name_en": "Disney Resort Cruiser (Undercover Mission ver.)",
       "name_ja": "ディズニー・ビークル・コレクション〈トミカ〉 ズートピア(ディズニーリゾートクルーザー アンダーカバーミッション)",
-      "name_zh": "迪士尼交通工具收藏系列 迪士尼度假區巡遊巴士(秘密行動版)",
+      "name_zh": "迪士尼度假區 巡遊巴士(秘密行動版)",
+      "parts": {
+        "work": "迪士尼度假區",
+        "character": "",
+        "variant": "巡遊巴士",
+        "item": "車",
+        "qualifier": "秘密行動版"
+      },
       "year": "2025",
       "series": "Disney Motors / Disney Resort Cruiser",
       "category": [
@@ -4437,7 +5383,8 @@
         "Disney Resort Cruiser",
         "東京迪士尼度假區限定",
         "米奇圖案",
-        "Undercover Mission"
+        "Undercover Mission",
+        "迪士尼交通工具收藏系列 迪士尼度假區巡遊巴士(秘密行動版)"
       ],
       "source_images": [
         "https://store.disney.co.jp/goods/0401130026036.html",
@@ -4463,7 +5410,14 @@
       "number": "",
       "name_en": "Tomica Garage Premium Black Standard Edition",
       "name_ja": "tomica GARAGE PREMIUM BLACK Standard Edition",
-      "name_zh": "多美卡車庫 Premium BLACK 標準版(車庫,非車輛)",
+      "name_zh": "TAKARA TOMY GARAGE PREMIUM BLACK 車庫(標準版)",
+      "parts": {
+        "work": "TAKARA TOMY",
+        "character": "",
+        "variant": "GARAGE PREMIUM BLACK",
+        "item": "車庫",
+        "qualifier": "標準版"
+      },
       "year": "2025",
       "series": "Tomica Premium",
       "category": [
@@ -4475,8 +5429,10 @@
         "PREMIUM BLACK",
         "車庫",
         "garage",
-        "展示"
+        "展示",
+        "多美卡車庫 Premium BLACK 標準版(車庫,非車輛)"
       ],
+      "moved": "多美卡車庫(非車輛)",
       "source_images": [
         "IMG_3097.JPG"
       ],
@@ -4500,7 +5456,14 @@
       "number": "82",
       "name_en": "Tomica No.82 Mazda CX-5 Police Car (Hiroshima Pref. Police)",
       "name_ja": "マツダ CX-5 パトロールカー 広島県警察",
-      "name_zh": "多美卡 No.82 馬自達 CX-5 巡邏車(広島県警察)",
+      "name_zh": "馬自達 CX-5 警車(廣島縣警)",
+      "parts": {
+        "work": "馬自達",
+        "character": "",
+        "variant": "CX-5 警車",
+        "item": "車",
+        "qualifier": "廣島縣警"
+      },
       "year": "",
       "series": "トミカ 標準車(No.1-120)",
       "category": [
@@ -4513,7 +5476,8 @@
         "広島県警察",
         "Hiroshima Police",
         "パトカー",
-        "No.82"
+        "No.82",
+        "多美卡 No.82 馬自達 CX-5 巡邏車(広島県警察)"
       ],
       "source_images": [
         "https://japan-figure.com/products/tomica-no-82-mazda-cx-5-patrol-car-box",
@@ -4539,7 +5503,14 @@
       "number": "",
       "name_en": "Mitsubishi Lancer Evolution X Taiwan Police Car",
       "name_ja": "三菱 ランサー エボリューションX 台湾ポリスカー",
-      "name_zh": "三菱 Lancer Evolution X 台灣警車(TAIWAN Police Car)",
+      "name_zh": "三菱 Lancer Evolution X 台灣警車",
+      "parts": {
+        "work": "三菱",
+        "character": "",
+        "variant": "Lancer Evolution X 台灣警車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "",
       "series": "Tomica",
       "category": [
@@ -4552,7 +5523,8 @@
         "Taiwan Police",
         "台灣警車",
         "台湾ポリスカー",
-        "限定"
+        "限定",
+        "三菱 Lancer Evolution X 台灣警車(TAIWAN Police Car)"
       ],
       "source_images": [
         "https://www.mobile01.com/topicdetail.php?f=368&t=5511582",
@@ -4578,7 +5550,14 @@
       "number": "",
       "name_en": "Minion Car \"Banana Blingz\" (USJ exclusive, unofficial name)",
       "name_ja": "ミニオンカー バナナ ブリングス(非公式譯名)",
-      "name_zh": "小小兵造型車「香蕉 Blingz」（日本環球影城限定,非官方譯名）",
+      "name_zh": "小小兵 香蕉車(Blingz)",
+      "parts": {
+        "work": "小小兵",
+        "character": "",
+        "variant": "香蕉車",
+        "item": "車",
+        "qualifier": "Blingz"
+      },
       "year": "",
       "series": "USJ Minion Car",
       "category": [
@@ -4591,8 +5570,10 @@
         "Minion Car",
         "Banana",
         "Blingz",
-        "VW Beetle造型"
+        "VW Beetle造型",
+        "小小兵造型車「香蕉 Blingz」（日本環球影城限定,非官方譯名）"
       ],
+      "moved": "日本環球影城限定",
       "source_images": [
         "IMG_3159.jpg"
       ],
@@ -4615,7 +5596,14 @@
       "number": "",
       "name_en": "Minion Car \"Banana (light blue stripe)\" (USJ exclusive, unofficial name)",
       "name_ja": "ミニオンカー バナナ 水色ストライプ（USJ限定）",
-      "name_zh": "小小兵造型車「香蕉 淺藍條紋版」（日本環球影城限定,非官方譯名）",
+      "name_zh": "小小兵 香蕉車(淺藍條紋)",
+      "parts": {
+        "work": "小小兵",
+        "character": "",
+        "variant": "香蕉車",
+        "item": "車",
+        "qualifier": "淺藍條紋"
+      },
       "year": "",
       "series": "USJ Minion Car",
       "category": [
@@ -4626,8 +5614,10 @@
         "Minions",
         "USJ",
         "Minion Car",
-        "Banana"
+        "Banana",
+        "小小兵造型車「香蕉 淺藍條紋版」（日本環球影城限定,非官方譯名）"
       ],
+      "moved": "日本環球影城限定",
       "source_images": [
         "IMG_3160.jpg"
       ],
@@ -4650,7 +5640,14 @@
       "number": "",
       "name_en": "Minion Car \"Bee-Do\" (USJ exclusive, unofficial name)",
       "name_ja": "トミカ USJ限定 ミニオンカー MINIONS(BEE-DO)",
-      "name_zh": "小小兵造型車「Bee-Do 警笛」（日本環球影城限定,非官方譯名）",
+      "name_zh": "小小兵 Bee-Do 警笛車",
+      "parts": {
+        "work": "小小兵",
+        "character": "",
+        "variant": "Bee-Do 警笛車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2017",
       "series": "USJ Minion Car",
       "category": [
@@ -4661,8 +5658,10 @@
         "Minions",
         "USJ",
         "Minion Car",
-        "Bee-Do"
+        "Bee-Do",
+        "小小兵造型車「Bee-Do 警笛」（日本環球影城限定,非官方譯名）"
       ],
+      "moved": "日本環球影城限定",
       "source_images": [
         "IMG_3162.jpg"
       ],
@@ -4685,7 +5684,14 @@
       "number": "",
       "name_en": "Flying Pikachu Project Okinawa Bus (Mitsubishi Fuso Aero Star)",
       "name_ja": "そらとぶピカチュウプロジェクト 沖縄バス 三菱ふそう エアロスター",
-      "name_zh": "飛天皮卡丘計畫 沖繩巴士 三菱扶桑 Aero Star(沖繩限定特注品)",
+      "name_zh": "三菱扶桑 Aero Star 沖繩巴士(飛天皮卡丘)",
+      "parts": {
+        "work": "三菱扶桑",
+        "character": "",
+        "variant": "Aero Star 沖繩巴士",
+        "item": "車",
+        "qualifier": "飛天皮卡丘"
+      },
       "year": "",
       "series": "特注トミカ(沖縄限定/そらとぶピカチュウプロジェクト)",
       "category": [
@@ -4699,8 +5705,10 @@
         "そらとぶピカチュウプロジェクト",
         "沖縄バス",
         "Aero Star",
-        "1/138"
+        "1/138",
+        "飛天皮卡丘計畫 沖繩巴士 三菱扶桑 Aero Star(沖繩限定特注品)"
       ],
+      "moved": "沖繩限定特注品、飛天皮卡丘計畫",
       "source_images": [
         "https://zi-l.ocnk.net/product/4108",
         "https://zi-l.ocnk.net/data/zi-l/product/20220511_8aeab6.jpg",
@@ -4726,7 +5734,14 @@
       "number": "3",
       "name_en": "Tomica No.3 Panda Transport Truck",
       "name_ja": "パンダ運搬車",
-      "name_zh": "多美卡 No.3 熊貓運輸車",
+      "name_zh": "TAKARA TOMY 熊貓運輸車",
+      "parts": {
+        "work": "TAKARA TOMY",
+        "character": "",
+        "variant": "熊貓運輸車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "",
       "series": "トミカ 標準車(No.1-120)",
       "category": [
@@ -4739,7 +5754,8 @@
         "熊猫",
         "transport truck",
         "運輸車",
-        "No.3"
+        "No.3",
+        "多美卡 No.3 熊貓運輸車"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/lineup/",
@@ -4764,7 +5780,14 @@
       "number": "",
       "name_en": "Tomica Shop Original Pig Farm Truck (Suzuki Carry)",
       "name_ja": "トミカショップオリジナル トミカ養豚場トラック",
-      "name_zh": "多美卡 養豬場卡車（暫譯）",
+      "name_zh": "鈴木 Carry 養豬場卡車",
+      "parts": {
+        "work": "鈴木",
+        "character": "",
+        "variant": "Carry 養豬場卡車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2019-03",
       "series": "トミカショップオリジナル",
       "category": [
@@ -4777,7 +5800,8 @@
         "Suzuki Carry",
         "TOMICASHOP",
         "pig",
-        "4904810134251"
+        "4904810134251",
+        "多美卡 養豬場卡車（暫譯）"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/new/1903.htm (via Wayback)",
@@ -4804,9 +5828,16 @@
       "number": "P-02",
       "name_en": "Pokémon Quest Tomica P-02 Bulbasaur",
       "name_ja": "ポケモンクエスト トミカ P-02 フシギダネ",
-      "name_zh": "寶可夢探險尋寶 妙蛙種子 方塊車",
+      "name_zh": "寶可夢 妙蛙種子 方塊車",
+      "parts": {
+        "work": "寶可夢",
+        "character": "妙蛙種子",
+        "variant": "方塊車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2018",
-      "series": "ポケモンクエスト トミカ (Pokémon Quest Tomica)",
+      "series": "寶可夢探險尋寶",
       "category": [
         "character_car",
         "pokemon"
@@ -4821,7 +5852,8 @@
         "方塊車",
         "box car",
         "P-02",
-        "JAN 4904810615194"
+        "JAN 4904810615194",
+        "寶可夢探險尋寶 妙蛙種子 方塊車"
       ],
       "source_images": [
         "https://image.sofmap.com/images/product/other/4904810615194_0.jpg",
@@ -4848,7 +5880,14 @@
       "number": "",
       "name_en": "Chunghwa Post Original Tomica 2-Car Set",
       "name_ja": "中華郵政 オリジナルトミカ 2台セット(台湾限定)",
-      "name_zh": "中華郵政 原創 TOMICA 2台組(郵件處理中心貨車+郵務廂型車)",
+      "name_zh": "中華郵政 郵件處理中心貨車與郵務廂型車組",
+      "parts": {
+        "work": "中華郵政",
+        "character": "",
+        "variant": "郵件處理中心貨車與郵務廂型車組",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "",
       "series": "台灣限定特注",
       "category": [
@@ -4862,8 +5901,10 @@
         "2台組",
         "套組",
         "郵件處理中心",
-        "郵務車"
+        "郵務車",
+        "中華郵政 原創 TOMICA 2台組(郵件處理中心貨車+郵務廂型車)"
       ],
+      "moved": "原創 TOMICA、2台組",
       "source_images": [
         "https://www.toy-people.com/?p=101067",
         "IMG_3089.jpg"
@@ -4887,7 +5928,14 @@
       "number": "20",
       "name_en": "Tomica No.20 Isuzu Erga Toei Bus",
       "name_ja": "いすゞ エルガ 都営バス",
-      "name_zh": "多美卡 No.20 五十鈴 Erga 都營巴士",
+      "name_zh": "五十鈴 Erga 都營巴士",
+      "parts": {
+        "work": "五十鈴",
+        "character": "",
+        "variant": "Erga 都營巴士",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "",
       "series": "トミカ 標準車(No.1-120)",
       "category": [
@@ -4900,7 +5948,8 @@
         "都営バス",
         "都營巴士",
         "No.20",
-        "bus"
+        "bus",
+        "多美卡 No.20 五十鈴 Erga 都營巴士"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/lineup/",
@@ -4925,7 +5974,14 @@
       "number": "",
       "name_en": "Disney Tomica (Vehicle Collection) Woody Sheriff Car",
       "name_ja": "ディズニートミカ(ビークルコレクション) ウッディ シェリフカー",
-      "name_zh": "東京迪士尼樂園 交通工具收藏 玩具總動員 胡迪的警長車",
+      "name_zh": "玩具總動員 胡迪 警長車",
+      "parts": {
+        "work": "玩具總動員",
+        "character": "胡迪",
+        "variant": "警長車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "",
       "series": "ディズニートミカ ビークルコレクション(東京ディズニーリゾート限定)",
       "category": [
@@ -4939,8 +5995,10 @@
         "Sheriff Car",
         "Toy Story",
         "Tokyo Disney Resort",
-        "Western River Railroad"
+        "Western River Railroad",
+        "東京迪士尼樂園 交通工具收藏 玩具總動員 胡迪的警長車"
       ],
+      "moved": "東京迪士尼樂園 交通工具收藏",
       "source_images": [
         "https://store.disney.co.jp/goods/0401130023288.html",
         "IMG_3104.jpg"
@@ -4964,7 +6022,14 @@
       "number": "",
       "name_en": "Dream Tomica SP Zootopia 2 Nick",
       "name_ja": "ドリームトミカ SP ズートピア2 ニック",
-      "name_zh": "夢幻多美 SP 尼克 造型車(動物方城市2)",
+      "name_zh": "動物方城市2 尼克",
+      "parts": {
+        "work": "動物方城市2",
+        "character": "尼克",
+        "variant": "",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2025-11",
       "series": "ドリームトミカ SP",
       "category": [
@@ -4976,7 +6041,8 @@
         "Zootopia 2",
         "Nick",
         "ニック",
-        "4904810099710"
+        "4904810099710",
+        "夢幻多美 SP 尼克 造型車(動物方城市2)"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/new/2511.htm",
@@ -5001,7 +6067,14 @@
       "number": "",
       "name_en": "Dream Tomica SP Finnick's Van (Zootopia 2)",
       "name_ja": "ドリームトミカ SP フィニックのバン",
-      "name_zh": "夢幻多美 SP 芬尼克的廂型車(動物方城市2)",
+      "name_zh": "動物方城市2 芬尼克 廂型車",
+      "parts": {
+        "work": "動物方城市2",
+        "character": "芬尼克",
+        "variant": "廂型車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2025-11",
       "series": "ドリームトミカ SP",
       "category": [
@@ -5013,7 +6086,8 @@
         "Zootopia 2",
         "Finnick",
         "フィニック",
-        "4904810099734"
+        "4904810099734",
+        "夢幻多美 SP 芬尼克的廂型車(動物方城市2)"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/new/2511.htm",
@@ -5038,7 +6112,14 @@
       "number": "MMC01",
       "name_en": "Dream Tomica MMC-01 I Love Gru / Mel",
       "name_ja": "ドリームトミカ MMC01 アイラブグルー/メル",
-      "name_zh": "小小兵電影特輯：我愛葛魯/梅爾",
+      "name_zh": "小小兵 梅爾 我愛格魯",
+      "parts": {
+        "work": "小小兵",
+        "character": "梅爾",
+        "variant": "我愛格魯",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "",
       "series": "Dream Tomica Minion Movie Collection",
       "category": [
@@ -5050,8 +6131,10 @@
         "Gru",
         "Mel",
         "I Love Gru",
-        "MMC01"
+        "MMC01",
+        "小小兵電影特輯：我愛葛魯/梅爾"
       ],
+      "moved": "電影特輯",
       "source_images": [
         "https://www.sofmap.com/ (JAN 4904810131441)",
         "IMG_3176.jpg"
@@ -5076,6 +6159,13 @@
       "name_en": "Yamato Transport EV Delivery Truck",
       "name_ja": "ヤマト運輸 EV集配トラック",
       "name_zh": "黑貓宅急便 EV 集配貨車",
+      "parts": {
+        "work": "黑貓宅急便",
+        "character": "",
+        "variant": "EV 集配貨車",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2025",
       "series": "トミカ 標準車(No.1-120)",
       "category": [
@@ -5091,7 +6181,8 @@
         "クロネコ",
         "EV",
         "集配トラック",
-        "1/64"
+        "1/64",
+        "黑貓宅急便 EV 集配貨車"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/lineup/",
@@ -5120,6 +6211,13 @@
       "name_en": "Shimajiro Sea Park Shuttle Bus",
       "name_ja": "しまじろう シーパーク シャトルバス",
       "name_zh": "巧虎 海洋樂園 接駁巴士",
+      "parts": {
+        "work": "巧虎",
+        "character": "巧虎",
+        "variant": "海洋樂園 接駁巴士",
+        "item": "車",
+        "qualifier": ""
+      },
       "year": "2023",
       "series": "トミカ 標準車(No.1-120)",
       "category": [
@@ -5135,7 +6233,8 @@
         "ラグナシア",
         "シャトルバス",
         "Aero Star",
-        "1/141"
+        "1/141",
+        "巧虎 海洋樂園 接駁巴士"
       ],
       "source_images": [
         "https://item-shopping.c.yimg.jp/i/l/toy-rare_4904810224563",

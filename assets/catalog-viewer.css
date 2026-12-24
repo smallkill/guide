@@ -52,6 +52,9 @@ h1 .r{color:var(--accent)} h1 .y{color:var(--accent2)}
   font-size:10px;font-weight:700;padding:2px 6px;border-radius:6px}
 .meta{padding:8px 10px}
 .nm{font-size:13px;line-height:1.35;font-weight:600}
+/* 名稱上方小字:作品・角色 */
+.nwc{font-size:11px;line-height:1.4;color:var(--dim);margin-bottom:2px;overflow-wrap:anywhere}
+.nwc b{color:var(--txt);font-weight:600}
 .nsub{font-size:11px;color:var(--dim);margin-top:3px;
   white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .yr{font-size:11px;color:var(--accent2);margin-top:4px}
@@ -105,6 +108,7 @@ header.collapsed .panel{display:none}
 .grid.pgrid{grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:14px}
 .pcard .meta{padding:12px 14px 14px}
 .pcard .nm{font-size:16px;line-height:1.35}
+.pcard .nwc{font-size:13px}
 .pcard .nja{font-size:12px;color:var(--dim);margin-top:2px}
 .pills{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
 .pill{background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:2px 9px;font-size:11px;color:var(--accent2)}
