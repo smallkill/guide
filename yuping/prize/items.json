@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-24",
- "build": "20261224220341",
+ "build": "20261224235902",
  "count": 203,
  "items": [
   {
@@ -348,7 +348,7 @@
     "qualifier": ""
    },
    "ip": "銀魂",
-   "character": "坂田銀時(坂田銀時)",
+   "character": "坂田銀時",
    "maker": "SO-ZO",
    "line": "銀魂 ミニモフぬいぐるみ(モフフサ コラボ)",
    "type": "plush",
@@ -397,7 +397,7 @@
     "qualifier": ""
    },
    "ip": "銀魂",
-   "character": "桂小太郎(桂小太郎)",
+   "character": "桂小太郎",
    "maker": "SO-ZO",
    "line": "銀魂 ミニモフぬいぐるみ(モフフサ コラボ)",
    "type": "plush",
@@ -446,7 +446,7 @@
     "qualifier": ""
    },
    "ip": "銀魂",
-   "character": "神威(神威)",
+   "character": "神威",
    "maker": "SO-ZO",
    "line": "銀魂 ミニモフぬいぐるみ(モフフサ コラボ)",
    "type": "plush",
@@ -6098,16 +6098,16 @@
    "id": "chiikawa_chiikawa_halloween_gamaguchi_pouch_2026",
    "name_ja": "ちいかわ ハロウィンがまぐちポーチ① ちいかわ",
    "name_en": "Chiikawa Halloween Gamaguchi Pouch Vol.1 Chiikawa",
-   "name_zh": "吉伊卡哇 萬聖節女僕護士 蛤口包",
+   "name_zh": "吉伊卡哇 吉伊 萬聖節女僕護士 蛤口包",
    "parts": {
     "work": "吉伊卡哇",
-    "character": "吉伊卡哇",
+    "character": "吉伊",
     "variant": "萬聖節女僕護士",
     "item": "蛤口包",
     "qualifier": ""
    },
    "ip": "吉伊卡哇(ちいかわ)",
-   "character": "ちいかわ(吉伊)",
+   "character": "吉伊",
    "maker": "不明(Parade 圖片標示;タイトー等クレーン機台展開)",
    "line": "ハロウィンがまぐちポーチ①",
    "type": "plush",
@@ -6125,7 +6125,8 @@
     "がまぐちポーチ",
     "ナース",
     "メイド",
-    "吉伊卡哇 萬聖節蛤口包(女僕護士・愛心圍裙款)"
+    "吉伊卡哇 萬聖節蛤口包(女僕護士・愛心圍裙款)",
+    "吉伊卡哇 萬聖節女僕護士 蛤口包"
    ],
    "source_images": [],
    "box_image": "chiikawa_chiikawa_halloween_gamaguchi_pouch_2026.jpg",
@@ -7142,16 +7143,16 @@
    "id": "chiikawa_aquarium_shark_chiikawa_mascot",
    "name_ja": "ちいかわ水族館 サメなちいかわマスコット",
    "name_en": "Chiikawa Aquarium Mascot",
-   "name_zh": "吉伊卡哇 水族館鯊魚 吊飾",
+   "name_zh": "吉伊卡哇 吉伊 水族館鯊魚 吊飾",
    "parts": {
     "work": "吉伊卡哇",
-    "character": "吉伊卡哇",
+    "character": "吉伊",
     "variant": "水族館鯊魚",
     "item": "吊飾",
     "qualifier": ""
    },
    "ip": "吉伊卡哇(ちいかわ)",
-   "character": "ちいかわ",
+   "character": "吉伊",
    "maker": "グレイ・パーカー・サービス(ちいかわマーケット)",
    "line": "ちいかわ水族館 サメなマスコット(全3種)",
    "type": "plush",
@@ -7166,7 +7167,8 @@
     "ちいかわ",
     "水族館",
     "マスコット",
-    "吉伊卡哇水族館 鯊魚吉伊卡哇 吊飾玩偶"
+    "吉伊卡哇水族館 鯊魚吉伊卡哇 吊飾玩偶",
+    "吉伊卡哇 水族館鯊魚 吊飾"
    ],
    "source_images": [],
    "box_image": "chiikawa_aquarium_shark_chiikawa_mascot.jpg",
@@ -7397,16 +7399,16 @@
    "id": "chiikawa_chiikawadarake_kuji_e_wan",
    "name_ja": "ちいかわ ちいかわだらけくじ E賞 全身ぬいぐるみバッジ(わ〜んッ)",
    "name_en": "Chiikawa-darake Kuji Prize E plush badge (Waan)",
-   "name_zh": "吉伊卡哇 滿滿抽獎 E賞 哭哭 徽章",
+   "name_zh": "吉伊卡哇 吉伊 滿滿抽獎 E賞 哭哭 徽章",
    "parts": {
     "work": "吉伊卡哇",
-    "character": "吉伊卡哇",
+    "character": "吉伊",
     "variant": "滿滿抽獎 E賞 哭哭",
     "item": "徽章",
     "qualifier": ""
    },
    "ip": "吉伊卡哇(ちいかわ)",
-   "character": "ちいかわ",
+   "character": "吉伊",
    "maker": "グレイ・パーカー・サービス(ちいかわマーケット)",
    "line": "ちいかわだらけくじ E賞 全身ぬいぐるみバッジ(全6種)",
    "type": "plush",
@@ -7422,7 +7424,8 @@
     "ちいかわだらけくじ",
     "E賞",
     "わ〜んッ",
-    "吉伊卡哇 吉伊卡哇だらけくじ E賞 全身布偶徽章(わ~んッ)"
+    "吉伊卡哇 吉伊卡哇だらけくじ E賞 全身布偶徽章(わ~んッ)",
+    "吉伊卡哇 滿滿抽獎 E賞 哭哭 徽章"
    ],
    "source_images": [],
    "box_image": "chiikawa_chiikawadarake_kuji_e_wan.jpg",
@@ -7482,16 +7485,16 @@
    "id": "chiikawa_toubatsu_mascot_chiikawa",
    "name_ja": "ちいかわ 討伐マスコット ちいかわ",
    "name_en": "Chiikawa Subjugation Mascot",
-   "name_zh": "吉伊卡哇 討伐螺旋槳 吊飾",
+   "name_zh": "吉伊卡哇 吉伊 討伐螺旋槳 吊飾",
    "parts": {
     "work": "吉伊卡哇",
-    "character": "吉伊卡哇",
+    "character": "吉伊",
     "variant": "討伐螺旋槳",
     "item": "吊飾",
     "qualifier": ""
    },
    "ip": "吉伊卡哇(ちいかわ)",
-   "character": "ちいかわ",
+   "character": "吉伊",
    "maker": "パレード(Parade)",
    "line": "討伐マスコット(全3種)",
    "type": "plush",
@@ -7506,7 +7509,8 @@
     "ちいかわ",
     "討伐",
     "プロペラ",
-    "吉伊卡哇 討伐吊飾玩偶(頭頂螺旋槳) 吉伊卡哇"
+    "吉伊卡哇 討伐吊飾玩偶(頭頂螺旋槳) 吉伊卡哇",
+    "吉伊卡哇 討伐螺旋槳 吊飾"
    ],
    "source_images": [],
    "box_image": "chiikawa_toubatsu_mascot_chiikawa.jpg",
@@ -7608,16 +7612,16 @@
    "id": "chiikawa_chiikawa_hula_mascot_2026",
    "name_ja": "映画ちいかわ マスコット(ちいかわ)",
    "name_en": "Chiikawa Movie Hula Mascot (Chiikawa)",
-   "name_zh": "吉伊卡哇 人魚島草裙舞 吊飾",
+   "name_zh": "吉伊卡哇 吉伊 人魚島草裙舞 吊飾",
    "parts": {
     "work": "吉伊卡哇",
-    "character": "吉伊卡哇",
+    "character": "吉伊",
     "variant": "人魚島草裙舞",
     "item": "吊飾",
     "qualifier": ""
    },
    "ip": "吉伊卡哇(ちいかわ)",
-   "character": "吉伊卡哇(ちいかわ)",
+   "character": "吉伊",
    "maker": "グレイ・パーカー・サービス(ちいかわマーケット)",
    "line": "映画ちいかわ 人魚の島のひみつ(2026) マスコット",
    "type": "plush",
@@ -7631,7 +7635,8 @@
     "映画ちいかわ",
     "マスコット",
     "草裙舞",
-    "吉伊卡哇 吉伊卡哇 草裙舞造型吊飾(電影 人魚之島的祕密)"
+    "吉伊卡哇 吉伊卡哇 草裙舞造型吊飾(電影 人魚之島的祕密)",
+    "吉伊卡哇 人魚島草裙舞 吊飾"
    ],
    "moved": "電影",
    "source_images": [],
@@ -7858,16 +7863,16 @@
    "id": "chiikawa_n178_4571609371281",
    "name_ja": "ちいかわ おしりなぬいぐるみ（ちいかわ）",
    "name_en": "Chiikawa sitting mini plush (unidentified)",
-   "name_zh": "吉伊卡哇 屁屁 娃娃",
+   "name_zh": "吉伊卡哇 吉伊 屁屁 娃娃",
    "parts": {
     "work": "吉伊卡哇",
-    "character": "吉伊卡哇",
+    "character": "吉伊",
     "variant": "屁屁",
     "item": "娃娃",
     "qualifier": ""
    },
    "ip": "吉伊卡哇(ちいかわ)",
-   "character": "吉伊卡哇(ちいかわ)",
+   "character": "吉伊",
    "maker": "ちいかわマーケット",
    "line": "おしりなぬいぐるみ（全3種）",
    "type": "plush",
@@ -7879,7 +7884,8 @@
     "ちいかわ",
     "おすわり",
     "ぬいぐるみ",
-    "吉伊卡哇 屁屁娃娃(吉伊卡哇)"
+    "吉伊卡哇 屁屁娃娃(吉伊卡哇)",
+    "吉伊卡哇 屁屁 娃娃"
    ],
    "source_images": [
     "https://chiikawamarket.jp/products/4571609371281"
@@ -8027,16 +8033,16 @@
    "id": "chiikawa_nesoberi_mascot_kabutomushi_parade_2025",
    "name_ja": "ちいかわ ねそべりマスコット(カブトムシ)",
    "name_en": "Chiikawa brown/white mascot (unidentified)",
-   "name_zh": "吉伊卡哇 小甲蟲趴姿 吊飾",
+   "name_zh": "吉伊卡哇 小甲蟲 趴姿 吊飾",
    "parts": {
     "work": "吉伊卡哇",
-    "character": "吉伊卡哇",
-    "variant": "小甲蟲趴姿",
+    "character": "小甲蟲",
+    "variant": "趴姿",
     "item": "吊飾",
     "qualifier": ""
    },
    "ip": "吉伊卡哇(ちいかわ)",
-   "character": "ちいかわ(カブトムシ/ちいかぶ)",
+   "character": "小甲蟲",
    "maker": "パレード(Parade)",
    "line": "ちいかわ ねそべりマスコット(全6種)",
    "type": "plush",
@@ -8047,7 +8053,8 @@
    "keywords": [
     "ちいかわ",
     "マスコット",
-    "吉伊卡哇 趴趴吊飾(小甲蟲 ちいかぶ)"
+    "吉伊卡哇 趴趴吊飾(小甲蟲 ちいかぶ)",
+    "吉伊卡哇 小甲蟲趴姿 吊飾"
    ],
    "source_images": [
     "https://www.parade-inc.net/products/pe250702"
@@ -8149,16 +8156,16 @@
    "id": "chiikawa_n185_4571609371182",
    "name_ja": "ちいかわ デスクトップから見守るひっかけぬいぐるみ（むちゃうマンとちいかわ）",
    "name_en": "Chiikawa hero-style mascot (unidentified)",
-   "name_zh": "吉伊卡哇 吉伊卡哇&超好超人 桌面守護 娃娃",
+   "name_zh": "吉伊卡哇 吉伊&超好超人 桌面守護 娃娃",
    "parts": {
     "work": "吉伊卡哇",
-    "character": "吉伊卡哇&超好超人",
+    "character": "吉伊&超好超人",
     "variant": "桌面守護",
     "item": "娃娃",
     "qualifier": ""
    },
    "ip": "吉伊卡哇(ちいかわ)",
-   "character": "吉伊卡哇&超好超人",
+   "character": "吉伊&超好超人",
    "maker": "ちいかわマーケット",
    "line": "デスクトップから見守るひっかけぬいぐるみ（全9種）",
    "type": "plush",
@@ -8173,7 +8180,8 @@
     "マスコット",
     "吉伊卡哇 桌面守護掛勾娃娃(暴走英雄與吉伊卡哇)",
     "吉伊卡哇",
-    "むちゃうマン"
+    "むちゃうマン",
+    "吉伊卡哇 吉伊卡哇&超好超人 桌面守護 娃娃"
    ],
    "source_images": [
     "https://chiikawamarket.jp/products/4571609371182"
@@ -8274,16 +8282,16 @@
    "id": "chiikawa_oimona_nuigurumi_kawagoe_2026",
    "name_ja": "ちいかわ おいもなぬいぐるみ(川越店)",
    "name_en": "Chiikawa Sweet Potato Plush (Kawagoe store)",
-   "name_zh": "吉伊卡哇 烤地瓜 娃娃(川越店限定)",
+   "name_zh": "吉伊卡哇 吉伊 烤地瓜 娃娃(川越店限定)",
    "parts": {
     "work": "吉伊卡哇",
-    "character": "吉伊卡哇",
+    "character": "吉伊",
     "variant": "烤地瓜",
     "item": "娃娃",
     "qualifier": "川越店限定"
    },
    "ip": "吉伊卡哇(ちいかわ)",
-   "character": "吉伊卡哇(ちいかわ)",
+   "character": "吉伊",
    "maker": "ちいかわもぐもぐ本舗(ナガノ)",
    "line": "おいもなぬいぐるみ(川越店)",
    "type": "plush",
@@ -8299,7 +8307,8 @@
     "川越",
     "もぐもぐ本舗",
     "ぬいぐるみ",
-    "吉伊卡哇 烤地瓜造型玩偶(川越店限定)"
+    "吉伊卡哇 烤地瓜造型玩偶(川越店限定)",
+    "吉伊卡哇 烤地瓜 娃娃(川越店限定)"
    ],
    "source_images": [],
    "box_image": "chiikawa_oimona_nuigurumi_kawagoe_2026.jpg",
@@ -8618,16 +8627,16 @@
    "id": "chiikawa_movie_mimi_nobichatta_chiikawa_mascot_2026",
    "name_ja": "映画ちいかわ 耳伸びちゃった ちいかわマスコット",
    "name_en": "Chiikawa Movie Mascot (Stretched Ears Chiikawa)",
-   "name_zh": "吉伊卡哇 人魚島耳朵伸長 吊飾",
+   "name_zh": "吉伊卡哇 吉伊 人魚島耳朵伸長 吊飾",
    "parts": {
     "work": "吉伊卡哇",
-    "character": "吉伊卡哇",
+    "character": "吉伊",
     "variant": "人魚島耳朵伸長",
     "item": "吊飾",
     "qualifier": ""
    },
    "ip": "吉伊卡哇(ちいかわ)",
-   "character": "吉伊卡哇(ちいかわ)",
+   "character": "吉伊",
    "maker": "グレイ・パーカー・サービス(ちいかわマーケット)",
    "line": "映画ちいかわ 人魚の島のひみつ(2026) マスコット",
    "type": "plush",
@@ -8640,7 +8649,8 @@
     "耳伸びちゃった",
     "映画ちいかわ",
     "マスコット",
-    "吉伊卡哇 電影 耳朵伸長了的吉伊卡哇吊飾"
+    "吉伊卡哇 電影 耳朵伸長了的吉伊卡哇吊飾",
+    "吉伊卡哇 人魚島耳朵伸長 吊飾"
    ],
    "moved": "電影",
    "source_images": [

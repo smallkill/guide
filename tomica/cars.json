@@ -2877,10 +2877,10 @@
       "number": "",
       "name_en": "Dream Tomica SP Chiikawa",
       "name_ja": "ドリームトミカSP ちいかわ",
-      "name_zh": "吉伊卡哇",
+      "name_zh": "吉伊卡哇 吉伊",
       "parts": {
         "work": "吉伊卡哇",
-        "character": "吉伊卡哇",
+        "character": "吉伊",
         "variant": "",
         "item": "車",
         "qualifier": ""
@@ -2896,7 +2896,8 @@
         "Chiikawa",
         "ちいかわ",
         "pink roof",
-        "夢幻多美 吉伊卡哇 本體版"
+        "夢幻多美 吉伊卡哇 本體版",
+        "吉伊卡哇"
       ],
       "source_images": [
         "https://www.takaratomy.co.jp/products/tomica/sp/chiikawa/images/pic_chiikawa_01.png",
@@ -6256,5 +6257,5 @@
       "has_official": true
     }
   ],
-  "build": 1797738893
+  "build": 1798127942
 }
