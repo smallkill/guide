@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-24",
- "build": "20261224215102",
- "count": 202,
+ "build": "20261224215700",
+ "count": 203,
  "items": [
   {
    "id": "gintama_justaway_mechamofugutto_132014_1",
@@ -4456,7 +4456,7 @@
     "raw/P_20260919_213716.jpg"
    ],
    "confidence": "high",
-   "notes": "SEGA 官方頁(時光機存檔)D105604:2023-05-26 起登場,全3種,約5.5×4.5cm。同照片中另有一顆無盒的阿席莉帕午睡貓(款式待確認)",
+   "notes": "SEGA 官方頁(時光機存檔)D105604:2023-05-26 起登場,全3種,約5.5×4.5cm。同照片中無盒的阿席莉帕為 N206",
    "code": "N122"
   },
   {
@@ -7309,6 +7309,42 @@
    "confidence": "high",
    "notes": "白色毛絨雪人皮卡丘,戴バニプッチ飾片針織帽、圍黃色格紋圍巾。JAN 4521329400587,發售 2025-11-27,¥2,310,10×8×17cm。",
    "code": "N205"
+  },
+  {
+   "id": "goldenkamuy_asirpa_ohiruneko-mini-vol1_213716",
+   "name_ja": "TVアニメ「ゴールデンカムイ」おひるねこ モアプラスミニフィギュアVol.1 \"アシㇼパ\"",
+   "name_en": "Golden Kamuy Ohiruneko More Plus Mini Figure Vol.1 - Asirpa",
+   "name_zh": "黃金神威 午睡貓迷你公仔 Vol.1 阿席莉帕",
+   "ip": "黃金神威(ゴールデンカムイ)",
+   "character": "阿席莉帕(アシㇼパ)",
+   "maker": "SEGA",
+   "line": "おひるねこ",
+   "type": "figure",
+   "year": "2024",
+   "category": [
+    "動畫",
+    "吉祥物",
+    "公仔"
+   ],
+   "keywords": [
+    "golden kamuy",
+    "asirpa",
+    "アシリパ",
+    "ohiruneko",
+    "sega prize"
+   ],
+   "source_images": [
+    "https://web.archive.org/web/20240603172049/https://segaplaza.jp/prize/D121532/"
+   ],
+   "box_image": "goldenkamuy_asirpa_ohiruneko_vol1.jpg",
+   "main_image": "box/goldenkamuy_asirpa_ohiruneko_vol1.jpg",
+   "photos": [
+    "box/goldenkamuy_asirpa_ohiruneko_vol1.jpg",
+    "raw/P_20260919_213716.jpg"
+   ],
+   "confidence": "high",
+   "notes": "無盒。張嘴流口水的表情對應 Vol.1(Vol.1.5 為閉嘴)。SEGA 官方頁(時光機存檔)D121532:2024-01-12 起再登場,全3種,約5×5cm;無盒無法分辨是初版或再登場版",
+   "code": "N206"
   }
  ]
 }
