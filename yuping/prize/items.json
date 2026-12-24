@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20",
- "build": "20261220120314",
- "count": 201,
+ "updated": "2026-12-24",
+ "build": "20261224214128",
+ "count": 202,
  "items": [
   {
    "id": "gintama_justaway_mechamofugutto_132014_1",
@@ -7267,6 +7267,44 @@
    "confidence": "medium",
    "notes": "官方圖取自 LINEギフト「マスコット レインボー」(mall.line.me/sb/emojinokoshop/8441011),與實拍吐彩虹款一致。 吊卡頂端字樣模糊,疑為「えもじの子(仮)」。Walker+ 報導第一彈 1,540 日圓マスコット含「レインボー」,店內陳列照中吐彩虹的款式與此相同,但未取得單品官方圖。 角色=LINE 預設絵文字角色「えもじの子(仮)」,LINE FRIENDS 2026 年起推出ぬいぐるみマスコット(1,540円,110x55x95mm 級小吊飾)。來源:walkerplus.com/article/1442863/、mall.line.me/sb/emojinokoshop/8441013。LINE FRIENDS SQUARE 商品頁(linefriendssquare.jp/products/100036190、100036191)被 429 限流,官方單品圖需 Derek 截圖。",
    "code": "N204"
+  },
+  {
+   "id": "pokemon_pikachu_yukidaruma_plush",
+   "name_ja": "ぬいぐるみ ピカチュウゆきだるま",
+   "name_en": "Pokémon Center Plush Pikachu Snowman",
+   "name_zh": "寶可夢 皮卡丘雪人 毛絨娃娃",
+   "ip": "寶可夢(ポケットモンスター)",
+   "character": "皮卡丘(ピカチュウ)",
+   "maker": "ポケモンセンター(株式会社ポケモン)",
+   "line": "ゆきだるま(冬季雪人系列)ぬいぐるみ",
+   "type": "plush",
+   "year": "2025",
+   "category": [
+    "寶可夢",
+    "絨毛娃娃",
+    "寶可夢中心",
+    "冬季"
+   ],
+   "keywords": [
+    "寶可夢",
+    "ポケモンセンター",
+    "ゆきだるま",
+    "雪人",
+    "ピカチュウ",
+    "皮卡丘",
+    "ぬいぐるみ"
+   ],
+   "source_images": [
+    "https://www.pokemoncenter-online.com/4521329400587.html"
+   ],
+   "box_image": "pokemon_pikachu_yukidaruma_plush.jpg",
+   "main_image": "box/pokemon_pikachu_yukidaruma_plush.jpg",
+   "photos": [
+    "box/pokemon_pikachu_yukidaruma_plush.jpg"
+   ],
+   "confidence": "high",
+   "notes": "白色毛絨雪人皮卡丘,戴バニプッチ飾片針織帽、圍黃色格紋圍巾。JAN 4521329400587,發售 2025-11-27,¥2,310,10×8×17cm。",
+   "code": "N205"
   }
  ]
 }
