@@ -1,6 +1,586 @@
 {
- "count": 0,
- "updated": "2026-12-18",
- "build": "20261218185437",
- "items": []
+ "count": 12,
+ "updated": "2026-12-25",
+ "build": "20261225001505",
+ "items": [
+  {
+   "id": "pokemonstore_kr_ditto_day_flustered",
+   "name_ja": "포켓몬 스토어 「말랑말랑 메타몽의 하루」 랜덤 봉제인형 컬렉션",
+   "name_en": "Ditto’s Day random plush (flustered face), Pokémon Store Korea",
+   "name_zh": "寶可夢 百變怪 慌張臉 娃娃",
+   "parts": {
+    "work": "寶可夢",
+    "character": "百變怪",
+    "variant": "慌張臉",
+    "item": "娃娃",
+    "qualifier": ""
+   },
+   "ip": "寶可夢(ポケットモンスター)",
+   "character": "百變怪",
+   "maker": "포켓몬스토어(Pokémon Korea)",
+   "line": "말랑말랑 메타몽의 하루",
+   "type": "plush",
+   "year": "2025",
+   "category": [
+    "寶可夢",
+    "絨毛娃娃",
+    "百變怪"
+   ],
+   "keywords": [
+    "랜덤 봉제인형 컬렉션",
+    "百變怪",
+    "메타몽",
+    "メタモン",
+    "韓國",
+    "韓國寶可夢商店",
+    "포켓몬스토어",
+    "말랑말랑 메타몽의 하루"
+   ],
+   "source_images": [
+    "https://shopby-images.cdn-nhncommerce.com/Mall-No-h6Ss/20251216/100859.754180189/251205%20%ED%8F%AC%EC%BC%93%EB%AA%AC%EC%BD%94%EB%A6%AC%EC%95%8405435.jpg"
+   ],
+   "box_image": "pokemonstore_kr_ditto_day_flustered.jpg",
+   "main_image": "box/pokemonstore_kr_ditto_day_flustered.jpg",
+   "photos": [
+    "box/pokemonstore_kr_ditto_day_flustered.jpg",
+    "raw/P_20261219_172756_1.jpg"
+   ],
+   "confidence": "high",
+   "notes": "韓國寶可夢商店販售,2025 年「말랑말랑 메타몽의 하루」系列。屬隨機款(全 9 種),官方沒有各款個別名稱,名稱依外觀而取。",
+   "code": "N207"
+  },
+  {
+   "id": "pokemonstore_kr_ditto_day_surprised",
+   "name_ja": "포켓몬 스토어 「말랑말랑 메타몽의 하루」 랜덤 봉제인형 컬렉션",
+   "name_en": "Ditto’s Day random plush (surprised face), Pokémon Store Korea",
+   "name_zh": "寶可夢 百變怪 驚訝臉 娃娃",
+   "parts": {
+    "work": "寶可夢",
+    "character": "百變怪",
+    "variant": "驚訝臉",
+    "item": "娃娃",
+    "qualifier": ""
+   },
+   "ip": "寶可夢(ポケットモンスター)",
+   "character": "百變怪",
+   "maker": "포켓몬스토어(Pokémon Korea)",
+   "line": "말랑말랑 메타몽의 하루",
+   "type": "plush",
+   "year": "2025",
+   "category": [
+    "寶可夢",
+    "絨毛娃娃",
+    "百變怪"
+   ],
+   "keywords": [
+    "랜덤 봉제인형 컬렉션",
+    "百變怪",
+    "메타몽",
+    "メタモン",
+    "韓國",
+    "韓國寶可夢商店",
+    "포켓몬스토어",
+    "말랑말랑 메타몽의 하루"
+   ],
+   "source_images": [
+    "https://shopby-images.cdn-nhncommerce.com/Mall-No-h6Ss/20251216/100845.95120784/251205%20%ED%8F%AC%EC%BC%93%EB%AA%AC%EC%BD%94%EB%A6%AC%EC%95%8405445.jpg",
+    "https://shopby-images.cdn-nhncommerce.com/Mall-No-h6Ss/20251216/100848.101818595/251205%20%ED%8F%AC%EC%BC%93%EB%AA%AC%EC%BD%94%EB%A6%AC%EC%95%8405447.jpg"
+   ],
+   "box_image": "pokemonstore_kr_ditto_day_surprised.jpg",
+   "main_image": "box/pokemonstore_kr_ditto_day_surprised.jpg",
+   "photos": [
+    "box/pokemonstore_kr_ditto_day_surprised.jpg",
+    "raw/P_20261219_172756_2.jpg"
+   ],
+   "confidence": "high",
+   "notes": "韓國寶可夢商店販售,2025 年「말랑말랑 메타몽의 하루」系列。屬隨機款(全 9 種),官方沒有各款個別名稱,名稱依外觀而取。頭上的黃色裝飾是本體的一部分,雙手可動。",
+   "code": "N208"
+  },
+  {
+   "id": "pokemonstore_kr_ditto_day_cheek_hands",
+   "name_ja": "포켓몬 스토어 「말랑말랑 메타몽의 하루」 랜덤 봉제인형 컬렉션",
+   "name_en": "Ditto’s Day random plush (hands on cheeks), Pokémon Store Korea",
+   "name_zh": "寶可夢 百變怪 捧臉 娃娃",
+   "parts": {
+    "work": "寶可夢",
+    "character": "百變怪",
+    "variant": "捧臉",
+    "item": "娃娃",
+    "qualifier": ""
+   },
+   "ip": "寶可夢(ポケットモンスター)",
+   "character": "百變怪",
+   "maker": "포켓몬스토어(Pokémon Korea)",
+   "line": "말랑말랑 메타몽의 하루",
+   "type": "plush",
+   "year": "2025",
+   "category": [
+    "寶可夢",
+    "絨毛娃娃",
+    "百變怪"
+   ],
+   "keywords": [
+    "랜덤 봉제인형 컬렉션",
+    "百變怪",
+    "메타몽",
+    "メタモン",
+    "韓國",
+    "韓國寶可夢商店",
+    "포켓몬스토어",
+    "말랑말랑 메타몽의 하루"
+   ],
+   "source_images": [
+    "https://shopby-images.cdn-nhncommerce.com/Mall-No-h6Ss/20251216/100816.523265624/251205%20%ED%8F%AC%EC%BC%93%EB%AA%AC%EC%BD%94%EB%A6%AC%EC%95%8405441.jpg",
+    "https://shopby-images.cdn-nhncommerce.com/Mall-No-h6Ss/20251216/100819.7037348/251205%20%ED%8F%AC%EC%BC%93%EB%AA%AC%EC%BD%94%EB%A6%AC%EC%95%8405442.jpg"
+   ],
+   "box_image": "pokemonstore_kr_ditto_day_cheek_hands.jpg",
+   "main_image": "box/pokemonstore_kr_ditto_day_cheek_hands.jpg",
+   "photos": [
+    "box/pokemonstore_kr_ditto_day_cheek_hands.jpg",
+    "raw/P_20261219_172756_3.jpg"
+   ],
+   "confidence": "high",
+   "notes": "韓國寶可夢商店販售,2025 年「말랑말랑 메타몽의 하루」系列。屬隨機款(全 9 種),官方沒有各款個別名稱,名稱依外觀而取。雙手可動,放下時會露出腮紅。",
+   "code": "N209"
+  },
+  {
+   "id": "pokemonstore_kr_ditto_transforming_pikachu_pair",
+   "name_ja": "포켓몬 스토어 「말랑말랑 메타몽의 하루」 봉제인형 (메타몽은 변신중!)",
+   "name_en": "Plush pair “Ditto is transforming!” (Pikachu & Ditto), Pokémon Store Korea",
+   "name_zh": "寶可夢 皮卡丘&百變怪 變身中 娃娃",
+   "parts": {
+    "work": "寶可夢",
+    "character": "皮卡丘&百變怪",
+    "variant": "變身中",
+    "item": "娃娃",
+    "qualifier": ""
+   },
+   "ip": "寶可夢(ポケットモンスター)",
+   "character": "皮卡丘&百變怪",
+   "maker": "포켓몬스토어(Pokémon Korea)",
+   "line": "말랑말랑 메타몽의 하루",
+   "type": "plush",
+   "year": "2025",
+   "category": [
+    "寶可夢",
+    "絨毛娃娃",
+    "百變怪",
+    "皮卡丘"
+   ],
+   "keywords": [
+    "皮卡丘",
+    "피카츄",
+    "ピカチュウ",
+    "메타몽은 변신중",
+    "百變怪",
+    "메타몽",
+    "メタモン",
+    "韓國",
+    "韓國寶可夢商店",
+    "포켓몬스토어",
+    "말랑말랑 메타몽의 하루"
+   ],
+   "source_images": [
+    "https://paypayfleamarket.yahoo.co.jp/item/z549359538",
+    "https://www.instagram.com/p/DSLzrfjEyAe/",
+    "https://kream.co.kr/products/752874"
+   ],
+   "box_image": "pokemonstore_kr_ditto_transforming_pikachu_pair.jpg",
+   "main_image": "box/pokemonstore_kr_ditto_transforming_pikachu_pair.jpg",
+   "photos": [
+    "box/pokemonstore_kr_ditto_transforming_pikachu_pair.jpg",
+    "raw/P_20261219_172756_4.jpg"
+   ],
+   "confidence": "high",
+   "notes": "韓國寶可夢商店販售,2025 年「말랑말랑 메타몽의 하루」系列。百變怪變身成皮卡丘,和皮卡丘的手相連(以伸縮繩連接),兩隻算一件。",
+   "code": "N210"
+  },
+  {
+   "id": "pokemonstore_kr_ditto_day_heart",
+   "name_ja": "포켓몬 스토어 「말랑말랑 메타몽의 하루」 랜덤 봉제인형 컬렉션",
+   "name_en": "Ditto’s Day random plush (heart), Pokémon Store Korea",
+   "name_zh": "寶可夢 百變怪 愛心 娃娃",
+   "parts": {
+    "work": "寶可夢",
+    "character": "百變怪",
+    "variant": "愛心",
+    "item": "娃娃",
+    "qualifier": ""
+   },
+   "ip": "寶可夢(ポケットモンスター)",
+   "character": "百變怪",
+   "maker": "포켓몬스토어(Pokémon Korea)",
+   "line": "말랑말랑 메타몽의 하루",
+   "type": "plush",
+   "year": "2025",
+   "category": [
+    "寶可夢",
+    "絨毛娃娃",
+    "百變怪"
+   ],
+   "keywords": [
+    "랜덤 봉제인형 컬렉션",
+    "百變怪",
+    "메타몽",
+    "メタモン",
+    "韓國",
+    "韓國寶可夢商店",
+    "포켓몬스토어",
+    "말랑말랑 메타몽의 하루"
+   ],
+   "source_images": [
+    "https://shopby-images.cdn-nhncommerce.com/Mall-No-h6Ss/20251216/100747.72456438/251205%20%ED%8F%AC%EC%BC%93%EB%AA%AC%EC%BD%94%EB%A6%AC%EC%95%8405424.jpg",
+    "https://shopby-images.cdn-nhncommerce.com/Mall-No-h6Ss/20251216/100748.446869711/251205%20%ED%8F%AC%EC%BC%93%EB%AA%AC%EC%BD%94%EB%A6%AC%EC%95%8405426.jpg"
+   ],
+   "box_image": "pokemonstore_kr_ditto_day_heart.jpg",
+   "main_image": "box/pokemonstore_kr_ditto_day_heart.jpg",
+   "photos": [
+    "box/pokemonstore_kr_ditto_day_heart.jpg",
+    "raw/P_20261219_172756_5.jpg"
+   ],
+   "confidence": "high",
+   "notes": "韓國寶可夢商店販售,2025 年「말랑말랑 메타몽의 하루」系列。屬隨機款(全 9 種),官方沒有各款個別名稱,名稱依外觀而取。小百變怪和紅色愛心以伸縮繩相連,是同一件。",
+   "code": "N212"
+  },
+  {
+   "id": "pokemon_ditto_snorlax_henshin_plush",
+   "name_ja": "ぬいぐるみ へんしん!メタモン カビゴン",
+   "name_en": "Transform! Ditto as Snorlax plush",
+   "name_zh": "寶可夢 百變怪 變身卡比獸 娃娃",
+   "parts": {
+    "work": "寶可夢",
+    "character": "百變怪",
+    "variant": "變身卡比獸",
+    "item": "娃娃",
+    "qualifier": ""
+   },
+   "ip": "寶可夢(ポケットモンスター)",
+   "character": "メタモン(百變怪)變身カビゴン",
+   "maker": "ポケモンセンター(株式会社ポケモン)",
+   "line": "へんしん!メタモン",
+   "type": "plush",
+   "year": "2017",
+   "category": [
+    "寶可夢",
+    "絨毛娃娃",
+    "寶可夢中心",
+    "百變怪"
+   ],
+   "keywords": [
+    "メタモン",
+    "百變怪",
+    "カビゴン",
+    "卡比獸",
+    "へんしん",
+    "百變怪變身卡比獸",
+    "Snorlax",
+    "Ditto"
+   ],
+   "source_images": [
+    "https://m.media-amazon.com/images/I/91NryShS5PL.jpg",
+    "https://store.shopping.yahoo.co.jp/suruga-ya/646078998001.html",
+    "https://jubilove.com/entry/metamon-goods"
+   ],
+   "box_image": "pokemon_ditto_snorlax_henshin_plush.jpg",
+   "main_image": "box/pokemon_ditto_snorlax_henshin_plush.jpg",
+   "photos": [
+    "box/pokemon_ditto_snorlax_henshin_plush.jpg",
+    "raw/P_20261221_163435_1.jpg"
+   ],
+   "confidence": "medium",
+   "notes": "寶可夢中心「へんしん!メタモン」系列,2017 年 3 月發售。吊牌有英文版權標示,可能是海外版。年份為原始發售年,可能是再版。",
+   "code": "N213"
+  },
+  {
+   "id": "pokemon_ditto_raichu_henshin_plush",
+   "name_ja": "ぬいぐるみ へんしん!メタモン ライチュウ",
+   "name_en": "Transform! Ditto as Raichu plush",
+   "name_zh": "寶可夢 百變怪 變身雷丘 娃娃",
+   "parts": {
+    "work": "寶可夢",
+    "character": "百變怪",
+    "variant": "變身雷丘",
+    "item": "娃娃",
+    "qualifier": ""
+   },
+   "ip": "寶可夢(ポケットモンスター)",
+   "character": "メタモン(百變怪)變身ライチュウ",
+   "maker": "ポケモンセンター(株式会社ポケモン)",
+   "line": "へんしん!メタモン",
+   "type": "plush",
+   "year": "2016",
+   "category": [
+    "寶可夢",
+    "絨毛娃娃",
+    "寶可夢中心",
+    "百變怪"
+   ],
+   "keywords": [
+    "メタモン",
+    "百變怪",
+    "ライチュウ",
+    "雷丘",
+    "へんしん",
+    "百變怪變身雷丘",
+    "Raichu",
+    "Ditto"
+   ],
+   "source_images": [
+    "https://m.media-amazon.com/images/I/81YVCzyfzkL.jpg",
+    "https://www.amazon.co.jp/dp/B01JICGLVC",
+    "https://web.archive.org/web/20160808140155/http://www.pokemon.jp/info/pokecen/detail/20160805_13902.html"
+   ],
+   "box_image": "pokemon_ditto_raichu_henshin_plush.jpg",
+   "main_image": "box/pokemon_ditto_raichu_henshin_plush.jpg",
+   "photos": [
+    "box/pokemon_ditto_raichu_henshin_plush.jpg",
+    "raw/P_20261221_163435_2.jpg"
+   ],
+   "confidence": "medium",
+   "notes": "寶可夢中心「へんしん!メタモン」系列,2016 年 8 月發售。年份為原始發售年,可能是再版。",
+   "code": "N214"
+  },
+  {
+   "id": "pokemon_ditto_pichu_henshin_plush",
+   "name_ja": "ぬいぐるみ へんしん!メタモン ピチュー",
+   "name_en": "Transform! Ditto as Pichu plush",
+   "name_zh": "寶可夢 百變怪 變身皮丘 娃娃",
+   "parts": {
+    "work": "寶可夢",
+    "character": "百變怪",
+    "variant": "變身皮丘",
+    "item": "娃娃",
+    "qualifier": ""
+   },
+   "ip": "寶可夢(ポケットモンスター)",
+   "character": "メタモン(百變怪)變身ピチュー",
+   "maker": "ポケモンセンター(株式会社ポケモン)",
+   "line": "へんしん!メタモン",
+   "type": "plush",
+   "year": "2016",
+   "category": [
+    "寶可夢",
+    "絨毛娃娃",
+    "寶可夢中心",
+    "百變怪"
+   ],
+   "keywords": [
+    "メタモン",
+    "百變怪",
+    "ピチュー",
+    "皮丘",
+    "へんしん",
+    "百變怪變身皮丘",
+    "Pichu",
+    "Ditto"
+   ],
+   "source_images": [
+    "https://m.media-amazon.com/images/I/810335SEHsL.jpg",
+    "https://web.archive.org/web/20160808140155/http://www.pokemon.jp/info/pokecen/detail/20160805_13902.html",
+    "https://product.rakuten.co.jp/product/-/0aeb63cd0832f95c665c31b68984c5e6/"
+   ],
+   "box_image": "pokemon_ditto_pichu_henshin_plush.jpg",
+   "main_image": "box/pokemon_ditto_pichu_henshin_plush.jpg",
+   "photos": [
+    "box/pokemon_ditto_pichu_henshin_plush.jpg",
+    "raw/P_20261221_163435_3.jpg"
+   ],
+   "confidence": "medium",
+   "notes": "寶可夢中心「へんしん!メタモン」系列,2016 年 8 月發售。洗標印有都柏林地址,推測是後來的再版。年份為原始發售年,可能是再版。",
+   "code": "N215"
+  },
+  {
+   "id": "pokemon_ditto_dragonite_henshin_plush",
+   "name_ja": "ぬいぐるみ へんしん!メタモン カイリュー",
+   "name_en": "Transform! Ditto as Dragonite plush",
+   "name_zh": "寶可夢 百變怪 變身快龍 娃娃",
+   "parts": {
+    "work": "寶可夢",
+    "character": "百變怪",
+    "variant": "變身快龍",
+    "item": "娃娃",
+    "qualifier": ""
+   },
+   "ip": "寶可夢(ポケットモンスター)",
+   "character": "メタモン(百變怪)變身カイリュー",
+   "maker": "ポケモンセンター(株式会社ポケモン)",
+   "line": "へんしん!メタモン",
+   "type": "plush",
+   "year": "2017",
+   "category": [
+    "寶可夢",
+    "絨毛娃娃",
+    "寶可夢中心",
+    "百變怪"
+   ],
+   "keywords": [
+    "メタモン",
+    "百變怪",
+    "カイリュー",
+    "快龍",
+    "へんしん",
+    "百變怪變身快龍",
+    "Dragonite",
+    "Ditto"
+   ],
+   "source_images": [
+    "https://www.pokemoncenter-online.com/4521329436586.html",
+    "https://trance-cell.com/meta-doll/"
+   ],
+   "box_image": "pokemon_ditto_dragonite_henshin_plush.jpg",
+   "main_image": "box/pokemon_ditto_dragonite_henshin_plush.jpg",
+   "photos": [
+    "box/pokemon_ditto_dragonite_henshin_plush.jpg",
+    "raw/P_20261221_163435_3_1.jpg"
+   ],
+   "confidence": "medium",
+   "notes": "寶可夢中心「へんしん!メタモン」系列,2017 年 10 月發售,之後有再販。年份為原始發售年,可能是再版。",
+   "code": "N216"
+  },
+  {
+   "id": "pokemon_pikachu_fuwafuwa_doll_box_xmas2026",
+   "name_ja": "ふわふわドール クリスマスじゅんびチュウ!BOX",
+   "name_en": "Pokémon Center Christmas Prep Flocked Doll BOX (5 pcs)",
+   "name_zh": "寶可夢 皮卡丘 聖誕植絨盒玩 公仔",
+   "parts": {
+    "work": "寶可夢",
+    "character": "皮卡丘",
+    "variant": "聖誕植絨盒玩",
+    "item": "公仔",
+    "qualifier": ""
+   },
+   "ip": "寶可夢(ポケットモンスター)",
+   "character": "ピカチュウ(皮卡丘)",
+   "maker": "ポケモンセンター(株式会社ポケモン)",
+   "line": "クリスマスじゅんびチュウ!(2026)",
+   "type": "figure",
+   "year": "2026",
+   "category": [
+    "寶可夢",
+    "公仔",
+    "盒玩",
+    "聖誕"
+   ],
+   "keywords": [
+    "ピカチュウ",
+    "クリスマスじゅんびチュウ",
+    "ふわふわドール",
+    "植絨",
+    "盒玩",
+    "ツリーピカチュウ",
+    "聖誕樹皮卡丘",
+    "聖誕帽揮手",
+    "ドーナツ",
+    "モンジャラ",
+    "蔓藤怪",
+    "メテノ",
+    "小隕星",
+    "聖誕老人鬍子",
+    "プレゼント",
+    "禮物盒"
+   ],
+   "source_images": [
+    "https://www.pokemoncenter-online.com/4521329454306.html",
+    "https://www.pokemon.co.jp/goods/2026/10/261016_to01.html"
+   ],
+   "box_image": "pokemon_pikachu_fuwafuwa_doll_box_xmas2026.jpg",
+   "main_image": "box/pokemon_pikachu_fuwafuwa_doll_box_xmas2026.jpg",
+   "photos": [
+    "box/pokemon_pikachu_fuwafuwa_doll_box_xmas2026.jpg",
+    "raw/P_20261224_212420_1.jpg"
+   ],
+   "confidence": "high",
+   "notes": "寶可夢中心聖誕系列植絨盒玩,整盒 5 個入(全 5 種),2026 年 10 月發售。官方未公開 5 款個別名稱;依盒側編號大致是:①聖誕樹裝扮 ②聖誕帽揮手 ③聖誕帽抱甜甜圈造型點心 ④聖誕老人鬍子 ⑤趴姿頂禮物盒。",
+   "code": "N217"
+  },
+  {
+   "id": "pokemon_pikachu_ear_santa_hat_keyholder_xmas2026",
+   "name_ja": "ピカみみサンタ帽キーホルダー クリスマスじゅんびチュウ!",
+   "name_en": "Pokémon Center Christmas Prep Pikachu-Ear Santa Hat Key Holder",
+   "name_zh": "寶可夢 皮卡丘 耳朵聖誕帽 吊飾",
+   "parts": {
+    "work": "寶可夢",
+    "character": "皮卡丘",
+    "variant": "耳朵聖誕帽",
+    "item": "吊飾",
+    "qualifier": ""
+   },
+   "ip": "寶可夢(ポケットモンスター)",
+   "character": "ピカチュウ(皮卡丘)",
+   "maker": "ポケモンセンター(株式会社ポケモン)",
+   "line": "クリスマスじゅんびチュウ!(2026)",
+   "type": "other",
+   "year": "2026",
+   "category": [
+    "寶可夢",
+    "吊飾",
+    "聖誕"
+   ],
+   "keywords": [
+    "ピカチュウ",
+    "クリスマスじゅんびチュウ",
+    "ピカみみサンタ帽",
+    "キーホルダー",
+    "鑰匙圈",
+    "聖誕帽"
+   ],
+   "source_images": [
+    "https://www.pokemoncenter-online.com/4521329454269.html",
+    "https://www.pokemon.co.jp/goods/2026/10/261016_to01.html"
+   ],
+   "box_image": "pokemon_pikachu_ear_santa_hat_keyholder_xmas2026.jpg",
+   "main_image": "box/pokemon_pikachu_ear_santa_hat_keyholder_xmas2026.jpg",
+   "photos": [
+    "box/pokemon_pikachu_ear_santa_hat_keyholder_xmas2026.jpg",
+    "raw/P_20261224_212420_2.jpg"
+   ],
+   "confidence": "high",
+   "notes": "寶可夢中心聖誕系列,2026 年 10 月發售。針織聖誕帽加上皮卡丘耳朵,可掛在包包上,約 7.5×2×15cm。",
+   "code": "N218"
+  },
+  {
+   "id": "pokemon_pikachu_logo_pins_xmas2026",
+   "name_ja": "ロゴピンズ クリスマスじゅんびチュウ!",
+   "name_en": "Pokémon Center Christmas Prep Logo Pin",
+   "name_zh": "寶可夢 皮卡丘 聖誕標誌 徽章",
+   "parts": {
+    "work": "寶可夢",
+    "character": "皮卡丘",
+    "variant": "聖誕標誌",
+    "item": "徽章",
+    "qualifier": ""
+   },
+   "ip": "寶可夢(ポケットモンスター)",
+   "character": "ピカチュウ(皮卡丘)",
+   "maker": "ポケモンセンター(株式会社ポケモン)",
+   "line": "クリスマスじゅんびチュウ!(2026)",
+   "type": "other",
+   "year": "2026",
+   "category": [
+    "寶可夢",
+    "徽章",
+    "聖誕"
+   ],
+   "keywords": [
+    "ピカチュウ",
+    "クリスマスじゅんびチュウ",
+    "ロゴピンズ",
+    "ピンズ",
+    "別針"
+   ],
+   "source_images": [
+    "https://www.pokemoncenter-online.com/4521329454399.html",
+    "https://www.pokemon.co.jp/goods/2026/10/261016_to01.html"
+   ],
+   "box_image": "pokemon_pikachu_logo_pins_xmas2026.jpg",
+   "main_image": "box/pokemon_pikachu_logo_pins_xmas2026.jpg",
+   "photos": [
+    "box/pokemon_pikachu_logo_pins_xmas2026.jpg",
+    "raw/P_20261224_212420_3.jpg"
+   ],
+   "confidence": "high",
+   "notes": "寶可夢中心聖誕系列,2026 年 10 月發售。金屬徽章,下方蝴蝶結吊墜,約 4.5×2×6.5cm。",
+   "code": "N219"
+  }
+ ]
 }
