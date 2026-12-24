@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-24",
- "build": "20261224215700",
+ "build": "20261224220341",
  "count": 203,
  "items": [
   {
@@ -4023,16 +4023,19 @@
     "FuRyu"
    ],
    "source_images": [
+    "https://furyuprize.com/sp/bicute/p_59.html",
+    "https://furyuprize.com/sp/bicute/common/images/items/59/item_57_1@2x.jpg",
     "https://charahiroba.com/prize/item/detail?id=14157",
     "P_20260919_165805.jpg"
    ],
-   "box_image": "",
-   "main_image": "raw/P_20260919_165805.jpg",
+   "box_image": "mai-sakurajima_bicute-bunnies_furyu.jpg",
+   "main_image": "box/mai-sakurajima_bicute-bunnies_furyu.jpg",
    "photos": [
+    "box/mai-sakurajima_bicute-bunnies_furyu.jpg",
     "raw/P_20260919_165805.jpg"
    ],
    "confidence": "high",
-   "notes": "2025年5月第4週發售,約29cm;查證到正確商品(FuRyu BiCute Bunnies)但找不到此特定商品的官方圖檔(只找到同系列不同商品的圖),故main_image留空以免誤用",
+   "notes": "2025年5月第4週發售,約29cm;查證到正確商品(FuRyu BiCute Bunnies)但找不到此特定商品的官方圖檔(只找到同系列不同商品的圖),故main_image留空以免誤用;官方圖:FuRyu BiCute Bunnies 特設頁 p_59(item_57);発売予定 2025年05月,約29cm,全1種",
    "code": "N110"
   },
   {
@@ -4342,16 +4345,21 @@
     "sega prize"
    ],
    "source_images": [
+    "https://segaplaza.jp/prize/D121162/",
+    "https://hobby.dengeki.com/news/2223559/",
+    "https://hobby-maniax.com/archives/107865",
+    "https://hobby-maniax.com/wp-content/uploads/2024/03/D121162_01.jpg",
     "https://www.toy-people.com/jp/?p=84424",
     "P_20260919_170903.jpg"
    ],
-   "box_image": "",
-   "main_image": "raw/P_20260919_170903.jpg",
+   "box_image": "gojo-satoru_chokonose-kaigyoku-gyokusetsu_sega.jpg",
+   "main_image": "box/gojo-satoru_chokonose-kaigyoku-gyokusetsu_sega.jpg",
    "photos": [
+    "box/gojo-satoru_chokonose-kaigyoku-gyokusetsu_sega.jpg",
     "raw/P_20260919_170903.jpg"
    ],
    "confidence": "high",
-   "notes": "2024年3月 SEGA 景品;官方圖抓取失敗待補",
+   "notes": "2024年3月 SEGA 景品;官方圖抓取失敗待補;SEGA 商品編號 D121162(依官方圖檔名);2024年3月第3週起登場,全高約14cm。圖為 SEGA 官方宣傳照,經 Hobby Maniax 轉載(無浮水印);segaplaza 商品頁現為 404",
    "code": "N119"
   },
   {
@@ -4376,16 +4384,21 @@
     "sega prize"
    ],
    "source_images": [
+    "https://segaplaza.jp/prize/D121266/",
+    "https://hobby.dengeki.com/news/2223559/",
+    "https://hobby-maniax.com/archives/107865",
+    "https://hobby-maniax.com/wp-content/uploads/2024/03/D121266_05.jpg",
     "https://www.toy-people.com/jp/?p=84424",
     "P_20260919_170903.jpg"
    ],
-   "box_image": "",
-   "main_image": "raw/P_20260919_170903.jpg",
+   "box_image": "geto-suguru_chokonose-kaigyoku-gyokusetsu_sega.jpg",
+   "main_image": "box/geto-suguru_chokonose-kaigyoku-gyokusetsu_sega.jpg",
    "photos": [
+    "box/geto-suguru_chokonose-kaigyoku-gyokusetsu_sega.jpg",
     "raw/P_20260919_170903.jpg"
    ],
    "confidence": "high",
-   "notes": "與五条悟同系列配對商品;官方圖待補",
+   "notes": "與五条悟同系列配對商品;SEGA 商品編號 D121266(依官方圖檔名);2024年3月第3週起登場。圖為 SEGA 官方宣傳照,經 Hobby Maniax 轉載(無浮水印);segaplaza 商品頁現為 404",
    "code": "N120"
   },
   {
@@ -4588,16 +4601,19 @@
     "vocaloid"
    ],
    "source_images": [
+    "https://furyuprize.com/sp/bicute/p_76.html",
+    "https://furyuprize.com/sp/bicute/common/images/items/76/item_74_1@2x.jpg",
     "https://hobby.dengeki.com/news/2608852/",
     "P_20260919_214200.jpg"
    ],
-   "box_image": "",
-   "main_image": "raw/P_20260919_214200.jpg",
+   "box_image": "megurine-luka_bicute-bunnies_furyu.jpg",
+   "main_image": "box/megurine-luka_bicute-bunnies_furyu.jpg",
    "photos": [
+    "box/megurine-luka_bicute-bunnies_furyu.jpg",
     "raw/P_20260919_214200.jpg"
    ],
    "confidence": "high",
-   "notes": "2025年11月上市;官方圖待補",
+   "notes": "2025年11月上市;官方圖:FuRyu BiCute Bunnies 特設頁 p_76(item_74);発売予定 2025年11月,約28cm,全1種",
    "code": "N126"
   },
   {
