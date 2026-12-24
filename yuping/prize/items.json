@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-24",
- "build": "20261224214128",
+ "build": "20261224215102",
  "count": 202,
  "items": [
   {
@@ -4445,16 +4445,18 @@
     "sega prize"
    ],
    "source_images": [
+    "https://web.archive.org/web/20230420022733/https://segaplaza.jp/prize/D105604/",
     "https://segaplaza.jp/prize/D105604/",
     "P_20260919_213716.jpg"
    ],
-   "box_image": "",
-   "main_image": "raw/P_20260919_213716.jpg",
+   "box_image": "goldenkamuy_sugimoto_ohiruneko_vol1.5.jpg",
+   "main_image": "box/goldenkamuy_sugimoto_ohiruneko_vol1.5.jpg",
    "photos": [
+    "box/goldenkamuy_sugimoto_ohiruneko_vol1.5.jpg",
     "raw/P_20260919_213716.jpg"
    ],
    "confidence": "high",
-   "notes": "官方圖待補;照片中另有一顆同款無盒吊飾",
+   "notes": "SEGA 官方頁(時光機存檔)D105604:2023-05-26 起登場,全3種,約5.5×4.5cm。同照片中另有一顆無盒的阿席莉帕午睡貓(款式待確認)",
    "code": "N122"
   },
   {
@@ -4479,16 +4481,18 @@
     "sega prize"
    ],
    "source_images": [
+    "https://web.archive.org/web/20221205141013/https://segaplaza.jp/prize/D104946/",
     "https://hobby.dengeki.com/news/1707589/",
     "P_20260919_213716.jpg"
    ],
-   "box_image": "",
-   "main_image": "raw/P_20260919_213716.jpg",
+   "box_image": "goldenkamuy_sugimoto_chokonose.jpg",
+   "main_image": "box/goldenkamuy_sugimoto_chokonose.jpg",
    "photos": [
+    "box/goldenkamuy_sugimoto_chokonose.jpg",
     "raw/P_20260919_213716.jpg"
    ],
    "confidence": "high",
-   "notes": "2023年3月上市;官方圖待補;初登場2022年秋,2024-01-12 再登場(無2023證據)",
+   "notes": "SEGA 官方頁(時光機存檔)D104946:2022-11-18 起登場;2024-01-12 再登場",
    "code": "N123"
   },
   {
